@@ -16,7 +16,7 @@ Un globo terráqueo en 3D donde Santa Claus viaja en su trineo con nueve renos y
 - **Calendario de Adviento**: 24 puertas, una por día de diciembre; cada una descubre un país, su plato navideño y su villancico n.º 1.
 - **Compartir**: cada país tiene su enlace (`?pais=PE`) y un botón para enviarlo por WhatsApp o copiarlo.
 - **Contador de regalos** (una cifra de fantasía, como la de NORAD) y **distancia de Santa** hasta ti, con la hora a la que llega a tu zona.
-- **Modo simulación** (el viaje de ~27 horas comprimido en 1, 3 o 10 minutos, con pausa y línea de tiempo) y **modo en vivo** (la hora real; durante el 24 y 25 de diciembre se ve el viaje de verdad).
+- **Modo en vivo** (el predeterminado: la hora real; durante el 24 y 25 de diciembre se ve el viaje de verdad y antes Santa espera en el Polo Norte) y **modo simulación** (el viaje de ~27 horas comprimido en 1, 3 o 10 minutos, con pausa y línea de tiempo).
 
 ## Cómo ejecutarlo
 

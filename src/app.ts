@@ -103,8 +103,9 @@ export class App {
       this.controls.durationMs(),
     );
 
-    const now = realNow();
-    this.mode = now >= this.window.start && now <= this.window.end ? 'live' : 'simulation';
+    // Se abre siempre en vivo (la hora real): antes del 24, Santa espera en el
+    // Polo Norte con la cuenta regresiva; la simulación queda a un toque.
+    this.mode = 'live';
 
     this.scene = new WorldScene({
       container: deps.sceneContainer,
