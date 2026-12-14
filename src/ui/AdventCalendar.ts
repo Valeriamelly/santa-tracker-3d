@@ -148,9 +148,16 @@ export class AdventCalendar {
     const food = this.options.food[code];
     if (!country) return;
 
-    const local = this.options.charts.countries[code]?.songs[0];
-    const global = this.options.charts.countries[GLOBAL_CHART_KEY]?.songs[0];
-    const song = local ?? global;
+    const chart = this.options.charts.countries[code];
+    const christmasSong = chart?.songs[0];
+    const localTop = chart?.top?.[0];
+    const globalSong = this.options.charts.countries[GLOBAL_CHART_KEY]?.songs[0];
+    const song = christmasSong ?? localTop ?? globalSong;
+    const songHeading = christmasSong
+      ? '🎶 Su villancico n.º 1 en Spotify hoy'
+      : localTop
+        ? '🎶 Aún no suena ningún villancico allí; lo más escuchado hoy es'
+        : '🎶 Spotify no publica chart allí; el villancico n.º 1 del mundo es';
     const show = el('button', {
       className: 'advent__show',
       text: '🌍 Ver en el globo',
@@ -178,11 +185,7 @@ export class AdventCalendar {
               el('p', { className: 'fact__text', text: food.fact }),
             ])
           : null,
-        el('h4', {
-          text: local
-            ? '🎶 Su villancico n.º 1 en Spotify hoy'
-            : '🎶 Aún no suena ningún villancico allí; el n.º 1 mundial es',
-        }),
+        el('h4', { text: songHeading }),
         song
           ? songList(
               [

@@ -48,7 +48,10 @@ export interface Song {
 export interface CountryChart {
   /** Fecha del chart en formato YYYY-MM-DD. */
   readonly chartDate: string;
+  /** Las canciones navideñas mejor posicionadas en el Top 200 del país. */
   readonly songs: readonly Song[];
+  /** Las 5 canciones más escuchadas del país, sean o no navideñas. */
+  readonly top?: readonly Song[];
 }
 
 export interface ChartDataset {

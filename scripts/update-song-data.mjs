@@ -47,6 +47,8 @@ for (const code of codes) {
     countries[code] = {
       chartDate,
       songs: rows.filter((r) => isChristmasSong(r.title, known)).slice(0, MAX_SONGS),
+      // Lo más escuchado del país, sea o no navideño.
+      top: rows.slice(0, MAX_SONGS),
     };
     ok++;
   } catch (error) {

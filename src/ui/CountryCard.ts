@@ -1,9 +1,10 @@
-import { resolveChart } from '../domain/charts';
+import { GLOBAL_CHART_KEY } from '../domain/charts';
 import { formatInZone } from '../domain/timezone';
 import {
   CONTINENT_LABELS,
   type ChartDataset,
   type ChristmasFood,
+  type Country,
   type CountryChart,
   type Song,
   type Stop,
@@ -101,7 +102,7 @@ export class CountryCard {
           el('dd', { text: formatInZone(stop.midnightUtc, this.visitorTimeZone) }),
         ]),
         ...this.foodSection(country.code),
-        ...this.songsSection(country.code),
+        ...this.songsSection(country),
       ]),
     );
   }
@@ -133,51 +134,62 @@ export class CountryCard {
     ];
   }
 
-  private songsSection(code: string): HTMLElement[] {
-    const resolution = resolveChart(this.charts, code);
-    const heading = el('h3', { text: '🎶 Top 5 navideño' });
+  /**
+   * Música del país: sus villancicos más escuchados y lo más escuchado en
+   * general. Solo si Spotify no publica chart allí se recurre al top mundial.
+   */
+  private songsSection(country: Country): HTMLElement[] {
+    const chart = this.charts.countries[country.code];
+    const playlist = el('a', {
+      className: 'country__playlist',
+      text: `▶ Abrir el Top 50 de ${country.name} en Spotify`,
+      attrs: {
+        href: `https://open.spotify.com/search/${encodeURIComponent(`Top 50 ${country.name}`)}/playlists`,
+        target: '_blank',
+        rel: 'noopener',
+      },
+    });
 
-    switch (resolution.kind) {
-      case 'local':
-        return [
-          heading,
-          songList(chartRows(resolution.local.songs), this.trackIds),
-          sourceLine(resolution.local, 'de este país'),
-        ];
+    if (!chart) {
+      const global = this.charts.countries[GLOBAL_CHART_KEY];
+      return [
+        el('h3', { text: '🎶 Música' }),
+        el('p', {
+          className: 'muted',
+          text: `Spotify no publica un chart para ${country.name}, así que no hay datos de lo que se escucha allí. Como referencia, el top navideño mundial:`,
+        }),
+        global ? songList(chartRows(global.songs), this.trackIds, 'songs songs--global') : null,
+        global ? sourceLine(global, 'mundial') : null,
+      ].filter((node): node is HTMLElement => node !== null);
+    }
 
-      case 'partial': {
-        const localTitles = new Set(resolution.local.songs.map((s) => s.title));
-        const filler = (resolution.global?.songs ?? [])
-          .filter((s) => !localTitles.has(s.title))
-          .slice(0, 5 - resolution.local.songs.length);
-        return [
-          heading,
-          songList(chartRows(resolution.local.songs), this.trackIds),
-          sourceLine(resolution.local, 'de este país'),
+    const christmas: HTMLElement[] = [el('h3', { text: `🎄 Villancicos más escuchados` })];
+    if (chart.songs.length > 0) {
+      christmas.push(songList(chartRows(chart.songs), this.trackIds));
+      if (chart.songs.length < 5) {
+        christmas.push(
           el('p', {
             className: 'muted',
-            text: `Solo ${resolution.local.songs.length} villancico(s) entran en el Top 200 local. Se completa con el chart global:`,
+            text: `Por ahora solo ${chart.songs.length === 1 ? 'entra 1 villancico' : `entran ${chart.songs.length} villancicos`} en el Top 200 de ${country.name}.`,
           }),
-          songList(chartRows(filler), this.trackIds, 'songs songs--global'),
-        ];
+        );
       }
-
-      case 'global': {
-        const reason = resolution.hasLocalChart
-          ? 'Ningún villancico entra todavía en el Top 200 de Spotify de este país.'
-          : 'Spotify no publica un chart para este país.';
-        return resolution.global
-          ? [
-              heading,
-              el('p', {
-                className: 'muted',
-                text: `${reason} Se muestra el top navideño mundial:`,
-              }),
-              songList(chartRows(resolution.global.songs), this.trackIds, 'songs songs--global'),
-              sourceLine(resolution.global, 'mundial'),
-            ]
-          : [heading, el('p', { className: 'muted', text: reason })];
-      }
+    } else {
+      christmas.push(
+        el('p', {
+          className: 'muted',
+          text: `Todavía no entra ningún villancico en el Top 200 de Spotify de ${country.name}. Esto es lo que más suena allí:`,
+        }),
+      );
     }
+
+    const top: HTMLElement[] = chart.top?.length
+      ? [
+          el('h3', { text: `🔥 Lo más escuchado hoy en ${country.name}` }),
+          songList(chartRows(chart.top), this.trackIds),
+        ]
+      : [];
+
+    return [...christmas, ...top, sourceLine(chart, `de ${country.name}`), playlist];
   }
 }

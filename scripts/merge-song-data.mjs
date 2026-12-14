@@ -43,6 +43,16 @@ for (const file of inputs) {
   }
 }
 
+const toSongs = (rows) =>
+  [...rows]
+    .sort((a, b) => a.pos - b.pos)
+    .slice(0, MAX_SONGS)
+    .map(({ pos, title, artist, trackId }) =>
+      trackId
+        ? { chartPosition: pos, title, artist, trackId }
+        : { chartPosition: pos, title, artist },
+    );
+
 const countries = {};
 for (const [code, { date, entry }] of Object.entries(merged)) {
   const ageDays = (newestChart - date) / 86_400_000;
@@ -52,14 +62,8 @@ for (const [code, { date, entry }] of Object.entries(merged)) {
   }
   countries[code.toUpperCase()] = {
     chartDate: date.toISOString().slice(0, 10),
-    songs: [...entry.songs]
-      .sort((a, b) => a.pos - b.pos)
-      .slice(0, MAX_SONGS)
-      .map(({ pos, title, artist, trackId }) =>
-        trackId
-          ? { chartPosition: pos, title, artist, trackId }
-          : { chartPosition: pos, title, artist },
-      ),
+    songs: toSongs(entry.songs),
+    ...(entry.top?.length ? { top: toSongs(entry.top) } : {}),
   };
 }
 
