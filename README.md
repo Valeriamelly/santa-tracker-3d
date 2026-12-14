@@ -123,6 +123,16 @@ npm run data:songs -- data/raw/<archivo>.json   # regenera a partir de un archiv
 
 Cada push a `main` ejecuta las pruebas y publica el build en GitHub Pages (`.github/workflows/deploy.yml`). En local, `vite.config.ts` usa la ruta raíz; en GitHub Actions, `/santa-tracker-3d/`.
 
+### Vista previa al compartir
+
+`index.html` incluye etiquetas Open Graph y de X/Twitter (`summary_large_image`) con URLs absolutas de GitHub Pages, que es lo que exigen WhatsApp, Telegram, Slack, X o LinkedIn para mostrar la tarjeta. La imagen `public/og-image.png` (1200×630) se genera por código, sin capturas, con:
+
+```sh
+python3 scripts/og-image.py   # requiere Pillow y NumPy, y haber hecho npm install
+```
+
+Si cambia el dominio del sitio, hay que actualizar esas URLs en `index.html`. Las apps guardan la vista previa en caché, así que un enlace ya compartido puede tardar en mostrar la nueva.
+
 ## Licencia
 
 Código bajo licencia [MIT](LICENSE). Los datos conservan la licencia de sus fuentes (ver tabla).
