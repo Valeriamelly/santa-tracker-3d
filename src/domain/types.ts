@@ -34,6 +34,10 @@ export interface Country {
   readonly continent: Continent;
   /** Zona horaria IANA representativa del país, por ejemplo "America/Lima". */
   readonly timeZone: string;
+  /** Código ISO 3166-1 numérico ("604" para Perú): enlaza el país con su silueta. */
+  readonly isoNumeric?: string;
+  /** Superficie en km²; decide qué nombres se ven primero en el globo. */
+  readonly areaKm2?: number;
 }
 
 export interface Song {

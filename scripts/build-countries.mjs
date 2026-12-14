@@ -86,6 +86,10 @@ const countries = worldCountries
     lng: (COORDINATE_OVERRIDES[c.cca2] ?? c.latlng)[1],
     continent: continentOf(c),
     timeZone: timeZoneOf(c),
+    // Enlaza el país con su silueta en world-atlas (que usa el código numérico ISO).
+    isoNumeric: c.ccn3,
+    // Superficie en km²: decide qué nombres se muestran primero en el globo.
+    areaKm2: c.area,
   }))
   .filter((c) => {
     if (!c.timeZone) console.warn(`Sin zona horaria, se omite: ${c.code}`);

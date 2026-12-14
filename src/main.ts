@@ -1,6 +1,7 @@
 import './styles.css';
 import { App } from './app';
 import { charts, christmasFood, countries, spotifyTrackIds } from './data';
+import { countryShapes } from './data/shapes';
 import { byId } from './ui/dom';
 
 function supportsWebGL(): boolean {
@@ -15,6 +16,7 @@ function supportsWebGL(): boolean {
 if (supportsWebGL()) {
   new App({
     countries,
+    shapes: countryShapes(countries),
     charts,
     food: christmasFood,
     spotifyTrackIds,

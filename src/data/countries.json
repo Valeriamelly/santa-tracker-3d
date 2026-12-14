@@ -6,7 +6,9 @@
     "lat": 42.5,
     "lng": 1.5,
     "continent": "europe",
-    "timeZone": "Europe/Andorra"
+    "timeZone": "Europe/Andorra",
+    "isoNumeric": "020",
+    "areaKm2": 468
   },
   {
     "code": "AE",
@@ -15,7 +17,9 @@
     "lat": 24,
     "lng": 54,
     "continent": "asia",
-    "timeZone": "Asia/Dubai"
+    "timeZone": "Asia/Dubai",
+    "isoNumeric": "784",
+    "areaKm2": 83600
   },
   {
     "code": "AF",
@@ -24,7 +28,9 @@
     "lat": 33,
     "lng": 65,
     "continent": "asia",
-    "timeZone": "Asia/Kabul"
+    "timeZone": "Asia/Kabul",
+    "isoNumeric": "004",
+    "areaKm2": 652230
   },
   {
     "code": "AG",
@@ -33,7 +39,9 @@
     "lat": 17.05,
     "lng": -61.8,
     "continent": "north-america",
-    "timeZone": "America/Puerto_Rico"
+    "timeZone": "America/Puerto_Rico",
+    "isoNumeric": "028",
+    "areaKm2": 442
   },
   {
     "code": "AL",
@@ -42,7 +50,9 @@
     "lat": 41,
     "lng": 20,
     "continent": "europe",
-    "timeZone": "Europe/Tirane"
+    "timeZone": "Europe/Tirane",
+    "isoNumeric": "008",
+    "areaKm2": 28748
   },
   {
     "code": "AM",
@@ -51,7 +61,9 @@
     "lat": 40,
     "lng": 45,
     "continent": "asia",
-    "timeZone": "Asia/Yerevan"
+    "timeZone": "Asia/Yerevan",
+    "isoNumeric": "051",
+    "areaKm2": 29743
   },
   {
     "code": "AO",
@@ -60,7 +72,9 @@
     "lat": -12.5,
     "lng": 18.5,
     "continent": "africa",
-    "timeZone": "Africa/Lagos"
+    "timeZone": "Africa/Lagos",
+    "isoNumeric": "024",
+    "areaKm2": 1246700
   },
   {
     "code": "AR",
@@ -69,7 +83,9 @@
     "lat": -34,
     "lng": -64,
     "continent": "south-america",
-    "timeZone": "America/Argentina/Buenos_Aires"
+    "timeZone": "America/Argentina/Buenos_Aires",
+    "isoNumeric": "032",
+    "areaKm2": 2780400
   },
   {
     "code": "AT",
@@ -78,7 +94,9 @@
     "lat": 47.33333333,
     "lng": 13.33333333,
     "continent": "europe",
-    "timeZone": "Europe/Vienna"
+    "timeZone": "Europe/Vienna",
+    "isoNumeric": "040",
+    "areaKm2": 83871
   },
   {
     "code": "AU",
@@ -87,7 +105,9 @@
     "lat": -27,
     "lng": 133,
     "continent": "oceania",
-    "timeZone": "Australia/Sydney"
+    "timeZone": "Australia/Sydney",
+    "isoNumeric": "036",
+    "areaKm2": 7692024
   },
   {
     "code": "AZ",
@@ -96,7 +116,9 @@
     "lat": 40.5,
     "lng": 47.5,
     "continent": "asia",
-    "timeZone": "Asia/Baku"
+    "timeZone": "Asia/Baku",
+    "isoNumeric": "031",
+    "areaKm2": 86600
   },
   {
     "code": "BA",
@@ -105,7 +127,9 @@
     "lat": 44,
     "lng": 18,
     "continent": "europe",
-    "timeZone": "Europe/Belgrade"
+    "timeZone": "Europe/Belgrade",
+    "isoNumeric": "070",
+    "areaKm2": 51209
   },
   {
     "code": "BB",
@@ -114,7 +138,9 @@
     "lat": 13.16666666,
     "lng": -59.53333333,
     "continent": "north-america",
-    "timeZone": "America/Barbados"
+    "timeZone": "America/Barbados",
+    "isoNumeric": "052",
+    "areaKm2": 430
   },
   {
     "code": "BD",
@@ -123,7 +149,9 @@
     "lat": 24,
     "lng": 90,
     "continent": "asia",
-    "timeZone": "Asia/Dhaka"
+    "timeZone": "Asia/Dhaka",
+    "isoNumeric": "050",
+    "areaKm2": 147570
   },
   {
     "code": "BE",
@@ -132,7 +160,9 @@
     "lat": 50.83333333,
     "lng": 4,
     "continent": "europe",
-    "timeZone": "Europe/Brussels"
+    "timeZone": "Europe/Brussels",
+    "isoNumeric": "056",
+    "areaKm2": 30528
   },
   {
     "code": "BF",
@@ -141,7 +171,9 @@
     "lat": 13,
     "lng": -2,
     "continent": "africa",
-    "timeZone": "Africa/Abidjan"
+    "timeZone": "Africa/Abidjan",
+    "isoNumeric": "854",
+    "areaKm2": 272967
   },
   {
     "code": "BG",
@@ -150,7 +182,9 @@
     "lat": 43,
     "lng": 25,
     "continent": "europe",
-    "timeZone": "Europe/Sofia"
+    "timeZone": "Europe/Sofia",
+    "isoNumeric": "100",
+    "areaKm2": 110879
   },
   {
     "code": "BH",
@@ -159,7 +193,9 @@
     "lat": 26,
     "lng": 50.55,
     "continent": "asia",
-    "timeZone": "Asia/Qatar"
+    "timeZone": "Asia/Qatar",
+    "isoNumeric": "048",
+    "areaKm2": 765
   },
   {
     "code": "BI",
@@ -168,7 +204,9 @@
     "lat": -3.5,
     "lng": 30,
     "continent": "africa",
-    "timeZone": "Africa/Maputo"
+    "timeZone": "Africa/Maputo",
+    "isoNumeric": "108",
+    "areaKm2": 27834
   },
   {
     "code": "BJ",
@@ -177,7 +215,9 @@
     "lat": 9.5,
     "lng": 2.25,
     "continent": "africa",
-    "timeZone": "Africa/Lagos"
+    "timeZone": "Africa/Lagos",
+    "isoNumeric": "204",
+    "areaKm2": 112622
   },
   {
     "code": "BN",
@@ -186,7 +226,9 @@
     "lat": 4.5,
     "lng": 114.66666666,
     "continent": "asia",
-    "timeZone": "Asia/Kuching"
+    "timeZone": "Asia/Kuching",
+    "isoNumeric": "096",
+    "areaKm2": 5765
   },
   {
     "code": "BO",
@@ -195,7 +237,9 @@
     "lat": -17,
     "lng": -65,
     "continent": "south-america",
-    "timeZone": "America/La_Paz"
+    "timeZone": "America/La_Paz",
+    "isoNumeric": "068",
+    "areaKm2": 1098581
   },
   {
     "code": "BR",
@@ -204,7 +248,9 @@
     "lat": -10,
     "lng": -55,
     "continent": "south-america",
-    "timeZone": "America/Sao_Paulo"
+    "timeZone": "America/Sao_Paulo",
+    "isoNumeric": "076",
+    "areaKm2": 8515767
   },
   {
     "code": "BS",
@@ -213,7 +259,9 @@
     "lat": 24.25,
     "lng": -76,
     "continent": "north-america",
-    "timeZone": "America/Toronto"
+    "timeZone": "America/Toronto",
+    "isoNumeric": "044",
+    "areaKm2": 13943
   },
   {
     "code": "BT",
@@ -222,7 +270,9 @@
     "lat": 27.5,
     "lng": 90.5,
     "continent": "asia",
-    "timeZone": "Asia/Thimphu"
+    "timeZone": "Asia/Thimphu",
+    "isoNumeric": "064",
+    "areaKm2": 38394
   },
   {
     "code": "BW",
@@ -231,7 +281,9 @@
     "lat": -22,
     "lng": 24,
     "continent": "africa",
-    "timeZone": "Africa/Maputo"
+    "timeZone": "Africa/Maputo",
+    "isoNumeric": "072",
+    "areaKm2": 582000
   },
   {
     "code": "BY",
@@ -240,7 +292,9 @@
     "lat": 53,
     "lng": 28,
     "continent": "europe",
-    "timeZone": "Europe/Minsk"
+    "timeZone": "Europe/Minsk",
+    "isoNumeric": "112",
+    "areaKm2": 207600
   },
   {
     "code": "BZ",
@@ -249,7 +303,9 @@
     "lat": 17.25,
     "lng": -88.75,
     "continent": "north-america",
-    "timeZone": "America/Belize"
+    "timeZone": "America/Belize",
+    "isoNumeric": "084",
+    "areaKm2": 22966
   },
   {
     "code": "CA",
@@ -258,7 +314,9 @@
     "lat": 60,
     "lng": -95,
     "continent": "north-america",
-    "timeZone": "America/Toronto"
+    "timeZone": "America/Toronto",
+    "isoNumeric": "124",
+    "areaKm2": 9984670
   },
   {
     "code": "CD",
@@ -267,7 +325,9 @@
     "lat": 0,
     "lng": 25,
     "continent": "africa",
-    "timeZone": "Africa/Lagos"
+    "timeZone": "Africa/Lagos",
+    "isoNumeric": "180",
+    "areaKm2": 2344858
   },
   {
     "code": "CF",
@@ -276,7 +336,9 @@
     "lat": 7,
     "lng": 21,
     "continent": "africa",
-    "timeZone": "Africa/Lagos"
+    "timeZone": "Africa/Lagos",
+    "isoNumeric": "140",
+    "areaKm2": 622984
   },
   {
     "code": "CG",
@@ -285,7 +347,9 @@
     "lat": -1,
     "lng": 15,
     "continent": "africa",
-    "timeZone": "Africa/Lagos"
+    "timeZone": "Africa/Lagos",
+    "isoNumeric": "178",
+    "areaKm2": 342000
   },
   {
     "code": "CH",
@@ -294,7 +358,9 @@
     "lat": 47,
     "lng": 8,
     "continent": "europe",
-    "timeZone": "Europe/Zurich"
+    "timeZone": "Europe/Zurich",
+    "isoNumeric": "756",
+    "areaKm2": 41284
   },
   {
     "code": "CI",
@@ -303,7 +369,9 @@
     "lat": 8,
     "lng": -5,
     "continent": "africa",
-    "timeZone": "Africa/Abidjan"
+    "timeZone": "Africa/Abidjan",
+    "isoNumeric": "384",
+    "areaKm2": 322463
   },
   {
     "code": "CL",
@@ -312,7 +380,9 @@
     "lat": -30,
     "lng": -71,
     "continent": "south-america",
-    "timeZone": "America/Santiago"
+    "timeZone": "America/Santiago",
+    "isoNumeric": "152",
+    "areaKm2": 756102
   },
   {
     "code": "CM",
@@ -321,7 +391,9 @@
     "lat": 6,
     "lng": 12,
     "continent": "africa",
-    "timeZone": "Africa/Lagos"
+    "timeZone": "Africa/Lagos",
+    "isoNumeric": "120",
+    "areaKm2": 475442
   },
   {
     "code": "CN",
@@ -330,7 +402,9 @@
     "lat": 35,
     "lng": 105,
     "continent": "asia",
-    "timeZone": "Asia/Shanghai"
+    "timeZone": "Asia/Shanghai",
+    "isoNumeric": "156",
+    "areaKm2": 9706961
   },
   {
     "code": "CO",
@@ -339,7 +413,9 @@
     "lat": 4,
     "lng": -72,
     "continent": "south-america",
-    "timeZone": "America/Bogota"
+    "timeZone": "America/Bogota",
+    "isoNumeric": "170",
+    "areaKm2": 1141748
   },
   {
     "code": "CR",
@@ -348,7 +424,9 @@
     "lat": 10,
     "lng": -84,
     "continent": "north-america",
-    "timeZone": "America/Costa_Rica"
+    "timeZone": "America/Costa_Rica",
+    "isoNumeric": "188",
+    "areaKm2": 51100
   },
   {
     "code": "CU",
@@ -357,7 +435,9 @@
     "lat": 21.5,
     "lng": -80,
     "continent": "north-america",
-    "timeZone": "America/Havana"
+    "timeZone": "America/Havana",
+    "isoNumeric": "192",
+    "areaKm2": 109884
   },
   {
     "code": "CV",
@@ -366,7 +446,9 @@
     "lat": 16,
     "lng": -24,
     "continent": "africa",
-    "timeZone": "Atlantic/Cape_Verde"
+    "timeZone": "Atlantic/Cape_Verde",
+    "isoNumeric": "132",
+    "areaKm2": 4033
   },
   {
     "code": "CY",
@@ -375,7 +457,9 @@
     "lat": 35,
     "lng": 33,
     "continent": "europe",
-    "timeZone": "Asia/Nicosia"
+    "timeZone": "Asia/Nicosia",
+    "isoNumeric": "196",
+    "areaKm2": 9251
   },
   {
     "code": "CZ",
@@ -384,7 +468,9 @@
     "lat": 49.75,
     "lng": 15.5,
     "continent": "europe",
-    "timeZone": "Europe/Prague"
+    "timeZone": "Europe/Prague",
+    "isoNumeric": "203",
+    "areaKm2": 78865
   },
   {
     "code": "DE",
@@ -393,7 +479,9 @@
     "lat": 51,
     "lng": 9,
     "continent": "europe",
-    "timeZone": "Europe/Berlin"
+    "timeZone": "Europe/Berlin",
+    "isoNumeric": "276",
+    "areaKm2": 357114
   },
   {
     "code": "DJ",
@@ -402,7 +490,9 @@
     "lat": 11.5,
     "lng": 43,
     "continent": "africa",
-    "timeZone": "Africa/Nairobi"
+    "timeZone": "Africa/Nairobi",
+    "isoNumeric": "262",
+    "areaKm2": 23200
   },
   {
     "code": "DK",
@@ -411,7 +501,9 @@
     "lat": 56,
     "lng": 10,
     "continent": "europe",
-    "timeZone": "Europe/Berlin"
+    "timeZone": "Europe/Berlin",
+    "isoNumeric": "208",
+    "areaKm2": 43094
   },
   {
     "code": "DM",
@@ -420,7 +512,9 @@
     "lat": 15.41666666,
     "lng": -61.33333333,
     "continent": "north-america",
-    "timeZone": "America/Puerto_Rico"
+    "timeZone": "America/Puerto_Rico",
+    "isoNumeric": "212",
+    "areaKm2": 751
   },
   {
     "code": "DO",
@@ -429,7 +523,9 @@
     "lat": 19,
     "lng": -70.66666666,
     "continent": "north-america",
-    "timeZone": "America/Santo_Domingo"
+    "timeZone": "America/Santo_Domingo",
+    "isoNumeric": "214",
+    "areaKm2": 48671
   },
   {
     "code": "DZ",
@@ -438,7 +534,9 @@
     "lat": 28,
     "lng": 3,
     "continent": "africa",
-    "timeZone": "Africa/Algiers"
+    "timeZone": "Africa/Algiers",
+    "isoNumeric": "012",
+    "areaKm2": 2381741
   },
   {
     "code": "EC",
@@ -447,7 +545,9 @@
     "lat": -2,
     "lng": -77.5,
     "continent": "south-america",
-    "timeZone": "America/Guayaquil"
+    "timeZone": "America/Guayaquil",
+    "isoNumeric": "218",
+    "areaKm2": 276841
   },
   {
     "code": "EE",
@@ -456,7 +556,9 @@
     "lat": 59,
     "lng": 26,
     "continent": "europe",
-    "timeZone": "Europe/Tallinn"
+    "timeZone": "Europe/Tallinn",
+    "isoNumeric": "233",
+    "areaKm2": 45227
   },
   {
     "code": "EG",
@@ -465,7 +567,9 @@
     "lat": 27,
     "lng": 30,
     "continent": "africa",
-    "timeZone": "Africa/Cairo"
+    "timeZone": "Africa/Cairo",
+    "isoNumeric": "818",
+    "areaKm2": 1002450
   },
   {
     "code": "ER",
@@ -474,7 +578,9 @@
     "lat": 15,
     "lng": 39,
     "continent": "africa",
-    "timeZone": "Africa/Nairobi"
+    "timeZone": "Africa/Nairobi",
+    "isoNumeric": "232",
+    "areaKm2": 117600
   },
   {
     "code": "ES",
@@ -483,7 +589,9 @@
     "lat": 40,
     "lng": -4,
     "continent": "europe",
-    "timeZone": "Europe/Madrid"
+    "timeZone": "Europe/Madrid",
+    "isoNumeric": "724",
+    "areaKm2": 505992
   },
   {
     "code": "ET",
@@ -492,7 +600,9 @@
     "lat": 8,
     "lng": 38,
     "continent": "africa",
-    "timeZone": "Africa/Nairobi"
+    "timeZone": "Africa/Nairobi",
+    "isoNumeric": "231",
+    "areaKm2": 1104300
   },
   {
     "code": "FI",
@@ -501,7 +611,9 @@
     "lat": 64,
     "lng": 26,
     "continent": "europe",
-    "timeZone": "Europe/Helsinki"
+    "timeZone": "Europe/Helsinki",
+    "isoNumeric": "246",
+    "areaKm2": 338424
   },
   {
     "code": "FJ",
@@ -510,7 +622,9 @@
     "lat": -18,
     "lng": 175,
     "continent": "oceania",
-    "timeZone": "Pacific/Fiji"
+    "timeZone": "Pacific/Fiji",
+    "isoNumeric": "242",
+    "areaKm2": 18272
   },
   {
     "code": "FM",
@@ -519,7 +633,9 @@
     "lat": 6.91666666,
     "lng": 158.25,
     "continent": "oceania",
-    "timeZone": "Pacific/Guadalcanal"
+    "timeZone": "Pacific/Guadalcanal",
+    "isoNumeric": "583",
+    "areaKm2": 702
   },
   {
     "code": "FR",
@@ -528,7 +644,9 @@
     "lat": 46,
     "lng": 2,
     "continent": "europe",
-    "timeZone": "Europe/Paris"
+    "timeZone": "Europe/Paris",
+    "isoNumeric": "250",
+    "areaKm2": 551695
   },
   {
     "code": "GA",
@@ -537,7 +655,9 @@
     "lat": -1,
     "lng": 11.75,
     "continent": "africa",
-    "timeZone": "Africa/Lagos"
+    "timeZone": "Africa/Lagos",
+    "isoNumeric": "266",
+    "areaKm2": 267668
   },
   {
     "code": "GB",
@@ -546,7 +666,9 @@
     "lat": 54,
     "lng": -2,
     "continent": "europe",
-    "timeZone": "Europe/London"
+    "timeZone": "Europe/London",
+    "isoNumeric": "826",
+    "areaKm2": 242900
   },
   {
     "code": "GD",
@@ -555,7 +677,9 @@
     "lat": 12.11666666,
     "lng": -61.66666666,
     "continent": "north-america",
-    "timeZone": "America/Puerto_Rico"
+    "timeZone": "America/Puerto_Rico",
+    "isoNumeric": "308",
+    "areaKm2": 344
   },
   {
     "code": "GE",
@@ -564,7 +688,9 @@
     "lat": 42,
     "lng": 43.5,
     "continent": "asia",
-    "timeZone": "Asia/Tbilisi"
+    "timeZone": "Asia/Tbilisi",
+    "isoNumeric": "268",
+    "areaKm2": 69700
   },
   {
     "code": "GH",
@@ -573,7 +699,9 @@
     "lat": 8,
     "lng": -2,
     "continent": "africa",
-    "timeZone": "Africa/Abidjan"
+    "timeZone": "Africa/Abidjan",
+    "isoNumeric": "288",
+    "areaKm2": 238533
   },
   {
     "code": "GM",
@@ -582,7 +710,9 @@
     "lat": 13.46666666,
     "lng": -16.56666666,
     "continent": "africa",
-    "timeZone": "Africa/Abidjan"
+    "timeZone": "Africa/Abidjan",
+    "isoNumeric": "270",
+    "areaKm2": 10689
   },
   {
     "code": "GN",
@@ -591,7 +721,9 @@
     "lat": 11,
     "lng": -10,
     "continent": "africa",
-    "timeZone": "Africa/Abidjan"
+    "timeZone": "Africa/Abidjan",
+    "isoNumeric": "324",
+    "areaKm2": 245857
   },
   {
     "code": "GQ",
@@ -600,7 +732,9 @@
     "lat": 2,
     "lng": 10,
     "continent": "africa",
-    "timeZone": "Africa/Lagos"
+    "timeZone": "Africa/Lagos",
+    "isoNumeric": "226",
+    "areaKm2": 28051
   },
   {
     "code": "GR",
@@ -609,7 +743,9 @@
     "lat": 39,
     "lng": 22,
     "continent": "europe",
-    "timeZone": "Europe/Athens"
+    "timeZone": "Europe/Athens",
+    "isoNumeric": "300",
+    "areaKm2": 131990
   },
   {
     "code": "GT",
@@ -618,7 +754,9 @@
     "lat": 15.5,
     "lng": -90.25,
     "continent": "north-america",
-    "timeZone": "America/Guatemala"
+    "timeZone": "America/Guatemala",
+    "isoNumeric": "320",
+    "areaKm2": 108889
   },
   {
     "code": "GW",
@@ -627,7 +765,9 @@
     "lat": 12,
     "lng": -15,
     "continent": "africa",
-    "timeZone": "Africa/Bissau"
+    "timeZone": "Africa/Bissau",
+    "isoNumeric": "624",
+    "areaKm2": 36125
   },
   {
     "code": "GY",
@@ -636,7 +776,9 @@
     "lat": 5,
     "lng": -59,
     "continent": "south-america",
-    "timeZone": "America/Guyana"
+    "timeZone": "America/Guyana",
+    "isoNumeric": "328",
+    "areaKm2": 214969
   },
   {
     "code": "HK",
@@ -645,7 +787,9 @@
     "lat": 22.267,
     "lng": 114.188,
     "continent": "asia",
-    "timeZone": "Asia/Hong_Kong"
+    "timeZone": "Asia/Hong_Kong",
+    "isoNumeric": "344",
+    "areaKm2": 1104
   },
   {
     "code": "HN",
@@ -654,7 +798,9 @@
     "lat": 15,
     "lng": -86.5,
     "continent": "north-america",
-    "timeZone": "America/Tegucigalpa"
+    "timeZone": "America/Tegucigalpa",
+    "isoNumeric": "340",
+    "areaKm2": 112492
   },
   {
     "code": "HR",
@@ -663,7 +809,9 @@
     "lat": 45.16666666,
     "lng": 15.5,
     "continent": "europe",
-    "timeZone": "Europe/Belgrade"
+    "timeZone": "Europe/Belgrade",
+    "isoNumeric": "191",
+    "areaKm2": 56594
   },
   {
     "code": "HT",
@@ -672,7 +820,9 @@
     "lat": 19,
     "lng": -72.41666666,
     "continent": "north-america",
-    "timeZone": "America/Port-au-Prince"
+    "timeZone": "America/Port-au-Prince",
+    "isoNumeric": "332",
+    "areaKm2": 27750
   },
   {
     "code": "HU",
@@ -681,7 +831,9 @@
     "lat": 47,
     "lng": 20,
     "continent": "europe",
-    "timeZone": "Europe/Budapest"
+    "timeZone": "Europe/Budapest",
+    "isoNumeric": "348",
+    "areaKm2": 93028
   },
   {
     "code": "ID",
@@ -690,7 +842,9 @@
     "lat": -5,
     "lng": 120,
     "continent": "asia",
-    "timeZone": "Asia/Jakarta"
+    "timeZone": "Asia/Jakarta",
+    "isoNumeric": "360",
+    "areaKm2": 1904569
   },
   {
     "code": "IE",
@@ -699,7 +853,9 @@
     "lat": 53,
     "lng": -8,
     "continent": "europe",
-    "timeZone": "Europe/Dublin"
+    "timeZone": "Europe/Dublin",
+    "isoNumeric": "372",
+    "areaKm2": 70273
   },
   {
     "code": "IL",
@@ -708,7 +864,9 @@
     "lat": 31.47,
     "lng": 35.13,
     "continent": "asia",
-    "timeZone": "Asia/Jerusalem"
+    "timeZone": "Asia/Jerusalem",
+    "isoNumeric": "376",
+    "areaKm2": 20770
   },
   {
     "code": "IN",
@@ -717,7 +875,9 @@
     "lat": 20,
     "lng": 77,
     "continent": "asia",
-    "timeZone": "Asia/Kolkata"
+    "timeZone": "Asia/Kolkata",
+    "isoNumeric": "356",
+    "areaKm2": 3287590
   },
   {
     "code": "IQ",
@@ -726,7 +886,9 @@
     "lat": 33,
     "lng": 44,
     "continent": "asia",
-    "timeZone": "Asia/Baghdad"
+    "timeZone": "Asia/Baghdad",
+    "isoNumeric": "368",
+    "areaKm2": 438317
   },
   {
     "code": "IR",
@@ -735,7 +897,9 @@
     "lat": 32,
     "lng": 53,
     "continent": "asia",
-    "timeZone": "Asia/Tehran"
+    "timeZone": "Asia/Tehran",
+    "isoNumeric": "364",
+    "areaKm2": 1648195
   },
   {
     "code": "IS",
@@ -744,7 +908,9 @@
     "lat": 65,
     "lng": -18,
     "continent": "europe",
-    "timeZone": "Africa/Abidjan"
+    "timeZone": "Africa/Abidjan",
+    "isoNumeric": "352",
+    "areaKm2": 103000
   },
   {
     "code": "IT",
@@ -753,7 +919,9 @@
     "lat": 42.83333333,
     "lng": 12.83333333,
     "continent": "europe",
-    "timeZone": "Europe/Rome"
+    "timeZone": "Europe/Rome",
+    "isoNumeric": "380",
+    "areaKm2": 301336
   },
   {
     "code": "JM",
@@ -762,7 +930,9 @@
     "lat": 18.25,
     "lng": -77.5,
     "continent": "north-america",
-    "timeZone": "America/Jamaica"
+    "timeZone": "America/Jamaica",
+    "isoNumeric": "388",
+    "areaKm2": 10991
   },
   {
     "code": "JO",
@@ -771,7 +941,9 @@
     "lat": 31,
     "lng": 36,
     "continent": "asia",
-    "timeZone": "Asia/Amman"
+    "timeZone": "Asia/Amman",
+    "isoNumeric": "400",
+    "areaKm2": 89342
   },
   {
     "code": "JP",
@@ -780,7 +952,9 @@
     "lat": 36,
     "lng": 138,
     "continent": "asia",
-    "timeZone": "Asia/Tokyo"
+    "timeZone": "Asia/Tokyo",
+    "isoNumeric": "392",
+    "areaKm2": 377930
   },
   {
     "code": "KE",
@@ -789,7 +963,9 @@
     "lat": 1,
     "lng": 38,
     "continent": "africa",
-    "timeZone": "Africa/Nairobi"
+    "timeZone": "Africa/Nairobi",
+    "isoNumeric": "404",
+    "areaKm2": 580367
   },
   {
     "code": "KG",
@@ -798,7 +974,9 @@
     "lat": 41,
     "lng": 75,
     "continent": "asia",
-    "timeZone": "Asia/Bishkek"
+    "timeZone": "Asia/Bishkek",
+    "isoNumeric": "417",
+    "areaKm2": 199951
   },
   {
     "code": "KH",
@@ -807,7 +985,9 @@
     "lat": 13,
     "lng": 105,
     "continent": "asia",
-    "timeZone": "Asia/Bangkok"
+    "timeZone": "Asia/Bangkok",
+    "isoNumeric": "116",
+    "areaKm2": 181035
   },
   {
     "code": "KI",
@@ -816,7 +996,9 @@
     "lat": 1.87,
     "lng": -157.4,
     "continent": "oceania",
-    "timeZone": "Pacific/Kiritimati"
+    "timeZone": "Pacific/Kiritimati",
+    "isoNumeric": "296",
+    "areaKm2": 811
   },
   {
     "code": "KM",
@@ -825,7 +1007,9 @@
     "lat": -12.16666666,
     "lng": 44.25,
     "continent": "africa",
-    "timeZone": "Africa/Nairobi"
+    "timeZone": "Africa/Nairobi",
+    "isoNumeric": "174",
+    "areaKm2": 1862
   },
   {
     "code": "KN",
@@ -834,7 +1018,9 @@
     "lat": 17.33333333,
     "lng": -62.75,
     "continent": "north-america",
-    "timeZone": "America/Puerto_Rico"
+    "timeZone": "America/Puerto_Rico",
+    "isoNumeric": "659",
+    "areaKm2": 261
   },
   {
     "code": "KP",
@@ -843,7 +1029,9 @@
     "lat": 40,
     "lng": 127,
     "continent": "asia",
-    "timeZone": "Asia/Pyongyang"
+    "timeZone": "Asia/Pyongyang",
+    "isoNumeric": "408",
+    "areaKm2": 120538
   },
   {
     "code": "KR",
@@ -852,7 +1040,9 @@
     "lat": 37,
     "lng": 127.5,
     "continent": "asia",
-    "timeZone": "Asia/Seoul"
+    "timeZone": "Asia/Seoul",
+    "isoNumeric": "410",
+    "areaKm2": 100210
   },
   {
     "code": "KW",
@@ -861,7 +1051,9 @@
     "lat": 29.5,
     "lng": 45.75,
     "continent": "asia",
-    "timeZone": "Asia/Riyadh"
+    "timeZone": "Asia/Riyadh",
+    "isoNumeric": "414",
+    "areaKm2": 17818
   },
   {
     "code": "KZ",
@@ -870,7 +1062,9 @@
     "lat": 48,
     "lng": 68,
     "continent": "asia",
-    "timeZone": "Asia/Almaty"
+    "timeZone": "Asia/Almaty",
+    "isoNumeric": "398",
+    "areaKm2": 2724900
   },
   {
     "code": "LA",
@@ -879,7 +1073,9 @@
     "lat": 18,
     "lng": 105,
     "continent": "asia",
-    "timeZone": "Asia/Bangkok"
+    "timeZone": "Asia/Bangkok",
+    "isoNumeric": "418",
+    "areaKm2": 236800
   },
   {
     "code": "LB",
@@ -888,7 +1084,9 @@
     "lat": 33.83333333,
     "lng": 35.83333333,
     "continent": "asia",
-    "timeZone": "Asia/Beirut"
+    "timeZone": "Asia/Beirut",
+    "isoNumeric": "422",
+    "areaKm2": 10452
   },
   {
     "code": "LC",
@@ -897,7 +1095,9 @@
     "lat": 13.88333333,
     "lng": -60.96666666,
     "continent": "north-america",
-    "timeZone": "America/Puerto_Rico"
+    "timeZone": "America/Puerto_Rico",
+    "isoNumeric": "662",
+    "areaKm2": 616
   },
   {
     "code": "LI",
@@ -906,7 +1106,9 @@
     "lat": 47.26666666,
     "lng": 9.53333333,
     "continent": "europe",
-    "timeZone": "Europe/Zurich"
+    "timeZone": "Europe/Zurich",
+    "isoNumeric": "438",
+    "areaKm2": 160
   },
   {
     "code": "LK",
@@ -915,7 +1117,9 @@
     "lat": 7,
     "lng": 81,
     "continent": "asia",
-    "timeZone": "Asia/Colombo"
+    "timeZone": "Asia/Colombo",
+    "isoNumeric": "144",
+    "areaKm2": 65610
   },
   {
     "code": "LR",
@@ -924,7 +1128,9 @@
     "lat": 6.5,
     "lng": -9.5,
     "continent": "africa",
-    "timeZone": "Africa/Monrovia"
+    "timeZone": "Africa/Monrovia",
+    "isoNumeric": "430",
+    "areaKm2": 111369
   },
   {
     "code": "LS",
@@ -933,7 +1139,9 @@
     "lat": -29.5,
     "lng": 28.5,
     "continent": "africa",
-    "timeZone": "Africa/Johannesburg"
+    "timeZone": "Africa/Johannesburg",
+    "isoNumeric": "426",
+    "areaKm2": 30355
   },
   {
     "code": "LT",
@@ -942,7 +1150,9 @@
     "lat": 56,
     "lng": 24,
     "continent": "europe",
-    "timeZone": "Europe/Vilnius"
+    "timeZone": "Europe/Vilnius",
+    "isoNumeric": "440",
+    "areaKm2": 65300
   },
   {
     "code": "LU",
@@ -951,7 +1161,9 @@
     "lat": 49.75,
     "lng": 6.16666666,
     "continent": "europe",
-    "timeZone": "Europe/Brussels"
+    "timeZone": "Europe/Brussels",
+    "isoNumeric": "442",
+    "areaKm2": 2586
   },
   {
     "code": "LV",
@@ -960,7 +1172,9 @@
     "lat": 57,
     "lng": 25,
     "continent": "europe",
-    "timeZone": "Europe/Riga"
+    "timeZone": "Europe/Riga",
+    "isoNumeric": "428",
+    "areaKm2": 64559
   },
   {
     "code": "LY",
@@ -969,7 +1183,9 @@
     "lat": 25,
     "lng": 17,
     "continent": "africa",
-    "timeZone": "Africa/Tripoli"
+    "timeZone": "Africa/Tripoli",
+    "isoNumeric": "434",
+    "areaKm2": 1759540
   },
   {
     "code": "MA",
@@ -978,7 +1194,9 @@
     "lat": 32,
     "lng": -5,
     "continent": "africa",
-    "timeZone": "Africa/Casablanca"
+    "timeZone": "Africa/Casablanca",
+    "isoNumeric": "504",
+    "areaKm2": 446550
   },
   {
     "code": "MC",
@@ -987,7 +1205,9 @@
     "lat": 43.73333333,
     "lng": 7.4,
     "continent": "europe",
-    "timeZone": "Europe/Paris"
+    "timeZone": "Europe/Paris",
+    "isoNumeric": "492",
+    "areaKm2": 2.02
   },
   {
     "code": "MD",
@@ -996,7 +1216,9 @@
     "lat": 47,
     "lng": 29,
     "continent": "europe",
-    "timeZone": "Europe/Chisinau"
+    "timeZone": "Europe/Chisinau",
+    "isoNumeric": "498",
+    "areaKm2": 33846
   },
   {
     "code": "ME",
@@ -1005,7 +1227,9 @@
     "lat": 42.5,
     "lng": 19.3,
     "continent": "europe",
-    "timeZone": "Europe/Belgrade"
+    "timeZone": "Europe/Belgrade",
+    "isoNumeric": "499",
+    "areaKm2": 13812
   },
   {
     "code": "MG",
@@ -1014,7 +1238,9 @@
     "lat": -20,
     "lng": 47,
     "continent": "africa",
-    "timeZone": "Africa/Nairobi"
+    "timeZone": "Africa/Nairobi",
+    "isoNumeric": "450",
+    "areaKm2": 587041
   },
   {
     "code": "MH",
@@ -1023,7 +1249,9 @@
     "lat": 9,
     "lng": 168,
     "continent": "oceania",
-    "timeZone": "Pacific/Kwajalein"
+    "timeZone": "Pacific/Kwajalein",
+    "isoNumeric": "584",
+    "areaKm2": 181
   },
   {
     "code": "MK",
@@ -1032,7 +1260,9 @@
     "lat": 41.83333333,
     "lng": 22,
     "continent": "europe",
-    "timeZone": "Europe/Belgrade"
+    "timeZone": "Europe/Belgrade",
+    "isoNumeric": "807",
+    "areaKm2": 25713
   },
   {
     "code": "ML",
@@ -1041,7 +1271,9 @@
     "lat": 17,
     "lng": -4,
     "continent": "africa",
-    "timeZone": "Africa/Abidjan"
+    "timeZone": "Africa/Abidjan",
+    "isoNumeric": "466",
+    "areaKm2": 1240192
   },
   {
     "code": "MM",
@@ -1050,7 +1282,9 @@
     "lat": 22,
     "lng": 98,
     "continent": "asia",
-    "timeZone": "Asia/Yangon"
+    "timeZone": "Asia/Yangon",
+    "isoNumeric": "104",
+    "areaKm2": 676578
   },
   {
     "code": "MN",
@@ -1059,7 +1293,9 @@
     "lat": 46,
     "lng": 105,
     "continent": "asia",
-    "timeZone": "Asia/Ulaanbaatar"
+    "timeZone": "Asia/Ulaanbaatar",
+    "isoNumeric": "496",
+    "areaKm2": 1564110
   },
   {
     "code": "MR",
@@ -1068,7 +1304,9 @@
     "lat": 20,
     "lng": -12,
     "continent": "africa",
-    "timeZone": "Africa/Abidjan"
+    "timeZone": "Africa/Abidjan",
+    "isoNumeric": "478",
+    "areaKm2": 1030700
   },
   {
     "code": "MT",
@@ -1077,7 +1315,9 @@
     "lat": 35.83333333,
     "lng": 14.58333333,
     "continent": "europe",
-    "timeZone": "Europe/Malta"
+    "timeZone": "Europe/Malta",
+    "isoNumeric": "470",
+    "areaKm2": 316
   },
   {
     "code": "MU",
@@ -1086,7 +1326,9 @@
     "lat": -20.28333333,
     "lng": 57.55,
     "continent": "africa",
-    "timeZone": "Indian/Mauritius"
+    "timeZone": "Indian/Mauritius",
+    "isoNumeric": "480",
+    "areaKm2": 2040
   },
   {
     "code": "MV",
@@ -1095,7 +1337,9 @@
     "lat": 3.25,
     "lng": 73,
     "continent": "asia",
-    "timeZone": "Indian/Maldives"
+    "timeZone": "Indian/Maldives",
+    "isoNumeric": "462",
+    "areaKm2": 300
   },
   {
     "code": "MW",
@@ -1104,7 +1348,9 @@
     "lat": -13.5,
     "lng": 34,
     "continent": "africa",
-    "timeZone": "Africa/Maputo"
+    "timeZone": "Africa/Maputo",
+    "isoNumeric": "454",
+    "areaKm2": 118484
   },
   {
     "code": "MX",
@@ -1113,7 +1359,9 @@
     "lat": 23,
     "lng": -102,
     "continent": "north-america",
-    "timeZone": "America/Mexico_City"
+    "timeZone": "America/Mexico_City",
+    "isoNumeric": "484",
+    "areaKm2": 1964375
   },
   {
     "code": "MY",
@@ -1122,7 +1370,9 @@
     "lat": 2.5,
     "lng": 112.5,
     "continent": "asia",
-    "timeZone": "Asia/Singapore"
+    "timeZone": "Asia/Singapore",
+    "isoNumeric": "458",
+    "areaKm2": 330803
   },
   {
     "code": "MZ",
@@ -1131,7 +1381,9 @@
     "lat": -18.25,
     "lng": 35,
     "continent": "africa",
-    "timeZone": "Africa/Maputo"
+    "timeZone": "Africa/Maputo",
+    "isoNumeric": "508",
+    "areaKm2": 801590
   },
   {
     "code": "NA",
@@ -1140,7 +1392,9 @@
     "lat": -22,
     "lng": 17,
     "continent": "africa",
-    "timeZone": "Africa/Windhoek"
+    "timeZone": "Africa/Windhoek",
+    "isoNumeric": "516",
+    "areaKm2": 825615
   },
   {
     "code": "NE",
@@ -1149,7 +1403,9 @@
     "lat": 16,
     "lng": 8,
     "continent": "africa",
-    "timeZone": "Africa/Lagos"
+    "timeZone": "Africa/Lagos",
+    "isoNumeric": "562",
+    "areaKm2": 1267000
   },
   {
     "code": "NG",
@@ -1158,7 +1414,9 @@
     "lat": 10,
     "lng": 8,
     "continent": "africa",
-    "timeZone": "Africa/Lagos"
+    "timeZone": "Africa/Lagos",
+    "isoNumeric": "566",
+    "areaKm2": 923768
   },
   {
     "code": "NI",
@@ -1167,7 +1425,9 @@
     "lat": 13,
     "lng": -85,
     "continent": "north-america",
-    "timeZone": "America/Managua"
+    "timeZone": "America/Managua",
+    "isoNumeric": "558",
+    "areaKm2": 130373
   },
   {
     "code": "NL",
@@ -1176,7 +1436,9 @@
     "lat": 52.5,
     "lng": 5.75,
     "continent": "europe",
-    "timeZone": "Europe/Brussels"
+    "timeZone": "Europe/Brussels",
+    "isoNumeric": "528",
+    "areaKm2": 41850
   },
   {
     "code": "NO",
@@ -1185,7 +1447,9 @@
     "lat": 62,
     "lng": 10,
     "continent": "europe",
-    "timeZone": "Europe/Berlin"
+    "timeZone": "Europe/Berlin",
+    "isoNumeric": "578",
+    "areaKm2": 323802
   },
   {
     "code": "NP",
@@ -1194,7 +1458,9 @@
     "lat": 28,
     "lng": 84,
     "continent": "asia",
-    "timeZone": "Asia/Kathmandu"
+    "timeZone": "Asia/Kathmandu",
+    "isoNumeric": "524",
+    "areaKm2": 147181
   },
   {
     "code": "NR",
@@ -1203,7 +1469,9 @@
     "lat": -0.53333333,
     "lng": 166.91666666,
     "continent": "oceania",
-    "timeZone": "Pacific/Nauru"
+    "timeZone": "Pacific/Nauru",
+    "isoNumeric": "520",
+    "areaKm2": 21
   },
   {
     "code": "NZ",
@@ -1212,7 +1480,9 @@
     "lat": -41,
     "lng": 174,
     "continent": "oceania",
-    "timeZone": "Pacific/Auckland"
+    "timeZone": "Pacific/Auckland",
+    "isoNumeric": "554",
+    "areaKm2": 270467
   },
   {
     "code": "OM",
@@ -1221,7 +1491,9 @@
     "lat": 21,
     "lng": 57,
     "continent": "asia",
-    "timeZone": "Asia/Dubai"
+    "timeZone": "Asia/Dubai",
+    "isoNumeric": "512",
+    "areaKm2": 309500
   },
   {
     "code": "PA",
@@ -1230,7 +1502,9 @@
     "lat": 9,
     "lng": -80,
     "continent": "north-america",
-    "timeZone": "America/Panama"
+    "timeZone": "America/Panama",
+    "isoNumeric": "591",
+    "areaKm2": 75417
   },
   {
     "code": "PE",
@@ -1239,7 +1513,9 @@
     "lat": -10,
     "lng": -76,
     "continent": "south-america",
-    "timeZone": "America/Lima"
+    "timeZone": "America/Lima",
+    "isoNumeric": "604",
+    "areaKm2": 1285216
   },
   {
     "code": "PG",
@@ -1248,7 +1524,9 @@
     "lat": -6,
     "lng": 147,
     "continent": "oceania",
-    "timeZone": "Pacific/Port_Moresby"
+    "timeZone": "Pacific/Port_Moresby",
+    "isoNumeric": "598",
+    "areaKm2": 462840
   },
   {
     "code": "PH",
@@ -1257,7 +1535,9 @@
     "lat": 13,
     "lng": 122,
     "continent": "asia",
-    "timeZone": "Asia/Manila"
+    "timeZone": "Asia/Manila",
+    "isoNumeric": "608",
+    "areaKm2": 342353
   },
   {
     "code": "PK",
@@ -1266,7 +1546,9 @@
     "lat": 30,
     "lng": 70,
     "continent": "asia",
-    "timeZone": "Asia/Karachi"
+    "timeZone": "Asia/Karachi",
+    "isoNumeric": "586",
+    "areaKm2": 881912
   },
   {
     "code": "PL",
@@ -1275,7 +1557,9 @@
     "lat": 52,
     "lng": 20,
     "continent": "europe",
-    "timeZone": "Europe/Warsaw"
+    "timeZone": "Europe/Warsaw",
+    "isoNumeric": "616",
+    "areaKm2": 312679
   },
   {
     "code": "PT",
@@ -1284,7 +1568,9 @@
     "lat": 39.5,
     "lng": -8,
     "continent": "europe",
-    "timeZone": "Europe/Lisbon"
+    "timeZone": "Europe/Lisbon",
+    "isoNumeric": "620",
+    "areaKm2": 92090
   },
   {
     "code": "PW",
@@ -1293,7 +1579,9 @@
     "lat": 7.5,
     "lng": 134.5,
     "continent": "oceania",
-    "timeZone": "Pacific/Palau"
+    "timeZone": "Pacific/Palau",
+    "isoNumeric": "585",
+    "areaKm2": 459
   },
   {
     "code": "PY",
@@ -1302,7 +1590,9 @@
     "lat": -23,
     "lng": -58,
     "continent": "south-america",
-    "timeZone": "America/Asuncion"
+    "timeZone": "America/Asuncion",
+    "isoNumeric": "600",
+    "areaKm2": 406752
   },
   {
     "code": "QA",
@@ -1311,7 +1601,9 @@
     "lat": 25.5,
     "lng": 51.25,
     "continent": "asia",
-    "timeZone": "Asia/Qatar"
+    "timeZone": "Asia/Qatar",
+    "isoNumeric": "634",
+    "areaKm2": 11586
   },
   {
     "code": "RO",
@@ -1320,7 +1612,9 @@
     "lat": 46,
     "lng": 25,
     "continent": "europe",
-    "timeZone": "Europe/Bucharest"
+    "timeZone": "Europe/Bucharest",
+    "isoNumeric": "642",
+    "areaKm2": 238391
   },
   {
     "code": "RS",
@@ -1329,7 +1623,9 @@
     "lat": 44,
     "lng": 21,
     "continent": "europe",
-    "timeZone": "Europe/Belgrade"
+    "timeZone": "Europe/Belgrade",
+    "isoNumeric": "688",
+    "areaKm2": 88361
   },
   {
     "code": "RU",
@@ -1338,7 +1634,9 @@
     "lat": 60,
     "lng": 100,
     "continent": "europe",
-    "timeZone": "Europe/Moscow"
+    "timeZone": "Europe/Moscow",
+    "isoNumeric": "643",
+    "areaKm2": 17098242
   },
   {
     "code": "RW",
@@ -1347,7 +1645,9 @@
     "lat": -2,
     "lng": 30,
     "continent": "africa",
-    "timeZone": "Africa/Maputo"
+    "timeZone": "Africa/Maputo",
+    "isoNumeric": "646",
+    "areaKm2": 26338
   },
   {
     "code": "SA",
@@ -1356,7 +1656,9 @@
     "lat": 25,
     "lng": 45,
     "continent": "asia",
-    "timeZone": "Asia/Riyadh"
+    "timeZone": "Asia/Riyadh",
+    "isoNumeric": "682",
+    "areaKm2": 2149690
   },
   {
     "code": "SB",
@@ -1365,7 +1667,9 @@
     "lat": -8,
     "lng": 159,
     "continent": "oceania",
-    "timeZone": "Pacific/Guadalcanal"
+    "timeZone": "Pacific/Guadalcanal",
+    "isoNumeric": "090",
+    "areaKm2": 28896
   },
   {
     "code": "SC",
@@ -1374,7 +1678,9 @@
     "lat": -4.58333333,
     "lng": 55.66666666,
     "continent": "africa",
-    "timeZone": "Asia/Dubai"
+    "timeZone": "Asia/Dubai",
+    "isoNumeric": "690",
+    "areaKm2": 452
   },
   {
     "code": "SD",
@@ -1383,7 +1689,9 @@
     "lat": 15,
     "lng": 30,
     "continent": "africa",
-    "timeZone": "Africa/Khartoum"
+    "timeZone": "Africa/Khartoum",
+    "isoNumeric": "729",
+    "areaKm2": 1886068
   },
   {
     "code": "SE",
@@ -1392,7 +1700,9 @@
     "lat": 62,
     "lng": 15,
     "continent": "europe",
-    "timeZone": "Europe/Berlin"
+    "timeZone": "Europe/Berlin",
+    "isoNumeric": "752",
+    "areaKm2": 450295
   },
   {
     "code": "SG",
@@ -1401,7 +1711,9 @@
     "lat": 1.36666666,
     "lng": 103.8,
     "continent": "asia",
-    "timeZone": "Asia/Singapore"
+    "timeZone": "Asia/Singapore",
+    "isoNumeric": "702",
+    "areaKm2": 710
   },
   {
     "code": "SI",
@@ -1410,7 +1722,9 @@
     "lat": 46.11666666,
     "lng": 14.81666666,
     "continent": "europe",
-    "timeZone": "Europe/Belgrade"
+    "timeZone": "Europe/Belgrade",
+    "isoNumeric": "705",
+    "areaKm2": 20273
   },
   {
     "code": "SK",
@@ -1419,7 +1733,9 @@
     "lat": 48.66666666,
     "lng": 19.5,
     "continent": "europe",
-    "timeZone": "Europe/Prague"
+    "timeZone": "Europe/Prague",
+    "isoNumeric": "703",
+    "areaKm2": 49037
   },
   {
     "code": "SL",
@@ -1428,7 +1744,9 @@
     "lat": 8.5,
     "lng": -11.5,
     "continent": "africa",
-    "timeZone": "Africa/Abidjan"
+    "timeZone": "Africa/Abidjan",
+    "isoNumeric": "694",
+    "areaKm2": 71740
   },
   {
     "code": "SM",
@@ -1437,7 +1755,9 @@
     "lat": 43.76666666,
     "lng": 12.41666666,
     "continent": "europe",
-    "timeZone": "Europe/Rome"
+    "timeZone": "Europe/Rome",
+    "isoNumeric": "674",
+    "areaKm2": 61
   },
   {
     "code": "SN",
@@ -1446,7 +1766,9 @@
     "lat": 14,
     "lng": -14,
     "continent": "africa",
-    "timeZone": "Africa/Abidjan"
+    "timeZone": "Africa/Abidjan",
+    "isoNumeric": "686",
+    "areaKm2": 196722
   },
   {
     "code": "SO",
@@ -1455,7 +1777,9 @@
     "lat": 10,
     "lng": 49,
     "continent": "africa",
-    "timeZone": "Africa/Nairobi"
+    "timeZone": "Africa/Nairobi",
+    "isoNumeric": "706",
+    "areaKm2": 637657
   },
   {
     "code": "SR",
@@ -1464,7 +1788,9 @@
     "lat": 4,
     "lng": -56,
     "continent": "south-america",
-    "timeZone": "America/Paramaribo"
+    "timeZone": "America/Paramaribo",
+    "isoNumeric": "740",
+    "areaKm2": 163820
   },
   {
     "code": "SS",
@@ -1473,7 +1799,9 @@
     "lat": 7,
     "lng": 30,
     "continent": "africa",
-    "timeZone": "Africa/Juba"
+    "timeZone": "Africa/Juba",
+    "isoNumeric": "728",
+    "areaKm2": 619745
   },
   {
     "code": "ST",
@@ -1482,7 +1810,9 @@
     "lat": 1,
     "lng": 7,
     "continent": "africa",
-    "timeZone": "Africa/Sao_Tome"
+    "timeZone": "Africa/Sao_Tome",
+    "isoNumeric": "678",
+    "areaKm2": 964
   },
   {
     "code": "SV",
@@ -1491,7 +1821,9 @@
     "lat": 13.83333333,
     "lng": -88.91666666,
     "continent": "north-america",
-    "timeZone": "America/El_Salvador"
+    "timeZone": "America/El_Salvador",
+    "isoNumeric": "222",
+    "areaKm2": 21041
   },
   {
     "code": "SY",
@@ -1500,7 +1832,9 @@
     "lat": 35,
     "lng": 38,
     "continent": "asia",
-    "timeZone": "Asia/Damascus"
+    "timeZone": "Asia/Damascus",
+    "isoNumeric": "760",
+    "areaKm2": 185180
   },
   {
     "code": "SZ",
@@ -1509,7 +1843,9 @@
     "lat": -26.5,
     "lng": 31.5,
     "continent": "africa",
-    "timeZone": "Africa/Johannesburg"
+    "timeZone": "Africa/Johannesburg",
+    "isoNumeric": "748",
+    "areaKm2": 17364
   },
   {
     "code": "TD",
@@ -1518,7 +1854,9 @@
     "lat": 15,
     "lng": 19,
     "continent": "africa",
-    "timeZone": "Africa/Ndjamena"
+    "timeZone": "Africa/Ndjamena",
+    "isoNumeric": "148",
+    "areaKm2": 1284000
   },
   {
     "code": "TG",
@@ -1527,7 +1865,9 @@
     "lat": 8,
     "lng": 1.16666666,
     "continent": "africa",
-    "timeZone": "Africa/Abidjan"
+    "timeZone": "Africa/Abidjan",
+    "isoNumeric": "768",
+    "areaKm2": 56785
   },
   {
     "code": "TH",
@@ -1536,7 +1876,9 @@
     "lat": 15,
     "lng": 100,
     "continent": "asia",
-    "timeZone": "Asia/Bangkok"
+    "timeZone": "Asia/Bangkok",
+    "isoNumeric": "764",
+    "areaKm2": 513120
   },
   {
     "code": "TJ",
@@ -1545,7 +1887,9 @@
     "lat": 39,
     "lng": 71,
     "continent": "asia",
-    "timeZone": "Asia/Dushanbe"
+    "timeZone": "Asia/Dushanbe",
+    "isoNumeric": "762",
+    "areaKm2": 143100
   },
   {
     "code": "TL",
@@ -1554,7 +1898,9 @@
     "lat": -8.83333333,
     "lng": 125.91666666,
     "continent": "asia",
-    "timeZone": "Asia/Dili"
+    "timeZone": "Asia/Dili",
+    "isoNumeric": "626",
+    "areaKm2": 14874
   },
   {
     "code": "TM",
@@ -1563,7 +1909,9 @@
     "lat": 40,
     "lng": 60,
     "continent": "asia",
-    "timeZone": "Asia/Ashgabat"
+    "timeZone": "Asia/Ashgabat",
+    "isoNumeric": "795",
+    "areaKm2": 488100
   },
   {
     "code": "TN",
@@ -1572,7 +1920,9 @@
     "lat": 34,
     "lng": 9,
     "continent": "africa",
-    "timeZone": "Africa/Tunis"
+    "timeZone": "Africa/Tunis",
+    "isoNumeric": "788",
+    "areaKm2": 163610
   },
   {
     "code": "TO",
@@ -1581,7 +1931,9 @@
     "lat": -20,
     "lng": -175,
     "continent": "oceania",
-    "timeZone": "Pacific/Tongatapu"
+    "timeZone": "Pacific/Tongatapu",
+    "isoNumeric": "776",
+    "areaKm2": 747
   },
   {
     "code": "TR",
@@ -1590,7 +1942,9 @@
     "lat": 39,
     "lng": 35,
     "continent": "asia",
-    "timeZone": "Europe/Istanbul"
+    "timeZone": "Europe/Istanbul",
+    "isoNumeric": "792",
+    "areaKm2": 783562
   },
   {
     "code": "TT",
@@ -1599,7 +1953,9 @@
     "lat": 11,
     "lng": -61,
     "continent": "north-america",
-    "timeZone": "America/Puerto_Rico"
+    "timeZone": "America/Puerto_Rico",
+    "isoNumeric": "780",
+    "areaKm2": 5130
   },
   {
     "code": "TV",
@@ -1608,7 +1964,9 @@
     "lat": -8,
     "lng": 178,
     "continent": "oceania",
-    "timeZone": "Pacific/Tarawa"
+    "timeZone": "Pacific/Tarawa",
+    "isoNumeric": "798",
+    "areaKm2": 26
   },
   {
     "code": "TW",
@@ -1617,7 +1975,9 @@
     "lat": 23.5,
     "lng": 121,
     "continent": "asia",
-    "timeZone": "Asia/Taipei"
+    "timeZone": "Asia/Taipei",
+    "isoNumeric": "158",
+    "areaKm2": 36193
   },
   {
     "code": "TZ",
@@ -1626,7 +1986,9 @@
     "lat": -6,
     "lng": 35,
     "continent": "africa",
-    "timeZone": "Africa/Nairobi"
+    "timeZone": "Africa/Nairobi",
+    "isoNumeric": "834",
+    "areaKm2": 945087
   },
   {
     "code": "UA",
@@ -1635,7 +1997,9 @@
     "lat": 49,
     "lng": 32,
     "continent": "europe",
-    "timeZone": "Europe/Kyiv"
+    "timeZone": "Europe/Kyiv",
+    "isoNumeric": "804",
+    "areaKm2": 603500
   },
   {
     "code": "UG",
@@ -1644,7 +2008,9 @@
     "lat": 1,
     "lng": 32,
     "continent": "africa",
-    "timeZone": "Africa/Nairobi"
+    "timeZone": "Africa/Nairobi",
+    "isoNumeric": "800",
+    "areaKm2": 241550
   },
   {
     "code": "US",
@@ -1653,7 +2019,9 @@
     "lat": 38,
     "lng": -97,
     "continent": "north-america",
-    "timeZone": "America/New_York"
+    "timeZone": "America/New_York",
+    "isoNumeric": "840",
+    "areaKm2": 9372610
   },
   {
     "code": "UY",
@@ -1662,7 +2030,9 @@
     "lat": -33,
     "lng": -56,
     "continent": "south-america",
-    "timeZone": "America/Montevideo"
+    "timeZone": "America/Montevideo",
+    "isoNumeric": "858",
+    "areaKm2": 181034
   },
   {
     "code": "UZ",
@@ -1671,7 +2041,9 @@
     "lat": 41,
     "lng": 64,
     "continent": "asia",
-    "timeZone": "Asia/Tashkent"
+    "timeZone": "Asia/Tashkent",
+    "isoNumeric": "860",
+    "areaKm2": 447400
   },
   {
     "code": "VA",
@@ -1680,7 +2052,9 @@
     "lat": 41.9,
     "lng": 12.45,
     "continent": "europe",
-    "timeZone": "Europe/Rome"
+    "timeZone": "Europe/Rome",
+    "isoNumeric": "336",
+    "areaKm2": 0.44
   },
   {
     "code": "VC",
@@ -1689,7 +2063,9 @@
     "lat": 13.25,
     "lng": -61.2,
     "continent": "north-america",
-    "timeZone": "America/Puerto_Rico"
+    "timeZone": "America/Puerto_Rico",
+    "isoNumeric": "670",
+    "areaKm2": 389
   },
   {
     "code": "VE",
@@ -1698,7 +2074,9 @@
     "lat": 8,
     "lng": -66,
     "continent": "south-america",
-    "timeZone": "America/Caracas"
+    "timeZone": "America/Caracas",
+    "isoNumeric": "862",
+    "areaKm2": 916445
   },
   {
     "code": "VN",
@@ -1707,7 +2085,9 @@
     "lat": 16.16666666,
     "lng": 107.83333333,
     "continent": "asia",
-    "timeZone": "Asia/Ho_Chi_Minh"
+    "timeZone": "Asia/Ho_Chi_Minh",
+    "isoNumeric": "704",
+    "areaKm2": 331212
   },
   {
     "code": "VU",
@@ -1716,7 +2096,9 @@
     "lat": -16,
     "lng": 167,
     "continent": "oceania",
-    "timeZone": "Pacific/Efate"
+    "timeZone": "Pacific/Efate",
+    "isoNumeric": "548",
+    "areaKm2": 12189
   },
   {
     "code": "WS",
@@ -1725,7 +2107,9 @@
     "lat": -13.58333333,
     "lng": -172.33333333,
     "continent": "oceania",
-    "timeZone": "Pacific/Apia"
+    "timeZone": "Pacific/Apia",
+    "isoNumeric": "882",
+    "areaKm2": 2842
   },
   {
     "code": "YE",
@@ -1734,7 +2118,9 @@
     "lat": 15,
     "lng": 48,
     "continent": "asia",
-    "timeZone": "Asia/Riyadh"
+    "timeZone": "Asia/Riyadh",
+    "isoNumeric": "887",
+    "areaKm2": 527968
   },
   {
     "code": "ZA",
@@ -1743,7 +2129,9 @@
     "lat": -29,
     "lng": 24,
     "continent": "africa",
-    "timeZone": "Africa/Johannesburg"
+    "timeZone": "Africa/Johannesburg",
+    "isoNumeric": "710",
+    "areaKm2": 1221037
   },
   {
     "code": "ZM",
@@ -1752,7 +2140,9 @@
     "lat": -15,
     "lng": 30,
     "continent": "africa",
-    "timeZone": "Africa/Maputo"
+    "timeZone": "Africa/Maputo",
+    "isoNumeric": "894",
+    "areaKm2": 752612
   },
   {
     "code": "ZW",
@@ -1761,6 +2151,8 @@
     "lat": -20,
     "lng": 30,
     "continent": "africa",
-    "timeZone": "Africa/Maputo"
+    "timeZone": "Africa/Maputo",
+    "isoNumeric": "716",
+    "areaKm2": 390757
   }
 ]

@@ -12,6 +12,7 @@ import {
   Raycaster,
   RingGeometry,
   Scene,
+  Sphere,
   SRGBColorSpace,
   Vector2,
   Vector3,
@@ -19,9 +20,18 @@ import {
 } from 'three';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import type { Country } from '../domain/types';
-import { latLngToVec3 } from '../domain/geo';
-import { createGlobe, solarMidnightLongitude, sunDirection, type Globe } from './Globe';
+import { latLngToVec3, vec3ToLatLng } from '../domain/geo';
+import { CountryLocator, type CountryShapeInput } from '../domain/countryShapes';
+import {
+  createGlobe,
+  GLOBE_RADIUS,
+  solarMidnightLongitude,
+  sunDirection,
+  type Globe,
+} from './Globe';
 import { CountryMarkers } from './CountryMarkers';
+import { CountryLabels } from './CountryLabels';
+import { CountryOutline } from './CountryOutline';
 import { SantaSleigh } from './SantaSleigh';
 import { GiftDrops } from './GiftDrops';
 import { Snowfall, SparkleTrail, createStarfield } from './effects';
@@ -45,6 +55,8 @@ const RELEASE_DISTANCE = 2.6;
 export interface WorldSceneOptions {
   readonly container: HTMLElement;
   readonly countries: readonly Country[];
+  /** Siluetas de los países: permiten seleccionar un país tocando su territorio. */
+  readonly shapes: readonly CountryShapeInput[];
   readonly reducedMotion: boolean;
   readonly onCountryClick: (index: number) => void;
 }
@@ -55,6 +67,15 @@ export interface WorldSceneOptions {
  */
 export class WorldScene {
   readonly markers: CountryMarkers;
+  private readonly labels: CountryLabels;
+  private readonly locator: CountryLocator;
+  private readonly selectedOutline = new CountryOutline('#ffd166', 0.95);
+  private readonly hoverOutline = new CountryOutline('#ffffff', 0.55);
+  private hoveredIndex = -1;
+  private readonly raycaster = new Raycaster();
+  private readonly pointer = new Vector2();
+  private readonly globeSphere = new Sphere(new Vector3(), GLOBE_RADIUS);
+  private readonly surfacePoint = new Vector3();
   private readonly renderer: WebGLRenderer;
   private readonly scene = new Scene();
   private readonly camera: PerspectiveCamera;
@@ -100,6 +121,8 @@ export class WorldScene {
 
     this.globe = createGlobe(this.renderer.capabilities.maxTextureSize);
     this.markers = new CountryMarkers(options.countries);
+    this.locator = new CountryLocator(options.shapes, options.countries);
+    this.labels = new CountryLabels(container, options.countries, options.onCountryClick);
     this.santa.object.scale.setScalar(SANTA_SCALE);
 
     this.scene.add(
@@ -108,6 +131,8 @@ export class WorldScene {
       this.sun,
       this.globe.group,
       this.markers.object,
+      this.selectedOutline.object,
+      this.hoverOutline.object,
       this.santa.object,
       this.gifts.object,
       this.trail.object,
@@ -143,6 +168,14 @@ export class WorldScene {
     // Mientras la cámara sigue a Santa (o vuelve), OrbitControls no la mueve.
     this.controls.enabled = !following && !this.releasing;
     this.onFollowChange?.(following);
+  }
+
+  /** Resalta un país: punto, nombre y contorno. */
+  setSelectedCountry(index: number): void {
+    this.markers.setSelected(index);
+    this.labels.setSelected(index);
+    this.selectedOutline.show(this.locator.polygonsOf(index));
+    if (index === this.hoveredIndex) this.hoverOutline.clear();
   }
 
   /** Gira la cámara hasta mirar un punto de la superficie. */
@@ -233,6 +266,8 @@ export class WorldScene {
 
     if (this.controls.enabled) this.controls.update();
     this.renderer.render(this.scene, this.camera);
+    const { clientWidth, clientHeight } = this.options.container;
+    this.labels.update(this.camera, clientWidth, clientHeight);
   }
 
   private updateCamera(delta: number, elapsed: number): void {
@@ -331,12 +366,37 @@ export class WorldScene {
     if (this.following) this.setFollowing(false);
   }
 
-  /** Clic (sin arrastrar) sobre un marcador → selecciona ese país. */
+  /**
+   * País bajo un punto de la pantalla: primero los marcadores (puntos y regalos)
+   * y, si no hay ninguno, el territorio del país en el mapa. -1 si es mar.
+   */
+  private countryAtScreen(clientX: number, clientY: number): number {
+    const canvas = this.renderer.domElement;
+    const rect = canvas.getBoundingClientRect();
+    this.pointer.set(
+      ((clientX - rect.left) / rect.width) * 2 - 1,
+      -((clientY - rect.top) / rect.height) * 2 + 1,
+    );
+    this.raycaster.setFromCamera(this.pointer, this.camera);
+    const surface = this.raycaster.ray.intersectSphere(this.globeSphere, this.surfacePoint);
+    const hit = this.raycaster.intersectObjects(this.markers.pickables, false)[0];
+    // Un punto del otro lado del planeta no cuenta: el globo lo tapa.
+    const hidden = hit && surface && hit.distance > this.camera.position.distanceTo(surface) + 0.05;
+    if (hit?.instanceId !== undefined && !hidden) return hit.instanceId;
+
+    if (!surface) return -1;
+    const { lat, lng } = vec3ToLatLng(surface);
+    return this.locator.pick(lat, lng);
+  }
+
+  /**
+   * Clic o toque (sin arrastrar) sobre un país → lo selecciona.
+   * Con ratón, al pasar por encima se dibuja su contorno y el cursor cambia.
+   */
   private setupPicking(): void {
-    const raycaster = new Raycaster();
-    const pointer = new Vector2();
     const canvas = this.renderer.domElement;
     let downAt: { x: number; y: number } | null = null;
+    let hoverQueued: PointerEvent | null = null;
 
     canvas.addEventListener('pointerdown', (e) => {
       downAt = { x: e.clientX, y: e.clientY };
@@ -346,17 +406,34 @@ export class WorldScene {
       const moved = Math.hypot(e.clientX - downAt.x, e.clientY - downAt.y);
       downAt = null;
       if (moved > CLICK_MAX_DRAG_PX) return;
-
-      const rect = canvas.getBoundingClientRect();
-      pointer.set(
-        ((e.clientX - rect.left) / rect.width) * 2 - 1,
-        -((e.clientY - rect.top) / rect.height) * 2 + 1,
-      );
-      raycaster.setFromCamera(pointer, this.camera);
-      raycaster.params.Points = { threshold: 0.02 };
-      const hit = raycaster.intersectObjects(this.markers.pickables, false)[0];
-      if (hit?.instanceId !== undefined) this.options.onCountryClick(hit.instanceId);
+      const index = this.countryAtScreen(e.clientX, e.clientY);
+      if (index >= 0) this.options.onCountryClick(index);
     });
+
+    canvas.addEventListener('pointermove', (e) => {
+      if (e.pointerType !== 'mouse' || e.buttons !== 0) return;
+      // Como mucho una búsqueda por frame, aunque el ratón mande más eventos.
+      if (!hoverQueued) {
+        requestAnimationFrame(() => {
+          if (hoverQueued)
+            this.setHovered(this.countryAtScreen(hoverQueued.clientX, hoverQueued.clientY));
+          hoverQueued = null;
+        });
+      }
+      hoverQueued = e;
+    });
+    canvas.addEventListener('pointerleave', () => this.setHovered(-1));
+  }
+
+  private setHovered(index: number): void {
+    if (index === this.hoveredIndex) return;
+    this.hoveredIndex = index;
+    this.renderer.domElement.style.cursor = index >= 0 ? 'pointer' : '';
+    if (index >= 0 && !this.markers.isSelected(index)) {
+      this.hoverOutline.show(this.locator.polygonsOf(index));
+    } else {
+      this.hoverOutline.clear();
+    }
   }
 
   private resize(): void {

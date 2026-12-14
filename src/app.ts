@@ -13,6 +13,7 @@ import { latLngToVec3, surfaceDistanceKm } from './domain/geo';
 import { giftsDelivered } from './domain/gifts';
 import { countryFromUrl, shareText, urlForCountry } from './domain/share';
 import { formatInZone, zonedTimeToUtc } from './domain/timezone';
+import type { CountryShapeInput } from './domain/countryShapes';
 import type { ChartDataset, ChristmasFood, Country, Stop } from './domain/types';
 import { santaFlightAt } from './scene/santaPath';
 import { WorldScene } from './scene/WorldScene';
@@ -34,6 +35,7 @@ const MAX_ANIMATED_DELIVERIES_PER_FRAME = 6;
 
 export interface AppDependencies {
   readonly countries: readonly Country[];
+  readonly shapes: readonly CountryShapeInput[];
   readonly charts: ChartDataset;
   readonly food: Readonly<Record<string, ChristmasFood>>;
   readonly spotifyTrackIds: Readonly<Record<string, string>>;
@@ -107,6 +109,7 @@ export class App {
     this.scene = new WorldScene({
       container: deps.sceneContainer,
       countries,
+      shapes: deps.shapes,
       reducedMotion: window.matchMedia('(prefers-reduced-motion: reduce)').matches,
       onCountryClick: (index) => this.selectCountry(index, true),
     });
@@ -284,7 +287,7 @@ export class App {
       // La URL siempre apunta al país que se está viendo, lista para compartir.
       window.history.replaceState(null, '', urlForCountry(window.location.href, country.code));
     }
-    this.scene.markers.setSelected(index);
+    this.scene.setSelectedCountry(index);
     if (moveCamera) {
       this.scene.flyTo(this.scene.markers.positionOf(index));
       if (updateUrl) this.revealGlobeOnSmallScreens();

@@ -141,6 +141,10 @@ export class CountryMarkers {
     this.write(index, nowMs);
   }
 
+  isSelected(index: number): boolean {
+    return index === this.selectedIndex;
+  }
+
   setSelected(index: number): void {
     const previous = this.selectedIndex;
     this.selectedIndex = index;

@@ -10,7 +10,8 @@ Un globo terráqueo en 3D donde Santa Claus viaja en su trineo con nueve renos y
 - **Santa, trineo y renos** modelados solo con geometrías de Three.js (sin archivos 3D externos), con Rudolph y su nariz que brilla.
 - **Reparto por zona horaria** en 196 países de 6 continentes. Cada regalo cae del trineo al país y su punto cambia de dorado a rojo.
 - **Panel general** con la cuenta regresiva a la medianoche del 25 en tu zona horaria, el estado del viaje, el total de regalos entregados y el avance por continente.
-- **Ficha de cada país** (clic en su punto o buscador): hora local, a qué hora llega Santa allí y en tu hora, y el **top 5 de canciones navideñas más escuchadas** en Spotify.
+- **Nombres de los países sobre el globo**: se ven los de la cara visible y, si no caben, gana el país más grande; al acercar la cámara aparecen más. Se elige un país tocando su nombre, su territorio o su punto, y queda marcado con un contorno dorado (con ratón, el país bajo el cursor se resalta).
+- **Ficha de cada país** (clic en el país o buscador): hora local, a qué hora llega Santa allí y en tu hora, y el **top 5 de canciones navideñas más escuchadas** en Spotify.
 - **Mapa de villancicos**: colorea el globo según la canción navideña n.º 1 de cada país en Spotify, con leyenda y reproductor.
 - **Calendario de Adviento**: 24 puertas, una por día de diciembre; cada una descubre un país, su plato navideño y su villancico n.º 1.
 - **Compartir**: cada país tiene su enlace (`?pais=PE`) y un botón para enviarlo por WhatsApp o copiarlo.
@@ -47,6 +48,8 @@ src/
 │   ├── route.ts      Ruta de Santa y estado del viaje en cualquier instante.
 │   ├── countdown.ts  Días, horas, minutos y segundos restantes.
 │   ├── charts.ts     Qué top 5 mostrar (local, parcial o global).
+│   ├── countryShapes.ts  Qué país hay en una lat/long (siluetas y países pequeños).
+│   ├── labelLayout.ts    Qué nombres caben en pantalla sin taparse.
 │   └── geo.ts        Lat/long → 3D e interpolación por gran círculo.
 ├── core/
 │   └── clock.ts      Reloj real o simulado (patrón Strategy).
@@ -77,6 +80,8 @@ flowchart LR
 - **Relojes intercambiables.** El modo en vivo y la simulación solo cambian qué `Clock` se consulta; el resto del código no sabe en qué modo está.
 - **Rendimiento.** Los ~200 puntos de países son un único `InstancedMesh` (una llamada de dibujo). Los regalos usan un _pool_ de mallas reutilizables. El mapa se dibuja una vez en un `canvas` y se usa como textura.
 - **Sin descargas en tiempo de ejecución.** Mapa, modelos y datos van dentro del build; la app no depende de servicios externos.
+- **Nombres en HTML, no en 3D.** Los nombres son botones HTML colocados sobre la proyección de cada país: el texto se ve nítido a cualquier distancia, se puede tocar con facilidad y la elección de cuáles mostrar (`placeLabels`) es una función pura. Solo se recolocan cuando la cámara se mueve.
+- **Elegir un país por su territorio.** Un clic se proyecta sobre la esfera y `CountryLocator` busca qué silueta de Natural Earth contiene ese punto (con los países que cruzan el antimeridiano y los huecos de los polígonos). Los países demasiado pequeños para tener silueta a esa escala se encuentran por cercanía a su punto.
 - **Seguridad del DOM.** Los textos externos (títulos de canciones) se insertan con `textContent`, nunca con `innerHTML`.
 
 ### Cómo se calcula el viaje
