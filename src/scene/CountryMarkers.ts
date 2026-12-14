@@ -22,6 +22,8 @@ import { GLOBE_RADIUS } from './Globe';
 const COLOR_PENDING = new Color('#ffd166');
 const COLOR_AWAITING = new Color('#fff3c4');
 const COLOR_SELECTED = new Color('#ffffff');
+const COLOR_NO_DATA = new Color('#5b6b82');
+const PALETTE_SCALE = 1.9;
 const WRAP_COLORS = ['#e63946', '#2a9d8f', '#8338ec', '#3a86ff', '#fb5607', '#06d6a0'].map(
   (c) => new Color(c),
 );
@@ -69,6 +71,8 @@ export class CountryMarkers {
   private awaiting = new Set<number>();
   private selectedIndex = -1;
   private viewScale = 1;
+  /** Mapa de villancicos: color de cada país (null = país sin datos). */
+  private palette: readonly (Color | null)[] | null = null;
   private readonly matrix = new Matrix4();
   private readonly identity = new Quaternion();
   private readonly scaleVector = new Vector3();
@@ -151,6 +155,12 @@ export class CountryMarkers {
     for (const i of previous) this.write(i, nowMs);
   }
 
+  /** Activa (con un color por país) o desactiva el mapa de villancicos. */
+  setPalette(palette: readonly (Color | null)[] | null, nowMs: number): void {
+    this.palette = palette;
+    this.countries.forEach((_, i) => this.write(i, nowMs));
+  }
+
   /**
    * Ajusta el tamaño de las marcas a la altura de la cámara sobre el planeta:
    * 1 desde lejos, hasta 0.4 con la cámara pegada al trineo.
@@ -179,7 +189,12 @@ export class CountryMarkers {
     // Punto dorado (solo mientras el país espera).
     let dotScale = 0;
     let dotColor = COLOR_PENDING;
-    if (!delivered) {
+    if (this.palette) {
+      // Mapa de villancicos: todos los países con el color de su canción n.º 1.
+      const color = this.palette[i];
+      dotColor = color ?? COLOR_NO_DATA;
+      dotScale = (color ? PALETTE_SCALE : PALETTE_SCALE * 0.55) * (selected ? 1.5 : 1);
+    } else if (!delivered) {
       dotScale = selected ? SELECTED_SCALE : DOT_SCALE;
       if (this.awaiting.has(i)) {
         const wave = 0.5 + 0.5 * Math.sin((nowMs / AWAIT_PULSE_MS) * Math.PI * 2 + i);
@@ -190,14 +205,16 @@ export class CountryMarkers {
     }
     this.positionVector.copy(normal).multiplyScalar(GLOBE_RADIUS * 1.004);
     // Los puntos se encogen más que los regalos: de cerca solo deben insinuarse.
-    this.scaleVector.setScalar(dotScale * this.viewScale * this.viewScale);
+    // En el mapa de villancicos se ven siempre a tamaño completo.
+    const shrink = this.palette ? this.viewScale : this.viewScale * this.viewScale;
+    this.scaleVector.setScalar(dotScale * shrink);
     this.matrix.compose(this.positionVector, this.identity, this.scaleVector);
     this.dots.setMatrixAt(i, this.matrix);
     this.dots.setColorAt(i, dotColor);
 
     // Caja de regalo (solo cuando ya se entregó), con un salto elástico al llegar.
     let giftScale = 0;
-    if (delivered) {
+    if (delivered && !this.palette) {
       giftScale = GIFT_SIZE * this.viewScale * (selected ? SELECTED_SCALE : 1);
       const startedAt = this.popStartedAt.get(i);
       if (startedAt !== undefined) {

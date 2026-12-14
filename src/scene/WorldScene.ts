@@ -3,10 +3,14 @@ import {
   AmbientLight,
   Clock as FrameClock,
   DirectionalLight,
+  DoubleSide,
   HemisphereLight,
   Matrix4,
+  Mesh,
+  MeshBasicMaterial,
   PerspectiveCamera,
   Raycaster,
+  RingGeometry,
   Scene,
   SRGBColorSpace,
   Vector2,
@@ -15,6 +19,7 @@ import {
 } from 'three';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import type { Country } from '../domain/types';
+import { latLngToVec3 } from '../domain/geo';
 import { createGlobe, solarMidnightLongitude, sunDirection, type Globe } from './Globe';
 import { CountryMarkers } from './CountryMarkers';
 import { SantaSleigh } from './SantaSleigh';
@@ -71,6 +76,7 @@ export class WorldScene {
   /** El círculo sobre el Polo es más grande que el de las zonas: la cámara se aleja más. */
   private orbitScale = 1;
   private flyTarget: Vector3 | null = null;
+  private userPin: Mesh | null = null;
   private onFollowChange: ((following: boolean) => void) | null = null;
 
   constructor(private readonly options: WorldSceneOptions) {
@@ -174,6 +180,25 @@ export class WorldScene {
     this.santa.object.position.copy(this.santaPosition);
   }
 
+  /** Marca en el globo la posición del visitante (un anillo celeste que late). */
+  setUserLocation(lat: number, lng: number): void {
+    if (!this.userPin) {
+      this.userPin = new Mesh(
+        new RingGeometry(0.012, 0.018, 32),
+        new MeshBasicMaterial({
+          color: '#5ce1ff',
+          side: DoubleSide,
+          transparent: true,
+          toneMapped: false,
+        }),
+      );
+      this.scene.add(this.userPin);
+    }
+    const v = latLngToVec3(lat, lng, 1.003);
+    this.userPin.position.set(v.x, v.y, v.z);
+    this.userPin.lookAt(this.userPin.position.clone().multiplyScalar(2));
+  }
+
   /** Suelta un regalo desde el trineo hacia el país `index`. */
   dropGift(index: number, onLanded: () => void): void {
     this.gifts.drop(
@@ -194,6 +219,10 @@ export class WorldScene {
     const now = performance.now();
 
     this.santa.animate(elapsed);
+    if (this.userPin) {
+      const pulse = 1 + 0.25 * Math.sin(elapsed * 3);
+      this.userPin.scale.setScalar(pulse * Math.max(0.5, this.camera.position.length() - 1));
+    }
     this.gifts.update(now);
     this.markers.update(now);
     this.snow?.update(delta, elapsed);

@@ -42,6 +42,7 @@ export class CountryCard {
     private readonly food: Readonly<Record<string, ChristmasFood>>,
     private readonly trackIds: Readonly<Record<string, string>>,
     private readonly visitorTimeZone: string,
+    private readonly onShare: (stop: Stop, anchor: HTMLElement) => void,
   ) {}
 
   private shownCode = '';
@@ -72,6 +73,7 @@ export class CountryCard {
     this.root.replaceChildren(
       el('article', { className: 'country', attrs: { 'aria-live': 'polite' } }, [
         el('header', { className: 'country__header' }, [
+          this.shareButton(stop),
           el('span', {
             className: 'country__flag',
             text: country.flag,
@@ -102,6 +104,16 @@ export class CountryCard {
         ...this.songsSection(country.code),
       ]),
     );
+  }
+
+  private shareButton(stop: Stop): HTMLElement {
+    const button = el('button', {
+      className: 'country__share',
+      text: '📤 Compartir',
+      attrs: { type: 'button', title: `Compartir la Navidad de ${stop.country.name}` },
+    });
+    button.addEventListener('click', () => this.onShare(stop, button));
+    return button;
   }
 
   private setBadge(badge: HTMLElement, delivered: boolean): void {

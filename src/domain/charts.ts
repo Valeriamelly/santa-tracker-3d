@@ -1,4 +1,4 @@
-import type { ChartDataset, CountryChart } from './types';
+import type { ChartDataset, CountryChart, Song } from './types';
 import { songKey } from './spotify';
 
 export const GLOBAL_CHART_KEY = 'GLOBAL';
@@ -89,4 +89,75 @@ export function countriesWithChristmasCharts(dataset: ChartDataset): number {
   return Object.entries(dataset.countries).filter(
     ([code, chart]) => code !== GLOBAL_CHART_KEY && chart.songs.length > 0,
   ).length;
+}
+
+/** Qué suena primero en un país, para el mapa de villancicos. */
+export type NumberOne =
+  | { readonly kind: 'song'; readonly key: string; readonly song: Song }
+  /** Spotify publica chart, pero todavía no entra ningún villancico. */
+  | { readonly kind: 'none-yet' }
+  /** Spotify no publica chart para ese país. */
+  | { readonly kind: 'no-chart' };
+
+export interface SongMapEntry {
+  readonly key: string;
+  readonly title: string;
+  readonly artist: string;
+  readonly trackId?: string | undefined;
+  /** En cuántos países es el villancico n.º 1. */
+  readonly countries: number;
+}
+
+export interface SongMap {
+  /** Canciones con color propio, de la que es n.º 1 en más países a la que menos. */
+  readonly leaders: readonly SongMapEntry[];
+  /** Cuántos países tienen como n.º 1 una canción que no está entre las líderes. */
+  readonly othersCount: number;
+  readonly noneYetCount: number;
+  readonly byCountry: Readonly<Record<string, NumberOne>>;
+}
+
+/**
+ * Mapa de villancicos: la canción navideña n.º 1 de cada país. Las que lideran
+ * en más países reciben un color propio; el resto se agrupa como "otras".
+ */
+export function songMap(
+  dataset: ChartDataset,
+  countryCodes: readonly string[],
+  maxLeaders = 6,
+): SongMap {
+  const byCountry: Record<string, NumberOne> = {};
+  const counts = new Map<string, SongMapEntry>();
+  let noneYetCount = 0;
+  for (const code of countryCodes) {
+    const chart = dataset.countries[code];
+    const first = chart?.songs[0];
+    if (!chart) {
+      byCountry[code] = { kind: 'no-chart' };
+    } else if (!first) {
+      byCountry[code] = { kind: 'none-yet' };
+      noneYetCount++;
+    } else {
+      const key = songKey(first.title);
+      byCountry[code] = { kind: 'song', key, song: first };
+      const entry = counts.get(key);
+      counts.set(key, {
+        key,
+        title: entry?.title ?? first.title,
+        artist: entry?.artist ?? first.artist,
+        trackId: entry?.trackId ?? first.trackId,
+        countries: (entry?.countries ?? 0) + 1,
+      });
+    }
+  }
+  const ranked = [...counts.values()].sort(
+    (a, b) => b.countries - a.countries || a.title.localeCompare(b.title, 'es'),
+  );
+  // Solo se destaca una canción si es n.º 1 en al menos dos países.
+  const leaders = ranked.filter((e) => e.countries >= 2).slice(0, maxLeaders);
+  const leaderKeys = new Set(leaders.map((e) => e.key));
+  const othersCount = ranked
+    .filter((e) => !leaderKeys.has(e.key))
+    .reduce((n, e) => n + e.countries, 0);
+  return { leaders, othersCount, noneYetCount, byCountry };
 }

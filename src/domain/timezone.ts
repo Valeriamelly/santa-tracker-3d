@@ -43,6 +43,15 @@ export function utcOffsetMinutes(timeZone: string, instantUtc: number): number {
  * Convierte una hora local ("pared") de una zona a un instante UTC en ms.
  * Se hace en dos pasadas para acertar aunque el desfase cambie cerca de esa hora.
  */
+/** Año, mes (0-11) y día locales de un instante en una zona horaria. */
+export function zonedDateParts(
+  instantUtc: number,
+  timeZone: string,
+): { year: number; month: number; day: number } {
+  const local = new Date(instantUtc + utcOffsetMinutes(timeZone, instantUtc) * 60_000);
+  return { year: local.getUTCFullYear(), month: local.getUTCMonth(), day: local.getUTCDate() };
+}
+
 export function zonedTimeToUtc(
   timeZone: string,
   year: number,

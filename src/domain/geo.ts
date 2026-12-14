@@ -60,3 +60,11 @@ export function slerp(from: Vec3, to: Vec3, t: number): Vec3 {
 
 /** Suavizado ease-in-out para que el trineo acelere y frene en cada tramo. */
 export const easeInOut = (t: number): number => (t < 0.5 ? 2 * t * t : 1 - (-2 * t + 2) ** 2 / 2);
+
+const EARTH_RADIUS_KM = 6371;
+
+/** Distancia en km por la superficie entre dos direcciones (no hace falta normalizarlas). */
+export function surfaceDistanceKm(a: Vec3, b: Vec3): number {
+  const cos = Math.min(1, Math.max(-1, dot(normalize(a), normalize(b))));
+  return Math.acos(cos) * EARTH_RADIUS_KM;
+}

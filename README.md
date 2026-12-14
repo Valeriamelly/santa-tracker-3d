@@ -11,6 +11,10 @@ Un globo terráqueo en 3D donde Santa Claus viaja en su trineo con nueve renos y
 - **Reparto por zona horaria** en 196 países de 6 continentes. Cada regalo cae del trineo al país y su punto cambia de dorado a rojo.
 - **Panel general** con la cuenta regresiva a la medianoche del 25 en tu zona horaria, el estado del viaje, el total de regalos entregados y el avance por continente.
 - **Ficha de cada país** (clic en su punto o buscador): hora local, a qué hora llega Santa allí y en tu hora, y el **top 5 de canciones navideñas más escuchadas** en Spotify.
+- **Mapa de villancicos**: colorea el globo según la canción navideña n.º 1 de cada país en Spotify, con leyenda y reproductor.
+- **Calendario de Adviento**: 24 puertas, una por día de diciembre; cada una descubre un país, su plato navideño y su villancico n.º 1.
+- **Compartir**: cada país tiene su enlace (`?pais=PE`) y un botón para enviarlo por WhatsApp o copiarlo.
+- **Contador de regalos** (una cifra de fantasía, como la de NORAD) y **distancia de Santa** hasta ti, con la hora a la que llega a tu zona.
 - **Modo simulación** (el viaje de ~27 horas comprimido en 1, 3 o 10 minutos, con pausa y línea de tiempo) y **modo en vivo** (la hora real; durante el 24 y 25 de diciembre se ve el viaje de verdad).
 
 ## Cómo ejecutarlo

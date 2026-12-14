@@ -8,6 +8,12 @@
       content="Sigue a Santa Claus en 3D mientras reparte regalos país por país según la zona horaria."
     />
     <title>Santa Tracker 3D</title>
+    <meta property="og:title" content="Santa Tracker 3D 🎅" />
+    <meta
+      property="og:description"
+      content="Sigue a Santa en 3D país por país, escucha los villancicos más escuchados de cada país y descubre qué se come en Navidad en todo el mundo."
+    />
+    <meta property="og:type" content="website" />
     <link
       rel="icon"
       href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎅</text></svg>"
@@ -21,6 +27,14 @@
         <h1 id="countdown-title" class="panel__title">🎄 Cuenta regresiva para Navidad</h1>
         <div id="countdown" class="countdown" role="timer" aria-live="off"></div>
         <p id="countdown-note" class="muted"></p>
+        <div class="toolbar">
+          <button type="button" id="advent-open" class="toolbar__button">
+            📅 Calendario de Adviento
+          </button>
+          <button type="button" id="song-map-toggle" class="toolbar__button" aria-pressed="false">
+            🎶 Mapa de villancicos
+          </button>
+        </div>
 
         <div class="journey">
           <p id="journey-status" class="journey__status" aria-live="polite"></p>
@@ -33,6 +47,7 @@
             <div class="progress__bar" id="journey-bar"></div>
           </div>
           <p id="journey-count" class="muted"></p>
+          <div id="live-stats" class="live" aria-live="off"></div>
           <details class="continents-toggle">
             <summary>Avance por continente</summary>
             <ul id="continents" class="continents"></ul>
@@ -41,6 +56,13 @@
 
         <div id="waiting-extras" class="extras"></div>
       </section>
+
+      <section
+        id="song-map-legend"
+        class="panel panel--legend"
+        aria-labelledby="legend-title"
+        hidden
+      ></section>
 
       <section class="panel panel--country" aria-labelledby="country-title">
         <label class="search">
@@ -87,6 +109,8 @@
         <p id="journey-time" class="muted"></p>
       </section>
     </main>
+
+    <dialog id="advent" class="advent" aria-labelledby="advent-title"></dialog>
 
     <noscript>Esta página necesita JavaScript y WebGL.</noscript>
     <script type="module" src="/src/main.ts"></script>

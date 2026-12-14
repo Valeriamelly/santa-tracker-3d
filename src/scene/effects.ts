@@ -141,7 +141,8 @@ export class SparkleTrail {
           void main() {
             vLife = 1.0 - clamp(age / lifetime, 0.0, 1.0);
             vec4 mv = modelViewMatrix * vec4(position, 1.0);
-            gl_PointSize = 14.0 * vLife * (1.0 / -mv.z);
+            // Con la cámara pegada al trineo, sin tope cada chispa mediría ~90 px.
+            gl_PointSize = min(14.0 * vLife * (1.0 / -mv.z), 12.0 * vLife);
             gl_Position = projectionMatrix * mv;
           }
         `,
@@ -160,9 +161,9 @@ export class SparkleTrail {
 
   emit(position: Vector3): void {
     const i = this.cursor;
-    this.positions[i * 3] = position.x + (Math.random() - 0.5) * 0.01;
-    this.positions[i * 3 + 1] = position.y + (Math.random() - 0.5) * 0.01;
-    this.positions[i * 3 + 2] = position.z + (Math.random() - 0.5) * 0.01;
+    this.positions[i * 3] = position.x + (Math.random() - 0.5) * 0.006;
+    this.positions[i * 3 + 1] = position.y + (Math.random() - 0.5) * 0.006;
+    this.positions[i * 3 + 2] = position.z + (Math.random() - 0.5) * 0.006;
     this.ages[i] = 0;
     this.cursor = (this.cursor + 1) % this.count;
   }

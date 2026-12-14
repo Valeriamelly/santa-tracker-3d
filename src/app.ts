@@ -7,10 +7,20 @@ import {
   journeyWindow,
   type ZoneHub,
 } from './domain/route';
+import { openAdventDoors } from './domain/advent';
+import { resolveChart, songMap } from './domain/charts';
+import { latLngToVec3, surfaceDistanceKm } from './domain/geo';
+import { giftsDelivered } from './domain/gifts';
+import { countryFromUrl, shareText, urlForCountry } from './domain/share';
 import { formatInZone, zonedTimeToUtc } from './domain/timezone';
 import type { ChartDataset, ChristmasFood, Country, Stop } from './domain/types';
 import { santaFlightAt } from './scene/santaPath';
 import { WorldScene } from './scene/WorldScene';
+import { Color } from 'three';
+import { AdventCalendar } from './ui/AdventCalendar';
+import { LiveStats } from './ui/LiveStats';
+import { ShareMenu } from './ui/ShareMenu';
+import { LEADER_COLORS, NONE_YET_COLOR, OTHERS_COLOR, SongMapPanel } from './ui/SongMapPanel';
 import { CountdownPanel } from './ui/CountdownPanel';
 import { CountryCard } from './ui/CountryCard';
 import { setupCountrySearch } from './ui/CountrySearch';
@@ -56,6 +66,11 @@ export class App {
   private markersDeliveredUpTo = 0;
   private selectedIndex: number;
   private lastCardKey = '';
+  private readonly liveStats: LiveStats;
+  private readonly shareMenu = new ShareMenu();
+  private readonly visitorMidnightUtc: number;
+  /** Dónde está el visitante: su ubicación exacta si la dio, o el centro de su país. */
+  private userPlace: { lat: number; lng: number; label: string } | null = null;
 
   constructor(private readonly deps: AppDependencies) {
     const realNow = deps.now ?? Date.now;
@@ -119,6 +134,7 @@ export class App {
       deps.food,
       deps.spotifyTrackIds,
       this.visitorTimeZone,
+      (stop, anchor) => this.shareCountry(stop, anchor),
     );
     this.extras = new WaitingExtras({
       root: byId('waiting-extras'),
@@ -130,13 +146,117 @@ export class App {
     });
     setupCountrySearch(countries, (index) => this.selectCountry(index, true));
 
-    // Selección inicial: el país del visitante si se deduce de su zona horaria.
+    // Mapa de villancicos: un color por canción n.º 1.
+    const map = songMap(
+      deps.charts,
+      countries.map((c) => c.code),
+    );
+    const leaderColor = new Map(
+      map.leaders.map((e, i) => [e.key, LEADER_COLORS[i] ?? OTHERS_COLOR]),
+    );
+    const palette = countries.map((c) => {
+      const n = map.byCountry[c.code];
+      if (!n || n.kind === 'no-chart') return null;
+      if (n.kind === 'none-yet') return new Color(NONE_YET_COLOR);
+      return new Color(leaderColor.get(n.key) ?? OTHERS_COLOR);
+    });
+    new SongMapPanel(
+      {
+        toggle: byId<HTMLButtonElement>('song-map-toggle'),
+        legend: byId('song-map-legend'),
+        trackIds: deps.spotifyTrackIds,
+        onChange: (active) => {
+          this.scene.markers.setPalette(active ? palette : null, performance.now());
+          if (active) {
+            this.scene.setFollowing(false);
+            this.revealGlobeOnSmallScreens();
+          }
+        },
+      },
+      map,
+    );
+
+    new AdventCalendar({
+      dialog: byId<HTMLDialogElement>('advent'),
+      openButton: byId<HTMLButtonElement>('advent-open'),
+      countries,
+      charts: deps.charts,
+      food: deps.food,
+      trackIds: deps.spotifyTrackIds,
+      openDoors: () => openAdventDoors(this.realClock.now(), this.visitorTimeZone),
+      onShowCountry: (index) => this.selectCountry(index, true),
+    });
+
+    this.visitorMidnightUtc = zonedTimeToUtc(this.visitorTimeZone, year, 11, 25);
+    this.liveStats = new LiveStats(byId('live-stats'), () => this.locateVisitor());
+
+    // Selección inicial: el país pedido en la URL (?pais=PE) o el del visitante,
+    // deducido de su zona horaria.
     const visitorCountry = countries.findIndex((c) => c.timeZone === this.visitorTimeZone);
+    const home = countries[visitorCountry];
+    if (home) {
+      this.setUserPlace(home.lat, home.lng, `de ${home.name}`);
+    }
+    const fromUrl = countryFromUrl(window.location.search, new Set(countries.map((c) => c.code)));
+    const requested = fromUrl ? countries.findIndex((c) => c.code === fromUrl) : -1;
     this.selectedIndex =
-      visitorCountry >= 0 ? visitorCountry : countries.indexOf(this.route[0]!.country);
-    this.selectCountry(this.selectedIndex, false);
+      requested >= 0
+        ? requested
+        : visitorCountry >= 0
+          ? visitorCountry
+          : countries.indexOf(this.route[0]!.country);
+    this.selectCountry(this.selectedIndex, requested >= 0, false);
 
     this.setMode(this.mode);
+  }
+
+  /** En el celular los paneles van bajo el globo: se sube hasta él para ver el cambio. */
+  private revealGlobeOnSmallScreens(): void {
+    if (!window.matchMedia('(max-width: 900px)').matches) return;
+    const smooth = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    this.deps.sceneContainer.scrollIntoView({
+      behavior: smooth ? 'smooth' : 'auto',
+      block: 'start',
+    });
+  }
+
+  private setUserPlace(lat: number, lng: number, label: string): void {
+    this.userPlace = { lat, lng, label };
+    this.scene.setUserLocation(lat, lng);
+  }
+
+  /** Pide la ubicación exacta al navegador (solo cuando el visitante lo pulsa). */
+  private locateVisitor(): Promise<void> {
+    return new Promise((resolve, reject) => {
+      if (!('geolocation' in navigator)) {
+        reject(new Error('sin geolocalización'));
+        return;
+      }
+      navigator.geolocation.getCurrentPosition(
+        (position) => {
+          this.setUserPlace(position.coords.latitude, position.coords.longitude, 'de ti');
+          resolve();
+        },
+        reject,
+        { maximumAge: 600_000, timeout: 15_000 },
+      );
+    });
+  }
+
+  /** Comparte la Navidad de un país: menú nativo del teléfono o WhatsApp / copiar enlace. */
+  private shareCountry(stop: Stop, anchor: HTMLElement): void {
+    const { country } = stop;
+    const resolution = resolveChart(this.deps.charts, country.code);
+    const topSong = resolution.kind === 'global' ? null : (resolution.local.songs[0] ?? null);
+    const url = urlForCountry(window.location.href, country.code);
+    const text = shareText({
+      country,
+      arrival: formatInZone(stop.midnightUtc, country.timeZone),
+      topSong,
+      food: this.deps.food[country.code] ?? null,
+      url,
+    });
+    this.shareMenu.open(anchor, { title: `La Navidad de ${country.name}`, text, url });
   }
 
   start(): void {
@@ -157,10 +277,18 @@ export class App {
     this.scene.clearGifts();
   }
 
-  private selectCountry(index: number, moveCamera: boolean): void {
+  private selectCountry(index: number, moveCamera: boolean, updateUrl = true): void {
     this.selectedIndex = index;
+    const country = this.deps.countries[index];
+    if (updateUrl && country) {
+      // La URL siempre apunta al país que se está viendo, lista para compartir.
+      window.history.replaceState(null, '', urlForCountry(window.location.href, country.code));
+    }
     this.scene.markers.setSelected(index);
-    if (moveCamera) this.scene.flyTo(this.scene.markers.positionOf(index));
+    if (moveCamera) {
+      this.scene.flyTo(this.scene.markers.positionOf(index));
+      if (updateUrl) this.revealGlobeOnSmallScreens();
+    }
     this.lastCardKey = '';
   }
 
@@ -182,6 +310,22 @@ export class App {
     this.journey.update(state, flight);
     this.updateTimeline(worldNow);
     this.updateCard(worldNow);
+    this.updateLiveStats(state, flight.position, worldNow);
+  }
+
+  private updateLiveStats(
+    state: ReturnType<typeof journeyStateAt>,
+    santa: { x: number; y: number; z: number },
+    worldNow: number,
+  ): void {
+    const place = this.userPlace;
+    this.liveStats.update({
+      gifts: state.phase === 'waiting' ? null : giftsDelivered(state, this.route.length),
+      distanceKm: place ? surfaceDistanceKm(santa, latLngToVec3(place.lat, place.lng)) : null,
+      placeLabel: place?.label ?? '',
+      untilArrivalMs: place ? this.visitorMidnightUtc - worldNow : null,
+      simulated: this.mode === 'simulation',
+    });
   }
 
   /**
