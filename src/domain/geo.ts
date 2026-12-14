@@ -27,6 +27,15 @@ const add = (a: Vec3, b: Vec3): Vec3 => ({ x: a.x + b.x, y: a.y + b.y, z: a.z + 
 const length = (a: Vec3): number => Math.sqrt(dot(a, a));
 export const normalize = (a: Vec3): Vec3 => scale(a, 1 / (length(a) || 1));
 
+/** Inversa de latLngToVec3 (para un vector de cualquier longitud). */
+export function vec3ToLatLng(v: Vec3): { lat: number; lng: number } {
+  const n = normalize(v);
+  return {
+    lat: Math.asin(Math.max(-1, Math.min(1, n.y))) / DEG,
+    lng: Math.atan2(n.x, n.z) / DEG,
+  };
+}
+
 /**
  * Interpolación esférica entre dos direcciones (gran círculo). Devuelve un vector unitario.
  * Si los puntos son casi opuestos se rodea por el norte para evitar la ambigüedad.

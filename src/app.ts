@@ -1,23 +1,31 @@
 import { RealClock, SimulatedClock, type Clock } from './core/clock';
-import { buildRoute, christmasYearFor, journeyStateAt, journeyWindow } from './domain/route';
+import {
+  buildHubs,
+  buildRoute,
+  christmasYearFor,
+  journeyStateAt,
+  journeyWindow,
+  type ZoneHub,
+} from './domain/route';
 import { formatInZone, zonedTimeToUtc } from './domain/timezone';
-import type { ChartDataset, Country, Stop } from './domain/types';
-import { santaPoseAt } from './scene/santaPath';
+import type { ChartDataset, ChristmasFood, Country, Stop } from './domain/types';
+import { santaFlightAt } from './scene/santaPath';
 import { WorldScene } from './scene/WorldScene';
 import { CountdownPanel } from './ui/CountdownPanel';
 import { CountryCard } from './ui/CountryCard';
 import { setupCountrySearch } from './ui/CountrySearch';
 import { JourneyPanel } from './ui/JourneyPanel';
 import { TimeControls, type TimeMode } from './ui/TimeControls';
+import { WaitingExtras } from './ui/WaitingExtras';
 import { byId } from './ui/dom';
 
 /** Si el salto de entregas entre dos fotogramas supera esto, no se animan los regalos. */
 const MAX_ANIMATED_DELIVERIES_PER_FRAME = 6;
-const WAITING_ORBIT_DEG_PER_SEC = 8;
 
 export interface AppDependencies {
   readonly countries: readonly Country[];
   readonly charts: ChartDataset;
+  readonly food: Readonly<Record<string, ChristmasFood>>;
   readonly sceneContainer: HTMLElement;
   readonly now?: () => number;
 }
@@ -28,6 +36,9 @@ export interface AppDependencies {
  */
 export class App {
   private readonly route: readonly Stop[];
+  private readonly hubs: readonly ZoneHub[];
+  private readonly countryIndexByRoute: number[];
+  private awaitingHub = -2;
   private readonly stopByCountryIndex: Stop[];
   private readonly routeIndexByCountryIndex: number[];
   private readonly realClock: RealClock;
@@ -37,6 +48,7 @@ export class App {
   private readonly countdown: CountdownPanel;
   private readonly journey: JourneyPanel;
   private readonly card: CountryCard;
+  private readonly extras: WaitingExtras;
   private readonly controls: TimeControls;
   private readonly visitorTimeZone: string;
   private readonly window: { start: number; end: number };
@@ -52,6 +64,8 @@ export class App {
     const year = christmasYearFor(realNow());
     this.route = buildRoute(countries, year);
     this.window = journeyWindow(this.route);
+    this.hubs = buildHubs(this.route);
+    this.countryIndexByRoute = this.route.map((s) => countries.indexOf(s.country));
 
     const routeIndexByCode = new Map(this.route.map((s, i) => [s.country.code, i]));
     this.routeIndexByCountryIndex = countries.map((c) => routeIndexByCode.get(c.code) ?? -1);
@@ -96,8 +110,16 @@ export class App {
       byId('journey-count'),
       byId('continents'),
       this.route,
+      this.hubs,
     );
-    this.card = new CountryCard(byId('country-card'), deps.charts, this.visitorTimeZone);
+    this.card = new CountryCard(byId('country-card'), deps.charts, deps.food, this.visitorTimeZone);
+    this.extras = new WaitingExtras({
+      root: byId('waiting-extras'),
+      charts: deps.charts,
+      food: deps.food,
+      countries,
+      onShowCountry: (index) => this.selectCountry(index, true),
+    });
     setupCountrySearch(countries, (index) => this.selectCountry(index, true));
 
     // Selección inicial: el país del visitante si se deduce de su zona horaria.
@@ -139,14 +161,17 @@ export class App {
     const worldNow = this.activeClock.now();
     const state = journeyStateAt(this.route, worldNow);
 
+    const flight = santaFlightAt(this.hubs, worldNow, performance.now() / 1000);
+
     this.syncDeliveries(state.deliveredCount);
+    this.syncAwaiting(flight.hubIndex);
     this.scene.setWorldTime(worldNow);
-    const waitingAngle = (performance.now() / 1000) * WAITING_ORBIT_DEG_PER_SEC;
-    this.scene.setSantaPose(santaPoseAt(state, waitingAngle));
+    this.scene.setSantaPose(flight);
     this.scene.render();
 
-    this.countdown.update(realNow);
-    this.journey.update(state);
+    const christmasArrived = this.countdown.update(realNow);
+    this.extras.setVisible(!christmasArrived);
+    this.journey.update(state, flight);
     this.updateTimeline(worldNow);
     this.updateCard(worldNow);
   }
@@ -163,7 +188,7 @@ export class App {
 
     if (diff > 0 && diff <= MAX_ANIMATED_DELIVERIES_PER_FRAME) {
       for (let i = this.markersDeliveredUpTo; i < deliveredCount; i++) {
-        const countryIndex = this.deps.countries.indexOf(this.route[i]!.country);
+        const countryIndex = this.countryIndexByRoute[i] ?? -1;
         this.scene.dropGift(countryIndex, () =>
           this.scene.markers.setDelivered(countryIndex, true, performance.now()),
         );
@@ -172,10 +197,21 @@ export class App {
       this.scene.clearGifts();
       this.deps.countries.forEach((_, countryIndex) => {
         const routeIndex = this.routeIndexByCountryIndex[countryIndex] ?? -1;
-        this.scene.markers.setDelivered(countryIndex, routeIndex < deliveredCount, now);
+        this.scene.markers.setDelivered(countryIndex, routeIndex < deliveredCount, now, false);
       });
     }
     this.markersDeliveredUpTo = deliveredCount;
+  }
+
+  /** Los países de la zona hacia la que va Santa (o que sobrevuela) laten mientras esperan. */
+  private syncAwaiting(hubIndex: number): void {
+    if (hubIndex === this.awaitingHub) return;
+    this.awaitingHub = hubIndex;
+    const hub = this.hubs[hubIndex];
+    const indices = hub
+      ? this.countryIndexByRoute.slice(hub.firstStop, hub.firstStop + hub.stopCount)
+      : [];
+    this.scene.markers.setAwaiting(indices, performance.now());
   }
 
   private updateTimeline(worldNow: number): void {

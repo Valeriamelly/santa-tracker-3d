@@ -26,20 +26,22 @@ export class CountdownPanel {
     note.textContent = `Hasta la medianoche del 25 de diciembre en tu zona horaria (${visitorTimeZone}).`;
   }
 
-  update(nowUtc: number): void {
+  /** Actualiza los números y devuelve si la cuenta regresiva ya terminó. */
+  update(nowUtc: number): boolean {
     const c = countdownTo(this.targetUtc, nowUtc);
     const key = `${c.days}:${c.hours}:${c.minutes}:${c.seconds}`;
-    if (key === this.lastRendered) return;
+    if (key === this.lastRendered) return c.done;
     this.lastRendered = key;
 
     if (c.done) {
       this.root.classList.add('countdown--done');
       this.root.replaceChildren('🎁 ¡Feliz Navidad! 🎁');
-      return;
+      return true;
     }
     [c.days, c.hours, c.minutes, c.seconds].forEach((value, i) => {
       const node = this.values[i];
       if (node) node.textContent = String(value).padStart(2, '0');
     });
+    return false;
   }
 }

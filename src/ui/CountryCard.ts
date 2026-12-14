@@ -3,6 +3,7 @@ import { formatInZone } from '../domain/timezone';
 import {
   CONTINENT_LABELS,
   type ChartDataset,
+  type ChristmasFood,
   type CountryChart,
   type Song,
   type Stop,
@@ -48,6 +49,7 @@ export class CountryCard {
   constructor(
     private readonly root: HTMLElement,
     private readonly charts: ChartDataset,
+    private readonly food: Readonly<Record<string, ChristmasFood>>,
     private readonly visitorTimeZone: string,
   ) {}
 
@@ -85,9 +87,22 @@ export class CountryCard {
           el('dt', { text: 'En tu hora' }),
           el('dd', { text: formatInZone(stop.midnightUtc, this.visitorTimeZone) }),
         ]),
+        ...this.foodSection(country.code),
         ...this.songsSection(country.code),
       ]),
     );
+  }
+
+  private foodSection(code: string): HTMLElement[] {
+    const food = this.food[code];
+    if (!food) return [];
+    return [
+      el('h3', { text: '🍽️ En la mesa navideña' }),
+      el('div', { className: 'fact fact--card' }, [
+        el('p', { className: 'fact__dish', text: food.dish }),
+        el('p', { className: 'fact__text', text: food.fact }),
+      ]),
+    ];
   }
 
   private songsSection(code: string): HTMLElement[] {

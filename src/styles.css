@@ -178,6 +178,107 @@ body {
   height: 5px;
 }
 
+/* Mientras esperamos la Navidad: dato curioso y top mundial */
+.continents-toggle {
+  margin-top: 8px;
+  font-size: 0.82rem;
+}
+
+.continents-toggle summary {
+  cursor: pointer;
+  color: var(--muted);
+}
+
+.extras {
+  margin-top: 14px;
+  border-top: 1px solid var(--panel-border);
+  padding-top: 12px;
+  display: grid;
+  gap: 16px;
+}
+
+.extras[hidden] {
+  display: none;
+}
+
+.extras h2 {
+  font-size: 0.95rem;
+  margin: 0 0 8px;
+}
+
+.extras__heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.fact {
+  background: linear-gradient(135deg, rgba(255, 209, 102, 0.12), rgba(255, 77, 109, 0.1));
+  border: 1px solid rgba(255, 209, 102, 0.25);
+  border-radius: 12px;
+  padding: 10px 12px;
+  min-height: 132px;
+}
+
+.fact--card {
+  min-height: 0;
+  margin: 6px 0 4px;
+}
+
+.fact__link,
+.fact__button {
+  font: inherit;
+  cursor: pointer;
+  border: 0;
+  background: none;
+  color: var(--gold);
+  padding: 0;
+}
+
+.fact__link {
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-decoration: underline dotted;
+  text-underline-offset: 3px;
+}
+
+.fact__button {
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.fact__button:hover,
+.fact__link:hover {
+  color: var(--text);
+}
+
+.fact__dish {
+  margin: 4px 0 2px;
+  font-weight: 600;
+  font-size: 0.88rem;
+}
+
+.fact__text {
+  margin: 0;
+  font-size: 0.82rem;
+  line-height: 1.4;
+  color: #dde6f1;
+}
+
+.songs--compact li {
+  padding: 4px 0;
+  grid-template-columns: 22px 1fr auto;
+}
+
+.songs--compact .songs__title {
+  font-size: 0.84rem;
+}
+
+.songs--compact .songs__artist {
+  font-size: 0.74rem;
+}
+
 /* Tarjeta de país */
 .search input {
   width: 100%;

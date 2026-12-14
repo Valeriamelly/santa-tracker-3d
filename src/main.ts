@@ -1,6 +1,6 @@
 import './styles.css';
 import { App } from './app';
-import { charts, countries } from './data';
+import { charts, christmasFood, countries } from './data';
 import { byId } from './ui/dom';
 
 function supportsWebGL(): boolean {
@@ -13,7 +13,7 @@ function supportsWebGL(): boolean {
 }
 
 if (supportsWebGL()) {
-  new App({ countries, charts, sceneContainer: byId('scene') }).start();
+  new App({ countries, charts, food: christmasFood, sceneContainer: byId('scene') }).start();
 } else {
   const message = document.createElement('p');
   message.className = 'fatal';

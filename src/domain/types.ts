@@ -56,6 +56,12 @@ export interface ChartDataset {
   readonly countries: Readonly<Record<string, CountryChart>>;
 }
 
+/** Comida típica de Navidad de un país y un dato curioso sobre ella. */
+export interface ChristmasFood {
+  readonly dish: string;
+  readonly fact: string;
+}
+
 /** Una parada de Santa: un país y los instantes (ms UTC) relevantes. */
 export interface Stop {
   readonly country: Country;

@@ -180,7 +180,9 @@ function createReindeer(isRudolph: boolean, phase: number): Reindeer {
     ),
   );
   if (isRudolph) {
-    const glow = new PointLight('#ff2a2a', 2, 1.5);
+    // La intensidad y el alcance están en unidades del mundo (el trineo se
+    // escala a ~0.0075): un brillo rojo suave solo alrededor del trineo.
+    const glow = new PointLight('#ff2a2a', 0.0012, 0.08);
     glow.position.set(0, 0.42, 0.95);
     root.add(glow);
   }

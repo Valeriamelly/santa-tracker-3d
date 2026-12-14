@@ -80,6 +80,22 @@ export class Snowfall {
         depthWrite: false,
       }),
     );
+    // Con la cámara pegada al trineo, los copos cercanos se verían como manchas
+    // enormes: se desvanecen cuando están a menos de ~0.5 unidades de la cámara.
+    (this.object.material as PointsMaterial).onBeforeCompile = (shader) => {
+      shader.vertexShader = shader.vertexShader
+        .replace('void main() {', 'varying float vNearFade;\nvoid main() {')
+        .replace(
+          '#include <project_vertex>',
+          '#include <project_vertex>\nvNearFade = smoothstep(0.2, 0.6, -mvPosition.z);',
+        );
+      shader.fragmentShader = shader.fragmentShader
+        .replace('void main() {', 'varying float vNearFade;\nvoid main() {')
+        .replace(
+          '#include <fog_fragment>',
+          '#include <fog_fragment>\ngl_FragColor.a *= vNearFade;',
+        );
+    };
   }
 
   update(deltaSec: number, timeSec: number): void {
