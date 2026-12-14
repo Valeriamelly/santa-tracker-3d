@@ -1,0 +1,1461 @@
+{
+  "source": {
+    "name": "Spotify Daily Top 200 por país, vía kworb.net",
+    "url": "https://kworb.net/spotify/",
+    "note": "Canciones navideñas mejor posicionadas dentro del Top 200 diario de cada país. Instantánea estática: no se actualiza sola."
+  },
+  "collectedAt": "2026-12-14",
+  "countries": {
+    "AE": {
+      "chartDate": "2026-12-12",
+      "songs": [
+        {
+          "chartPosition": 4,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        },
+        {
+          "chartPosition": 5,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        },
+        {
+          "chartPosition": 10,
+          "title": "Jingle Bell Rock",
+          "artist": "Bobby Helms"
+        },
+        {
+          "chartPosition": 11,
+          "title": "Santa Tell Me",
+          "artist": "Ariana Grande"
+        },
+        {
+          "chartPosition": 18,
+          "title": "Underneath the Tree",
+          "artist": "Kelly Clarkson"
+        }
+      ]
+    },
+    "AR": {
+      "chartDate": "2026-12-12",
+      "songs": []
+    },
+    "AT": {
+      "chartDate": "2026-12-11",
+      "songs": [
+        {
+          "chartPosition": 1,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        },
+        {
+          "chartPosition": 2,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        },
+        {
+          "chartPosition": 3,
+          "title": "Merry Christmas Everyone",
+          "artist": "Shakin' Stevens"
+        },
+        {
+          "chartPosition": 4,
+          "title": "Feliz Navidad",
+          "artist": "José Feliciano"
+        },
+        {
+          "chartPosition": 5,
+          "title": "Rockin' Around The Christmas Tree",
+          "artist": "Brenda Lee"
+        }
+      ]
+    },
+    "AU": {
+      "chartDate": "2026-12-11",
+      "songs": [
+        {
+          "chartPosition": 2,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        },
+        {
+          "chartPosition": 6,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        },
+        {
+          "chartPosition": 10,
+          "title": "Jingle Bell Rock",
+          "artist": "Bobby Helms"
+        },
+        {
+          "chartPosition": 11,
+          "title": "Santa Tell Me",
+          "artist": "Ariana Grande"
+        },
+        {
+          "chartPosition": 12,
+          "title": "Rockin' Around The Christmas Tree",
+          "artist": "Brenda Lee"
+        }
+      ]
+    },
+    "BE": {
+      "chartDate": "2026-12-11",
+      "songs": [
+        {
+          "chartPosition": 1,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        },
+        {
+          "chartPosition": 2,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        },
+        {
+          "chartPosition": 7,
+          "title": "Snowman",
+          "artist": "Sia"
+        },
+        {
+          "chartPosition": 8,
+          "title": "Rockin' Around The Christmas Tree",
+          "artist": "Brenda Lee"
+        },
+        {
+          "chartPosition": 9,
+          "title": "Underneath the Tree",
+          "artist": "Kelly Clarkson"
+        }
+      ]
+    },
+    "BG": {
+      "chartDate": "2026-12-11",
+      "songs": [
+        {
+          "chartPosition": 56,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        },
+        {
+          "chartPosition": 62,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        },
+        {
+          "chartPosition": 83,
+          "title": "Jingle Bell Rock",
+          "artist": "Bobby Helms"
+        },
+        {
+          "chartPosition": 131,
+          "title": "Santa Tell Me",
+          "artist": "Ariana Grande"
+        },
+        {
+          "chartPosition": 140,
+          "title": "Rockin' Around The Christmas Tree",
+          "artist": "Brenda Lee"
+        }
+      ]
+    },
+    "BO": {
+      "chartDate": "2026-12-11",
+      "songs": []
+    },
+    "BR": {
+      "chartDate": "2026-12-11",
+      "songs": []
+    },
+    "BY": {
+      "chartDate": "2026-12-11",
+      "songs": [
+        {
+          "chartPosition": 29,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        },
+        {
+          "chartPosition": 63,
+          "title": "White Christmas (w/ Bing Crosby)",
+          "artist": "V"
+        },
+        {
+          "chartPosition": 76,
+          "title": "Christmas Tree",
+          "artist": "V"
+        },
+        {
+          "chartPosition": 90,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        },
+        {
+          "chartPosition": 118,
+          "title": "Jingle Bell Rock",
+          "artist": "Bobby Helms"
+        }
+      ]
+    },
+    "CA": {
+      "chartDate": "2026-12-11",
+      "songs": [
+        {
+          "chartPosition": 1,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        },
+        {
+          "chartPosition": 2,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        },
+        {
+          "chartPosition": 3,
+          "title": "Rockin' Around The Christmas Tree",
+          "artist": "Brenda Lee"
+        },
+        {
+          "chartPosition": 4,
+          "title": "Jingle Bell Rock",
+          "artist": "Bobby Helms"
+        },
+        {
+          "chartPosition": 5,
+          "title": "Santa Tell Me",
+          "artist": "Ariana Grande"
+        }
+      ]
+    },
+    "CH": {
+      "chartDate": "2026-12-12",
+      "songs": [
+        {
+          "chartPosition": 1,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        },
+        {
+          "chartPosition": 2,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        },
+        {
+          "chartPosition": 3,
+          "title": "Jingle Bell Rock",
+          "artist": "Bobby Helms"
+        },
+        {
+          "chartPosition": 5,
+          "title": "Feliz Navidad",
+          "artist": "José Feliciano"
+        },
+        {
+          "chartPosition": 6,
+          "title": "Rockin' Around The Christmas Tree",
+          "artist": "Brenda Lee"
+        }
+      ]
+    },
+    "CL": {
+      "chartDate": "2026-12-12",
+      "songs": [
+        {
+          "chartPosition": 126,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        },
+        {
+          "chartPosition": 154,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        }
+      ]
+    },
+    "CO": {
+      "chartDate": "2026-12-11",
+      "songs": []
+    },
+    "CR": {
+      "chartDate": "2026-12-09",
+      "songs": [
+        {
+          "chartPosition": 82,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        },
+        {
+          "chartPosition": 93,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        },
+        {
+          "chartPosition": 123,
+          "title": "Feliz Navidad",
+          "artist": "José Feliciano"
+        }
+      ]
+    },
+    "CZ": {
+      "chartDate": "2026-12-11",
+      "songs": [
+        {
+          "chartPosition": 5,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        },
+        {
+          "chartPosition": 6,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        },
+        {
+          "chartPosition": 7,
+          "title": "Vanoce Na Miru",
+          "artist": "Ewa Farna"
+        },
+        {
+          "chartPosition": 20,
+          "title": "Rockin' Around The Christmas Tree",
+          "artist": "Brenda Lee"
+        },
+        {
+          "chartPosition": 24,
+          "title": "Jingle Bell Rock",
+          "artist": "Bobby Helms"
+        }
+      ]
+    },
+    "DE": {
+      "chartDate": "2026-12-11",
+      "songs": [
+        {
+          "chartPosition": 2,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        },
+        {
+          "chartPosition": 3,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        },
+        {
+          "chartPosition": 4,
+          "title": "Merry Christmas Everyone",
+          "artist": "Shakin' Stevens"
+        },
+        {
+          "chartPosition": 5,
+          "title": "Rockin' Around The Christmas Tree",
+          "artist": "Brenda Lee"
+        },
+        {
+          "chartPosition": 7,
+          "title": "Santa Tell Me",
+          "artist": "Ariana Grande"
+        }
+      ]
+    },
+    "DK": {
+      "chartDate": "2026-12-11",
+      "songs": [
+        {
+          "chartPosition": 1,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        },
+        {
+          "chartPosition": 2,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        },
+        {
+          "chartPosition": 6,
+          "title": "Julehjertets Hemmelighed",
+          "artist": "Malte Ebert"
+        },
+        {
+          "chartPosition": 7,
+          "title": "Santa Tell Me",
+          "artist": "Ariana Grande"
+        },
+        {
+          "chartPosition": 11,
+          "title": "Merry Christmas Everyone",
+          "artist": "Shakin' Stevens"
+        }
+      ]
+    },
+    "DO": {
+      "chartDate": "2026-12-12",
+      "songs": []
+    },
+    "EC": {
+      "chartDate": "2026-12-12",
+      "songs": [
+        {
+          "chartPosition": 139,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        },
+        {
+          "chartPosition": 142,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        }
+      ]
+    },
+    "EE": {
+      "chartDate": "2026-12-10",
+      "songs": [
+        {
+          "chartPosition": 1,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        },
+        {
+          "chartPosition": 2,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        },
+        {
+          "chartPosition": 4,
+          "title": "Jingle Bell Rock",
+          "artist": "Bobby Helms"
+        },
+        {
+          "chartPosition": 5,
+          "title": "Rockin' Around The Christmas Tree",
+          "artist": "Brenda Lee"
+        },
+        {
+          "chartPosition": 9,
+          "title": "Santa Tell Me",
+          "artist": "Ariana Grande"
+        }
+      ]
+    },
+    "EG": {
+      "chartDate": "2026-12-11",
+      "songs": []
+    },
+    "ES": {
+      "chartDate": "2026-12-11",
+      "songs": [
+        {
+          "chartPosition": 51,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        },
+        {
+          "chartPosition": 66,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        },
+        {
+          "chartPosition": 184,
+          "title": "Underneath the Tree",
+          "artist": "Kelly Clarkson"
+        }
+      ]
+    },
+    "FI": {
+      "chartDate": "2026-12-11",
+      "songs": [
+        {
+          "chartPosition": 4,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        },
+        {
+          "chartPosition": 6,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        },
+        {
+          "chartPosition": 7,
+          "title": "Joulun kanssas jaan (w/ Cantores Minores)",
+          "artist": "Haloo Helsinki!"
+        },
+        {
+          "chartPosition": 22,
+          "title": "It's Beginning to Look a Lot like Christmas",
+          "artist": "Michael Bublé"
+        },
+        {
+          "chartPosition": 26,
+          "title": "Underneath the Tree",
+          "artist": "Kelly Clarkson"
+        }
+      ]
+    },
+    "FR": {
+      "chartDate": "2026-12-11",
+      "songs": [
+        {
+          "chartPosition": 35,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        },
+        {
+          "chartPosition": 49,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        },
+        {
+          "chartPosition": 162,
+          "title": "Rockin' Around The Christmas Tree",
+          "artist": "Brenda Lee"
+        },
+        {
+          "chartPosition": 196,
+          "title": "It's the Most Wonderful Time of the Year",
+          "artist": "Andy Williams"
+        },
+        {
+          "chartPosition": 199,
+          "title": "It's Beginning to Look a Lot like Christmas",
+          "artist": "Michael Bublé"
+        }
+      ]
+    },
+    "GB": {
+      "chartDate": "2026-12-11",
+      "songs": [
+        {
+          "chartPosition": 1,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        },
+        {
+          "chartPosition": 2,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        },
+        {
+          "chartPosition": 3,
+          "title": "Jingle Bell Rock",
+          "artist": "Bobby Helms"
+        },
+        {
+          "chartPosition": 5,
+          "title": "Underneath the Tree",
+          "artist": "Kelly Clarkson"
+        },
+        {
+          "chartPosition": 6,
+          "title": "Fairytale of New York (w/ Kirsty MacColl)",
+          "artist": "The Pogues"
+        }
+      ]
+    },
+    "GLOBAL": {
+      "chartDate": "2026-12-12",
+      "songs": [
+        {
+          "chartPosition": 1,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        },
+        {
+          "chartPosition": 2,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        },
+        {
+          "chartPosition": 3,
+          "title": "Jingle Bell Rock",
+          "artist": "Bobby Helms"
+        },
+        {
+          "chartPosition": 4,
+          "title": "Rockin' Around The Christmas Tree",
+          "artist": "Brenda Lee"
+        },
+        {
+          "chartPosition": 5,
+          "title": "Santa Tell Me",
+          "artist": "Ariana Grande"
+        }
+      ]
+    },
+    "GR": {
+      "chartDate": "2026-12-12",
+      "songs": [
+        {
+          "chartPosition": 61,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        },
+        {
+          "chartPosition": 71,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        },
+        {
+          "chartPosition": 82,
+          "title": "Jingle Bell Rock",
+          "artist": "Bobby Helms"
+        },
+        {
+          "chartPosition": 97,
+          "title": "Rockin' Around The Christmas Tree",
+          "artist": "Brenda Lee"
+        },
+        {
+          "chartPosition": 116,
+          "title": "Santa Tell Me",
+          "artist": "Ariana Grande"
+        }
+      ]
+    },
+    "GT": {
+      "chartDate": "2026-12-11",
+      "songs": [
+        {
+          "chartPosition": 142,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        }
+      ]
+    },
+    "HK": {
+      "chartDate": "2026-12-12",
+      "songs": [
+        {
+          "chartPosition": 21,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        },
+        {
+          "chartPosition": 24,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        },
+        {
+          "chartPosition": 57,
+          "title": "Jingle Bell Rock",
+          "artist": "Bobby Helms"
+        },
+        {
+          "chartPosition": 61,
+          "title": "Underneath the Tree",
+          "artist": "Kelly Clarkson"
+        },
+        {
+          "chartPosition": 80,
+          "title": "Rockin' Around The Christmas Tree",
+          "artist": "Brenda Lee"
+        }
+      ]
+    },
+    "HN": {
+      "chartDate": "2026-12-12",
+      "songs": [
+        {
+          "chartPosition": 137,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        },
+        {
+          "chartPosition": 176,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        }
+      ]
+    },
+    "HU": {
+      "chartDate": "2026-12-12",
+      "songs": [
+        {
+          "chartPosition": 4,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        },
+        {
+          "chartPosition": 5,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        },
+        {
+          "chartPosition": 11,
+          "title": "Jingle Bell Rock",
+          "artist": "Bobby Helms"
+        },
+        {
+          "chartPosition": 16,
+          "title": "Rockin' Around The Christmas Tree",
+          "artist": "Brenda Lee"
+        },
+        {
+          "chartPosition": 18,
+          "title": "Underneath the Tree",
+          "artist": "Kelly Clarkson"
+        }
+      ]
+    },
+    "ID": {
+      "chartDate": "2026-12-12",
+      "songs": [
+        {
+          "chartPosition": 31,
+          "title": "Merry Christmas, Please Don't Call",
+          "artist": "Bleachers"
+        },
+        {
+          "chartPosition": 71,
+          "title": "Merry Christmas, i miss you",
+          "artist": "Alex Crichton"
+        }
+      ]
+    },
+    "IE": {
+      "chartDate": "2026-12-11",
+      "songs": [
+        {
+          "chartPosition": 1,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        },
+        {
+          "chartPosition": 2,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        },
+        {
+          "chartPosition": 3,
+          "title": "Fairytale of New York (w/ Kirsty MacColl)",
+          "artist": "The Pogues"
+        },
+        {
+          "chartPosition": 4,
+          "title": "Jingle Bell Rock",
+          "artist": "Bobby Helms"
+        },
+        {
+          "chartPosition": 5,
+          "title": "Rockin' Around The Christmas Tree",
+          "artist": "Brenda Lee"
+        }
+      ]
+    },
+    "IL": {
+      "chartDate": "2026-12-11",
+      "songs": []
+    },
+    "IN": {
+      "chartDate": "2026-12-11",
+      "songs": []
+    },
+    "IS": {
+      "chartDate": "2026-12-11",
+      "songs": [
+        {
+          "chartPosition": 1,
+          "title": "Öðruvísi jól",
+          "artist": "Króli"
+        },
+        {
+          "chartPosition": 2,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        },
+        {
+          "chartPosition": 3,
+          "title": "Jólin eru okkar",
+          "artist": "Baggalútur"
+        },
+        {
+          "chartPosition": 4,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        },
+        {
+          "chartPosition": 9,
+          "title": "Jólin eru að koma",
+          "artist": "Í svörtum fötum"
+        }
+      ]
+    },
+    "IT": {
+      "chartDate": "2026-12-11",
+      "songs": [
+        {
+          "chartPosition": 22,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        },
+        {
+          "chartPosition": 28,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        },
+        {
+          "chartPosition": 38,
+          "title": "Jingle Bell Rock",
+          "artist": "Bobby Helms"
+        },
+        {
+          "chartPosition": 45,
+          "title": "Underneath the Tree",
+          "artist": "Kelly Clarkson"
+        },
+        {
+          "chartPosition": 46,
+          "title": "Rockin' Around The Christmas Tree",
+          "artist": "Brenda Lee"
+        }
+      ]
+    },
+    "JP": {
+      "chartDate": "2026-12-11",
+      "songs": [
+        {
+          "chartPosition": 6,
+          "title": "クリスマスソング",
+          "artist": "back number"
+        },
+        {
+          "chartPosition": 44,
+          "title": "Dance on Christmas",
+          "artist": "BE:FIRST"
+        },
+        {
+          "chartPosition": 51,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        },
+        {
+          "chartPosition": 62,
+          "title": "Santa Tell Me",
+          "artist": "Ariana Grande"
+        },
+        {
+          "chartPosition": 91,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        }
+      ]
+    },
+    "KR": {
+      "chartDate": "2026-12-12",
+      "songs": [
+        {
+          "chartPosition": 20,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        },
+        {
+          "chartPosition": 37,
+          "title": "Santa Tell Me",
+          "artist": "Ariana Grande"
+        },
+        {
+          "chartPosition": 51,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        },
+        {
+          "chartPosition": 82,
+          "title": "Underneath the Tree",
+          "artist": "Kelly Clarkson"
+        },
+        {
+          "chartPosition": 139,
+          "title": "It's Beginning to Look a Lot like Christmas",
+          "artist": "Michael Bublé"
+        }
+      ]
+    },
+    "KZ": {
+      "chartDate": "2026-12-12",
+      "songs": [
+        {
+          "chartPosition": 67,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        }
+      ]
+    },
+    "LT": {
+      "chartDate": "2026-12-10",
+      "songs": [
+        {
+          "chartPosition": 1,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        },
+        {
+          "chartPosition": 4,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        },
+        {
+          "chartPosition": 6,
+          "title": "Jingle Bell Rock",
+          "artist": "Bobby Helms"
+        },
+        {
+          "chartPosition": 11,
+          "title": "Rockin' Around The Christmas Tree",
+          "artist": "Brenda Lee"
+        },
+        {
+          "chartPosition": 15,
+          "title": "Let It Snow! Let It Snow! Let It Snow!",
+          "artist": "Dean Martin"
+        }
+      ]
+    },
+    "LU": {
+      "chartDate": "2026-12-08",
+      "songs": [
+        {
+          "chartPosition": 5,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        },
+        {
+          "chartPosition": 6,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        },
+        {
+          "chartPosition": 7,
+          "title": "Jingle Bell Rock",
+          "artist": "Bobby Helms"
+        },
+        {
+          "chartPosition": 9,
+          "title": "Rockin' Around The Christmas Tree",
+          "artist": "Brenda Lee"
+        },
+        {
+          "chartPosition": 11,
+          "title": "Santa Tell Me",
+          "artist": "Ariana Grande"
+        }
+      ]
+    },
+    "LV": {
+      "chartDate": "2026-12-11",
+      "songs": [
+        {
+          "chartPosition": 2,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        },
+        {
+          "chartPosition": 3,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        },
+        {
+          "chartPosition": 4,
+          "title": "Jingle Bell Rock",
+          "artist": "Bobby Helms"
+        },
+        {
+          "chartPosition": 6,
+          "title": "Rockin' Around The Christmas Tree",
+          "artist": "Brenda Lee"
+        },
+        {
+          "chartPosition": 7,
+          "title": "Let It Snow! Let It Snow! Let It Snow!",
+          "artist": "Dean Martin"
+        }
+      ]
+    },
+    "MA": {
+      "chartDate": "2026-12-11",
+      "songs": []
+    },
+    "MX": {
+      "chartDate": "2026-12-11",
+      "songs": [
+        {
+          "chartPosition": 158,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        },
+        {
+          "chartPosition": 180,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        }
+      ]
+    },
+    "MY": {
+      "chartDate": "2026-12-11",
+      "songs": [
+        {
+          "chartPosition": 177,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        }
+      ]
+    },
+    "NG": {
+      "chartDate": "2026-12-11",
+      "songs": []
+    },
+    "NI": {
+      "chartDate": "2026-12-08",
+      "songs": [
+        {
+          "chartPosition": 154,
+          "title": "Navidad Sin Ti",
+          "artist": "Los Bukis"
+        }
+      ]
+    },
+    "NL": {
+      "chartDate": "2026-12-11",
+      "songs": [
+        {
+          "chartPosition": 1,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        },
+        {
+          "chartPosition": 2,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        },
+        {
+          "chartPosition": 4,
+          "title": "Underneath the Tree",
+          "artist": "Kelly Clarkson"
+        },
+        {
+          "chartPosition": 5,
+          "title": "Santa Tell Me",
+          "artist": "Ariana Grande"
+        },
+        {
+          "chartPosition": 6,
+          "title": "Rockin' Around The Christmas Tree",
+          "artist": "Brenda Lee"
+        }
+      ]
+    },
+    "NO": {
+      "chartDate": "2026-12-11",
+      "songs": [
+        {
+          "chartPosition": 1,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        },
+        {
+          "chartPosition": 3,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        },
+        {
+          "chartPosition": 7,
+          "title": "Home for Christmas",
+          "artist": "Maria Mena"
+        },
+        {
+          "chartPosition": 9,
+          "title": "Jul i svingen",
+          "artist": "Ingebjørg Bratland"
+        },
+        {
+          "chartPosition": 10,
+          "title": "It's Beginning to Look a Lot like Christmas",
+          "artist": "Michael Bublé"
+        }
+      ]
+    },
+    "NZ": {
+      "chartDate": "2026-12-11",
+      "songs": [
+        {
+          "chartPosition": 1,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        },
+        {
+          "chartPosition": 2,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        },
+        {
+          "chartPosition": 8,
+          "title": "Jingle Bell Rock",
+          "artist": "Bobby Helms"
+        },
+        {
+          "chartPosition": 9,
+          "title": "Santa Tell Me",
+          "artist": "Ariana Grande"
+        },
+        {
+          "chartPosition": 10,
+          "title": "Rockin' Around The Christmas Tree",
+          "artist": "Brenda Lee"
+        }
+      ]
+    },
+    "PA": {
+      "chartDate": "2026-12-11",
+      "songs": [
+        {
+          "chartPosition": 65,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        },
+        {
+          "chartPosition": 81,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        },
+        {
+          "chartPosition": 155,
+          "title": "Aires De Navidad",
+          "artist": "Héctor Lavoe"
+        },
+        {
+          "chartPosition": 156,
+          "title": "Feliz Navidad",
+          "artist": "José Feliciano"
+        },
+        {
+          "chartPosition": 161,
+          "title": "Jingle Bell Rock",
+          "artist": "Bobby Helms"
+        }
+      ]
+    },
+    "PE": {
+      "chartDate": "2026-12-11",
+      "songs": []
+    },
+    "PH": {
+      "chartDate": "2026-12-11",
+      "songs": [
+        {
+          "chartPosition": 70,
+          "title": "Merry Christmas, Please Don't Call",
+          "artist": "Bleachers"
+        },
+        {
+          "chartPosition": 138,
+          "title": "Merry Christmas, i miss you",
+          "artist": "Alex Crichton"
+        },
+        {
+          "chartPosition": 186,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        }
+      ]
+    },
+    "PK": {
+      "chartDate": "2026-12-11",
+      "songs": []
+    },
+    "PL": {
+      "chartDate": "2026-12-11",
+      "songs": [
+        {
+          "chartPosition": 2,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        },
+        {
+          "chartPosition": 7,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        },
+        {
+          "chartPosition": 15,
+          "title": "Jingle Bell Rock",
+          "artist": "Bobby Helms"
+        },
+        {
+          "chartPosition": 17,
+          "title": "Rockin' Around The Christmas Tree",
+          "artist": "Brenda Lee"
+        },
+        {
+          "chartPosition": 22,
+          "title": "Santa Tell Me",
+          "artist": "Ariana Grande"
+        }
+      ]
+    },
+    "PT": {
+      "chartDate": "2026-12-10",
+      "songs": [
+        {
+          "chartPosition": 30,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        },
+        {
+          "chartPosition": 37,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        },
+        {
+          "chartPosition": 58,
+          "title": "Jingle Bell Rock",
+          "artist": "Bobby Helms"
+        },
+        {
+          "chartPosition": 75,
+          "title": "Rockin' Around The Christmas Tree",
+          "artist": "Brenda Lee"
+        },
+        {
+          "chartPosition": 78,
+          "title": "Underneath the Tree",
+          "artist": "Kelly Clarkson"
+        }
+      ]
+    },
+    "PY": {
+      "chartDate": "2026-12-10",
+      "songs": []
+    },
+    "RO": {
+      "chartDate": "2026-12-11",
+      "songs": [
+        {
+          "chartPosition": 7,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        },
+        {
+          "chartPosition": 13,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        },
+        {
+          "chartPosition": 17,
+          "title": "Jingle Bell Rock",
+          "artist": "Bobby Helms"
+        },
+        {
+          "chartPosition": 26,
+          "title": "Rockin' Around The Christmas Tree",
+          "artist": "Brenda Lee"
+        },
+        {
+          "chartPosition": 37,
+          "title": "Let It Snow! Let It Snow! Let It Snow!",
+          "artist": "Dean Martin"
+        }
+      ]
+    },
+    "SA": {
+      "chartDate": "2026-12-12",
+      "songs": [
+        {
+          "chartPosition": 80,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        }
+      ]
+    },
+    "SE": {
+      "chartDate": "2026-12-11",
+      "songs": [
+        {
+          "chartPosition": 1,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        },
+        {
+          "chartPosition": 2,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        },
+        {
+          "chartPosition": 5,
+          "title": "Feliz Navidad",
+          "artist": "José Feliciano"
+        },
+        {
+          "chartPosition": 9,
+          "title": "Mer jul",
+          "artist": "Adolphson & Falk"
+        },
+        {
+          "chartPosition": 10,
+          "title": "Julen är här",
+          "artist": "Tommy Körberg"
+        }
+      ]
+    },
+    "SG": {
+      "chartDate": "2026-12-11",
+      "songs": [
+        {
+          "chartPosition": 14,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        },
+        {
+          "chartPosition": 19,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        },
+        {
+          "chartPosition": 29,
+          "title": "Santa Tell Me",
+          "artist": "Ariana Grande"
+        },
+        {
+          "chartPosition": 43,
+          "title": "Jingle Bell Rock",
+          "artist": "Bobby Helms"
+        },
+        {
+          "chartPosition": 47,
+          "title": "Underneath the Tree",
+          "artist": "Kelly Clarkson"
+        }
+      ]
+    },
+    "SK": {
+      "chartDate": "2026-12-11",
+      "songs": [
+        {
+          "chartPosition": 2,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        },
+        {
+          "chartPosition": 4,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        },
+        {
+          "chartPosition": 11,
+          "title": "Jingle Bell Rock",
+          "artist": "Bobby Helms"
+        },
+        {
+          "chartPosition": 14,
+          "title": "Rockin' Around The Christmas Tree",
+          "artist": "Brenda Lee"
+        },
+        {
+          "chartPosition": 19,
+          "title": "Let It Snow! Let It Snow! Let It Snow!",
+          "artist": "Dean Martin"
+        }
+      ]
+    },
+    "SV": {
+      "chartDate": "2026-12-11",
+      "songs": [
+        {
+          "chartPosition": 200,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        }
+      ]
+    },
+    "TH": {
+      "chartDate": "2026-12-11",
+      "songs": [
+        {
+          "chartPosition": 179,
+          "title": "Christmas Came Early",
+          "artist": "LISA"
+        }
+      ]
+    },
+    "TR": {
+      "chartDate": "2026-12-12",
+      "songs": []
+    },
+    "TW": {
+      "chartDate": "2026-12-11",
+      "songs": []
+    },
+    "UA": {
+      "chartDate": "2026-12-11",
+      "songs": [
+        {
+          "chartPosition": 8,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        },
+        {
+          "chartPosition": 14,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        },
+        {
+          "chartPosition": 35,
+          "title": "Jingle Bell Rock",
+          "artist": "Bobby Helms"
+        },
+        {
+          "chartPosition": 59,
+          "title": "Rockin' Around The Christmas Tree",
+          "artist": "Brenda Lee"
+        },
+        {
+          "chartPosition": 76,
+          "title": "Let It Snow! Let It Snow! Let It Snow!",
+          "artist": "Dean Martin"
+        }
+      ]
+    },
+    "US": {
+      "chartDate": "2026-12-12",
+      "songs": [
+        {
+          "chartPosition": 1,
+          "title": "Rockin' Around The Christmas Tree",
+          "artist": "Brenda Lee"
+        },
+        {
+          "chartPosition": 2,
+          "title": "Jingle Bell Rock",
+          "artist": "Bobby Helms"
+        },
+        {
+          "chartPosition": 3,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey"
+        },
+        {
+          "chartPosition": 4,
+          "title": "Last Christmas",
+          "artist": "Wham!"
+        },
+        {
+          "chartPosition": 5,
+          "title": "Santa Tell Me",
+          "artist": "Ariana Grande"
+        }
+      ]
+    },
+    "UY": {
+      "chartDate": "2026-12-12",
+      "songs": []
+    },
+    "VE": {
+      "chartDate": "2026-12-11",
+      "songs": []
+    },
+    "VN": {
+      "chartDate": "2026-12-11",
+      "songs": []
+    },
+    "ZA": {
+      "chartDate": "2026-12-11",
+      "songs": []
+    }
+  }
+}

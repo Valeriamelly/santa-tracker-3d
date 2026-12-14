@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Sigue a Santa Claus en 3D mientras reparte regalos país por país según la zona horaria."
+    />
+    <title>Santa Tracker 3D</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎅</text></svg>"
+    />
+  </head>
+  <body>
+    <div id="scene" class="scene" aria-hidden="true"></div>
+
+    <main class="hud">
+      <section class="panel panel--countdown" aria-labelledby="countdown-title">
+        <h1 id="countdown-title" class="panel__title">🎄 Cuenta regresiva para Navidad</h1>
+        <div id="countdown" class="countdown" role="timer" aria-live="off"></div>
+        <p id="countdown-note" class="muted"></p>
+
+        <div class="journey">
+          <p id="journey-status" class="journey__status" aria-live="polite"></p>
+          <div
+            class="progress"
+            role="progressbar"
+            aria-labelledby="journey-count"
+            id="journey-progress"
+          >
+            <div class="progress__bar" id="journey-bar"></div>
+          </div>
+          <p id="journey-count" class="muted"></p>
+          <ul id="continents" class="continents"></ul>
+        </div>
+      </section>
+
+      <section class="panel panel--country" aria-labelledby="country-title">
+        <label class="search">
+          <span class="visually-hidden">Buscar un país</span>
+          <input
+            id="country-search"
+            type="search"
+            list="country-list"
+            placeholder="🔍 Buscar un país…"
+            autocomplete="off"
+          />
+          <datalist id="country-list"></datalist>
+        </label>
+        <div id="country-card"></div>
+      </section>
+
+      <section class="panel panel--controls" aria-label="Controles del viaje">
+        <div class="controls__row">
+          <div class="segmented" role="radiogroup" aria-label="Modo">
+            <button type="button" role="radio" data-mode="simulation">Simulación</button>
+            <button type="button" role="radio" data-mode="live">En vivo</button>
+          </div>
+          <button type="button" id="play-toggle" class="icon-button" aria-label="Pausar">⏸</button>
+          <label class="speed">
+            Duración
+            <select id="speed">
+              <option value="60000">1 min</option>
+              <option value="180000" selected>3 min</option>
+              <option value="600000">10 min</option>
+            </select>
+          </label>
+          <label class="follow">
+            <input type="checkbox" id="follow" checked /> Seguir a Santa
+          </label>
+        </div>
+        <input
+          id="timeline"
+          type="range"
+          min="0"
+          max="1000"
+          value="0"
+          aria-label="Momento del viaje"
+        />
+        <p id="journey-time" class="muted"></p>
+      </section>
+    </main>
+
+    <noscript>Esta página necesita JavaScript y WebGL.</noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,418 @@
+:root {
+  --bg: #050b18;
+  --panel: rgba(10, 20, 40, 0.78);
+  --panel-border: rgba(255, 255, 255, 0.12);
+  --text: #f4f7fb;
+  --muted: #a9b8cc;
+  --red: #ff4d6d;
+  --gold: #ffd166;
+  --green: #4ade80;
+  --radius: 14px;
+  font-family:
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    Roboto,
+    sans-serif;
+  color: var(--text);
+  background: var(--bg);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+.scene {
+  position: fixed;
+  inset: 0;
+}
+
+.scene canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.hud {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  display: grid;
+  grid-template-columns: minmax(260px, 340px) 1fr minmax(280px, 360px);
+  grid-template-rows: 1fr auto;
+  gap: 16px;
+  padding: 16px;
+}
+
+.panel {
+  pointer-events: auto;
+  background: var(--panel);
+  border: 1px solid var(--panel-border);
+  border-radius: var(--radius);
+  padding: 16px;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+.panel--countdown {
+  grid-column: 1;
+  grid-row: 1;
+  align-self: start;
+  max-height: calc(100vh - 150px);
+  overflow-y: auto;
+}
+
+.panel--country {
+  grid-column: 3;
+  grid-row: 1;
+  align-self: start;
+  max-height: calc(100vh - 150px);
+  overflow-y: auto;
+}
+
+.panel--controls {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  justify-self: center;
+  width: min(760px, 100%);
+}
+
+.panel__title {
+  margin: 0 0 12px;
+  font-size: 1.05rem;
+}
+
+.muted {
+  color: var(--muted);
+  font-size: 0.82rem;
+  margin: 6px 0;
+}
+
+/* Cuenta regresiva */
+.countdown {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.countdown__cell {
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 10px;
+  padding: 8px 4px;
+  text-align: center;
+}
+
+.countdown__value {
+  display: block;
+  font-size: 1.7rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--gold);
+}
+
+.countdown__label {
+  font-size: 0.7rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.countdown--done {
+  grid-template-columns: 1fr;
+  font-size: 1.6rem;
+  text-align: center;
+  font-weight: 700;
+}
+
+/* Viaje */
+.journey {
+  margin-top: 14px;
+  border-top: 1px solid var(--panel-border);
+  padding-top: 12px;
+}
+
+.journey__status {
+  margin: 0 0 10px;
+  font-weight: 600;
+}
+
+.progress {
+  height: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progress__bar {
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg, var(--red), var(--gold));
+  transition: width 0.3s ease;
+}
+
+.continents {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0;
+  display: grid;
+  gap: 6px;
+}
+
+.continents li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 2px 8px;
+  font-size: 0.8rem;
+}
+
+.continents .progress {
+  grid-column: 1 / -1;
+  height: 5px;
+}
+
+/* Tarjeta de país */
+.search input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--panel-border);
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text);
+  font-size: 0.95rem;
+}
+
+.country {
+  margin-top: 14px;
+}
+
+.country__header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.country__flag {
+  font-size: 2.2rem;
+  line-height: 1;
+}
+
+.country__name {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.country__facts {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 4px 10px;
+  margin: 12px 0;
+  font-size: 0.85rem;
+}
+
+.country__facts dt {
+  color: var(--muted);
+}
+
+.country__facts dd {
+  margin: 0;
+}
+
+.badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.badge--delivered {
+  background: rgba(255, 77, 109, 0.2);
+  color: var(--red);
+}
+
+.badge--pending {
+  background: rgba(255, 209, 102, 0.18);
+  color: var(--gold);
+}
+
+.songs {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0;
+  counter-reset: song;
+}
+
+.songs li {
+  counter-increment: song;
+  display: grid;
+  grid-template-columns: 26px 1fr auto;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.songs li::before {
+  content: counter(song);
+  font-weight: 700;
+  color: var(--gold);
+  text-align: center;
+}
+
+.songs__title {
+  display: block;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.songs__artist {
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.songs__rank {
+  font-size: 0.72rem;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.songs--global li::before {
+  color: var(--muted);
+}
+
+.country h3 {
+  font-size: 0.95rem;
+  margin: 14px 0 4px;
+}
+
+/* Controles */
+.controls__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.segmented {
+  display: inline-flex;
+  border: 1px solid var(--panel-border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.segmented button,
+.icon-button,
+select {
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text);
+  border: 0;
+  padding: 8px 12px;
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.segmented button[aria-checked='true'] {
+  background: var(--red);
+  font-weight: 700;
+}
+
+.icon-button {
+  border-radius: 10px;
+  border: 1px solid var(--panel-border);
+  min-width: 40px;
+}
+
+.icon-button:disabled,
+select:disabled,
+input:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+select {
+  border-radius: 8px;
+  border: 1px solid var(--panel-border);
+  margin-left: 6px;
+}
+
+.speed,
+.follow {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+#timeline {
+  width: 100%;
+  margin-top: 12px;
+  accent-color: var(--red);
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.fatal {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  text-align: center;
+}
+
+/* Móvil: los paneles se apilan y la escena queda arriba. */
+@media (max-width: 900px) {
+  html,
+  body {
+    overflow: auto;
+  }
+
+  .scene {
+    position: relative;
+    height: 55vh;
+  }
+
+  .hud {
+    position: static;
+    display: flex;
+    flex-direction: column;
+    pointer-events: auto;
+  }
+
+  .panel--countdown,
+  .panel--country {
+    max-height: none;
+  }
+
+  .panel--controls {
+    order: -1;
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .progress__bar {
+    transition: none;
+  }
+}

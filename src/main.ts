@@ -1,0 +1,22 @@
+import './styles.css';
+import { App } from './app';
+import { charts, countries } from './data';
+import { byId } from './ui/dom';
+
+function supportsWebGL(): boolean {
+  try {
+    const canvas = document.createElement('canvas');
+    return Boolean(canvas.getContext('webgl2') ?? canvas.getContext('webgl'));
+  } catch {
+    return false;
+  }
+}
+
+if (supportsWebGL()) {
+  new App({ countries, charts, sceneContainer: byId('scene') }).start();
+} else {
+  const message = document.createElement('p');
+  message.className = 'fatal';
+  message.textContent = 'Tu navegador no soporta WebGL, que hace falta para ver el globo en 3D.';
+  document.body.replaceChildren(message);
+}
