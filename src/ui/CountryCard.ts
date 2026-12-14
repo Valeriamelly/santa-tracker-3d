@@ -9,6 +9,7 @@ import {
   type Stop,
 } from '../domain/types';
 import { el } from './dom';
+import { songList, type SongRow } from './SongList';
 
 const formatChartDate = (isoDate: string): string =>
   new Intl.DateTimeFormat('es', {
@@ -18,25 +19,13 @@ const formatChartDate = (isoDate: string): string =>
     timeZone: 'UTC',
   }).format(new Date(`${isoDate}T00:00:00Z`));
 
-function songList(songs: readonly Song[], className = 'songs'): HTMLElement {
-  return el(
-    'ol',
-    { className },
-    songs.map((song) =>
-      el('li', {}, [
-        el('span', {}, [
-          el('span', { className: 'songs__title', text: song.title }),
-          el('span', { className: 'songs__artist', text: song.artist }),
-        ]),
-        el('span', {
-          className: 'songs__rank',
-          text: `#${song.chartPosition}`,
-          attrs: { title: 'Posición en el Top 200 de Spotify' },
-        }),
-      ]),
-    ),
-  );
-}
+const chartRows = (songs: readonly Song[]): SongRow[] =>
+  songs.map((song) => ({
+    title: song.title,
+    artist: song.artist,
+    meta: `#${song.chartPosition}`,
+    metaTitle: 'Posición en el Top 200 de Spotify',
+  }));
 
 const sourceLine = (chart: CountryChart, scope: string): HTMLElement =>
   el('p', {
@@ -50,11 +39,35 @@ export class CountryCard {
     private readonly root: HTMLElement,
     private readonly charts: ChartDataset,
     private readonly food: Readonly<Record<string, ChristmasFood>>,
+    private readonly trackIds: Readonly<Record<string, string>>,
     private readonly visitorTimeZone: string,
   ) {}
 
+  private shownCode = '';
+  private shownDelivered = false;
+  private badge: HTMLElement | null = null;
+  private travelTime: HTMLElement | null = null;
+
+  /**
+   * Muestra la ficha. Si es el mismo país solo actualiza la hora y el estado,
+   * para no cortar la canción que se esté escuchando.
+   */
   show(stop: Stop, delivered: boolean, worldNowUtc: number): void {
     const { country } = stop;
+    if (country.code === this.shownCode && this.badge && this.travelTime) {
+      this.travelTime.textContent = formatInZone(worldNowUtc, country.timeZone);
+      if (delivered !== this.shownDelivered) {
+        this.shownDelivered = delivered;
+        this.setBadge(this.badge, delivered);
+      }
+      return;
+    }
+    this.shownCode = country.code;
+    this.shownDelivered = delivered;
+    this.badge = el('span');
+    this.setBadge(this.badge, delivered);
+    this.travelTime = el('dd', { text: formatInZone(worldNowUtc, country.timeZone) });
+
     this.root.replaceChildren(
       el('article', { className: 'country', attrs: { 'aria-live': 'polite' } }, [
         el('header', { className: 'country__header' }, [
@@ -69,10 +82,7 @@ export class CountryCard {
               text: country.name,
               attrs: { id: 'country-title' },
             }),
-            el('span', {
-              className: `badge ${delivered ? 'badge--delivered' : 'badge--pending'}`,
-              text: delivered ? '🎁 Regalos entregados' : '⏳ Esperando a Santa',
-            }),
+            this.badge,
           ]),
         ]),
         el('dl', { className: 'country__facts' }, [
@@ -81,7 +91,7 @@ export class CountryCard {
           el('dt', { text: 'Zona horaria' }),
           el('dd', { text: country.timeZone }),
           el('dt', { text: 'Hora del viaje allí' }),
-          el('dd', { text: formatInZone(worldNowUtc, country.timeZone) }),
+          this.travelTime,
           el('dt', { text: 'Medianoche (local)' }),
           el('dd', { text: formatInZone(stop.midnightUtc, country.timeZone) }),
           el('dt', { text: 'En tu hora' }),
@@ -91,6 +101,11 @@ export class CountryCard {
         ...this.songsSection(country.code),
       ]),
     );
+  }
+
+  private setBadge(badge: HTMLElement, delivered: boolean): void {
+    badge.className = `badge ${delivered ? 'badge--delivered' : 'badge--pending'}`;
+    badge.textContent = delivered ? '🎁 Regalos entregados' : '⏳ Esperando a Santa';
   }
 
   private foodSection(code: string): HTMLElement[] {
@@ -113,7 +128,7 @@ export class CountryCard {
       case 'local':
         return [
           heading,
-          songList(resolution.local.songs),
+          songList(chartRows(resolution.local.songs), this.trackIds),
           sourceLine(resolution.local, 'de este país'),
         ];
 
@@ -124,13 +139,13 @@ export class CountryCard {
           .slice(0, 5 - resolution.local.songs.length);
         return [
           heading,
-          songList(resolution.local.songs),
+          songList(chartRows(resolution.local.songs), this.trackIds),
           sourceLine(resolution.local, 'de este país'),
           el('p', {
             className: 'muted',
             text: `Solo ${resolution.local.songs.length} villancico(s) entran en el Top 200 local. Se completa con el chart global:`,
           }),
-          songList(filler, 'songs songs--global'),
+          songList(chartRows(filler), this.trackIds, 'songs songs--global'),
         ];
       }
 
@@ -145,7 +160,7 @@ export class CountryCard {
                 className: 'muted',
                 text: `${reason} Se muestra el top navideño mundial:`,
               }),
-              songList(resolution.global.songs, 'songs songs--global'),
+              songList(chartRows(resolution.global.songs), this.trackIds, 'songs songs--global'),
               sourceLine(resolution.global, 'mundial'),
             ]
           : [heading, el('p', { className: 'muted', text: reason })];

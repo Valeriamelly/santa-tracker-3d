@@ -1,6 +1,7 @@
 import { countriesWithChristmasCharts, worldwideTop } from '../domain/charts';
 import type { ChartDataset, ChristmasFood, Country } from '../domain/types';
 import { el } from './dom';
+import { songList } from './SongList';
 
 const FACT_ROTATION_MS = 12_000;
 const TOP_LENGTH = 10;
@@ -9,6 +10,7 @@ export interface WaitingExtrasOptions {
   readonly root: HTMLElement;
   readonly charts: ChartDataset;
   readonly food: Readonly<Record<string, ChristmasFood>>;
+  readonly trackIds: Readonly<Record<string, string>>;
   readonly countries: readonly Country[];
   /** Al pulsar "Ver en el globo": selecciona el país (índice en `countries`). */
   readonly onShowCountry: (index: number) => void;
@@ -65,22 +67,15 @@ export class WaitingExtras {
         { className: 'extras__block', attrs: { 'aria-labelledby': 'world-top-title' } },
         [
           el('h2', { text: '🎶 Top navideño mundial', attrs: { id: 'world-top-title' } }),
-          el(
-            'ol',
-            { className: 'songs songs--compact' },
-            top.map((song) =>
-              el('li', {}, [
-                el('span', {}, [
-                  el('span', { className: 'songs__title', text: song.title }),
-                  el('span', { className: 'songs__artist', text: song.artist }),
-                ]),
-                el('span', {
-                  className: 'songs__rank',
-                  text: `en ${song.countries} ${song.countries === 1 ? 'país' : 'países'}`,
-                  attrs: { title: `${song.points} puntos` },
-                }),
-              ]),
-            ),
+          songList(
+            top.map((song) => ({
+              title: song.title,
+              artist: song.artist,
+              meta: `en ${song.countries} ${song.countries === 1 ? 'país' : 'países'}`,
+              metaTitle: `${song.points} puntos`,
+            })),
+            options.trackIds,
+            'songs songs--compact',
           ),
           el('p', {
             className: 'muted',

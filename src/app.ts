@@ -26,6 +26,7 @@ export interface AppDependencies {
   readonly countries: readonly Country[];
   readonly charts: ChartDataset;
   readonly food: Readonly<Record<string, ChristmasFood>>;
+  readonly spotifyTrackIds: Readonly<Record<string, string>>;
   readonly sceneContainer: HTMLElement;
   readonly now?: () => number;
 }
@@ -112,11 +113,18 @@ export class App {
       this.route,
       this.hubs,
     );
-    this.card = new CountryCard(byId('country-card'), deps.charts, deps.food, this.visitorTimeZone);
+    this.card = new CountryCard(
+      byId('country-card'),
+      deps.charts,
+      deps.food,
+      deps.spotifyTrackIds,
+      this.visitorTimeZone,
+    );
     this.extras = new WaitingExtras({
       root: byId('waiting-extras'),
       charts: deps.charts,
       food: deps.food,
+      trackIds: deps.spotifyTrackIds,
       countries,
       onShowCountry: (index) => this.selectCountry(index, true),
     });

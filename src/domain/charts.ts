@@ -1,4 +1,5 @@
 import type { ChartDataset, CountryChart } from './types';
+import { songKey } from './spotify';
 
 export const GLOBAL_CHART_KEY = 'GLOBAL';
 
@@ -41,8 +42,6 @@ export interface WorldwideSong {
   /** En cuántos países entra en el top navideño. */
   readonly countries: number;
 }
-
-const songKey = (title: string): string => title.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
 
 /**
  * Top navideño mundial: suma, país por país, los puntos de cada villancico
