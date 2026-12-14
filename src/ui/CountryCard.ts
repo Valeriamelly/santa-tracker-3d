@@ -25,6 +25,7 @@ const chartRows = (songs: readonly Song[]): SongRow[] =>
     artist: song.artist,
     meta: `#${song.chartPosition}`,
     metaTitle: 'Posición en el Top 200 de Spotify',
+    trackId: song.trackId,
   }));
 
 const sourceLine = (chart: CountryChart, scope: string): HTMLElement =>

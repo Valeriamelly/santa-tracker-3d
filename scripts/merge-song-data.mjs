@@ -55,7 +55,11 @@ for (const [code, { date, entry }] of Object.entries(merged)) {
     songs: [...entry.songs]
       .sort((a, b) => a.pos - b.pos)
       .slice(0, MAX_SONGS)
-      .map(({ pos, title, artist }) => ({ chartPosition: pos, title, artist })),
+      .map(({ pos, title, artist, trackId }) =>
+        trackId
+          ? { chartPosition: pos, title, artist, trackId }
+          : { chartPosition: pos, title, artist },
+      ),
   };
 }
 
@@ -65,7 +69,7 @@ const output = {
     url: 'https://kworb.net/spotify/',
     note:
       'Canciones navideñas mejor posicionadas dentro del Top 200 diario de cada país. ' +
-      'Instantánea estática: no se actualiza sola.',
+      'Se actualiza cada día de noviembre a enero.',
   },
   collectedAt: new Date().toISOString().slice(0, 10),
   countries: Object.fromEntries(Object.entries(countries).sort(([a], [b]) => a.localeCompare(b))),

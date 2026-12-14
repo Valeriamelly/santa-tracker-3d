@@ -41,6 +41,8 @@ export interface Song {
   readonly chartPosition: number;
   readonly title: string;
   readonly artist: string;
+  /** ID de la pista en Spotify (viene de los enlaces de kworb). */
+  readonly trackId?: string;
 }
 
 export interface CountryChart {

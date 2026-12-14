@@ -15,7 +15,8 @@
     "lint": "eslint .",
     "format": "prettier --write .",
     "data:countries": "node scripts/build-countries.mjs",
-    "data:songs": "node scripts/merge-song-data.mjs"
+    "data:songs": "node scripts/merge-song-data.mjs",
+    "data:update": "node scripts/update-song-data.mjs"
   },
   "dependencies": {
     "three": "^0.187.0",

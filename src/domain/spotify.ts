@@ -18,9 +18,10 @@ export function spotifyLinks(
   trackIds: Readonly<Record<string, string>>,
   title: string,
   artist: string,
+  knownTrackId?: string | undefined,
 ): SpotifyLinks {
   const byKey = new Map(Object.entries(trackIds).map(([t, id]) => [songKey(t), id]));
-  const trackId = byKey.get(songKey(title)) ?? null;
+  const trackId = knownTrackId ?? byKey.get(songKey(title)) ?? null;
   if (trackId) {
     return {
       trackId,

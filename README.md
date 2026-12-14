@@ -93,18 +93,20 @@ flowchart LR
 
 ### Sobre el top 5 navideño
 
-- Es una **instantánea estática** tomada el 14 de diciembre de 2026 de los charts diarios de Spotify (fechas de chart entre el 8 y el 12 de diciembre de 2026). No se actualiza sola.
+- **Se actualiza cada día** de noviembre a enero: el workflow de despliegue descarga los charts diarios de Spotify desde kworb a las 13:23 UTC, guarda los datos nuevos en el repositorio y vuelve a publicar la página. Si kworb falla, se publica igual con los datos del día anterior.
+- Cada canción enlaza a Spotify: se puede escuchar en la misma página (reproductor embebido) o abrir en la app.
 - Para cada país se tomaron las canciones claramente navideñas (por su título) mejor posicionadas dentro del Top 200 diario. La ficha muestra la posición de cada una en ese chart.
 - Hay datos propios para **72 países** más el chart mundial. Spotify no publica charts para el resto: allí se muestra el top navideño mundial y se indica.
 - En algunos países (por ejemplo, gran parte de Latinoamérica) a mediados de diciembre todavía no entra ningún villancico, o entran menos de 5, en el Top 200. La ficha lo dice y completa con el chart mundial.
 - Se descartaron Andorra (la página no cargó), Chipre, Malta y Rusia (sus charts dejaron de actualizarse hace años).
-- La lectura de los charts se hizo de forma automatizada y la clasificación "es navideña" se basa en el título, así que puede haber algún error u omisión puntual.
+- La clasificación "es navideña" se basa en el título (palabras clave en varios idiomas, más los títulos ya reconocidos en días anteriores), así que puede haber algún error u omisión puntual.
 
 Los datos crudos están en `data/raw/` y se regeneran con:
 
 ```bash
 npm run data:countries                          # src/data/countries.json
-npm run data:songs -- data/raw/<archivo>.json   # src/data/christmas-charts.json
+npm run data:update                             # descarga los charts de hoy y regenera src/data/christmas-charts.json
+npm run data:songs -- data/raw/<archivo>.json   # regenera a partir de un archivo crudo ya descargado
 ```
 
 ## Limitaciones conocidas

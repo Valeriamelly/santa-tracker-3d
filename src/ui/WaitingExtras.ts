@@ -4,6 +4,11 @@ import { el } from './dom';
 import { songList } from './SongList';
 
 const FACT_ROTATION_MS = 12_000;
+
+const formatDay = (isoDate: string): string =>
+  new Intl.DateTimeFormat('es', { day: 'numeric', month: 'long', timeZone: 'UTC' }).format(
+    new Date(`${isoDate}T00:00:00Z`),
+  );
 const TOP_LENGTH = 10;
 
 export interface WaitingExtrasOptions {
@@ -73,13 +78,14 @@ export class WaitingExtras {
               artist: song.artist,
               meta: `en ${song.countries} ${song.countries === 1 ? 'país' : 'países'}`,
               metaTitle: `${song.points} puntos`,
+              trackId: song.trackId,
             })),
             options.trackIds,
             'songs songs--compact',
           ),
           el('p', {
             className: 'muted',
-            text: `Combina el top navideño de Spotify de ${countriesWithChristmasCharts(charts)} países: cada canción suma puntos según su puesto en cada uno.`,
+            text: `Combina el top navideño de Spotify de ${countriesWithChristmasCharts(charts)} países: cada canción suma puntos según su puesto en cada uno. Actualizado el ${formatDay(charts.collectedAt)}.`,
           }),
         ],
       ),

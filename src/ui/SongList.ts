@@ -7,6 +7,7 @@ export interface SongRow {
   /** Texto a la derecha: "#3" o "en 26 países". */
   readonly meta: string;
   readonly metaTitle?: string;
+  readonly trackId?: string | undefined;
 }
 
 /** Solo un reproductor abierto a la vez en toda la página. */
@@ -34,7 +35,7 @@ export function songList(
     'ol',
     { className },
     rows.map((song) => {
-      const links = spotifyLinks(trackIds, song.title, song.artist);
+      const links = spotifyLinks(trackIds, song.title, song.artist, song.trackId);
       const label = `${song.title} — ${song.artist}`;
       const item = el('li', {}, [
         el('span', {}, [

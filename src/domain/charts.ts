@@ -41,6 +41,7 @@ export interface WorldwideSong {
   readonly points: number;
   /** En cuántos países entra en el top navideño. */
   readonly countries: number;
+  readonly trackId?: string | undefined;
 }
 
 /**
@@ -51,7 +52,13 @@ export interface WorldwideSong {
 export function worldwideTop(dataset: ChartDataset, limit = 10): WorldwideSong[] {
   const byKey = new Map<
     string,
-    { title: string; artist: string; points: number; countries: number }
+    {
+      title: string;
+      artist: string;
+      points: number;
+      countries: number;
+      trackId?: string | undefined;
+    }
   >();
   for (const [code, chart] of Object.entries(dataset.countries)) {
     if (code === GLOBAL_CHART_KEY) continue;
@@ -65,6 +72,7 @@ export function worldwideTop(dataset: ChartDataset, limit = 10): WorldwideSong[]
       };
       entry.points += TOP_SIZE - rank;
       entry.countries += 1;
+      entry.trackId ??= song.trackId;
       byKey.set(key, entry);
     });
   }

@@ -4,15 +4,19 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    # Cada día a las 13:23 UTC (8:23 en Lima), de noviembre a enero: actualiza
+    # las canciones navideñas con los charts del día y vuelve a publicar.
+    - cron: '23 13 * 11,12,1 *'
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -24,6 +28,28 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+
+      # Solo en la ejecución diaria (o manual). Si kworb falla, se publica igual
+      # con los datos del día anterior.
+      - name: Actualizar canciones navideñas
+        id: update
+        if: github.event_name != 'push'
+        continue-on-error: true
+        run: npm run data:update
+
+      - name: Guardar los datos nuevos en el repositorio
+        if: github.event_name != 'push' && steps.update.outcome == 'success'
+        run: |
+          if git diff --quiet -- src/data/christmas-charts.json; then
+            echo "Sin cambios en los datos."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add src/data/christmas-charts.json data/raw/kworb-daily.json
+          git commit -m "Datos: canciones navideñas del $(date -u +%F)"
+          git push
+
       - run: npm test
       - run: npm run build
       - uses: actions/configure-pages@v5
