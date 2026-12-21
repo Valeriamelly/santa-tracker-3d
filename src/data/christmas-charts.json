@@ -4,13 +4,13 @@
     "url": "https://kworb.net/spotify/",
     "note": "Canciones navideñas mejor posicionadas dentro del Top 200 diario de cada país. Se actualiza cada día de noviembre a enero."
   },
-  "collectedAt": "2026-12-20",
+  "collectedAt": "2026-12-21",
   "countries": {
     "AE": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
-          "chartPosition": 1,
+          "chartPosition": 2,
           "title": "Last Christmas",
           "artist": "Wham!",
           "trackId": "2FRnf9qhLbvw8fu4IBXx78"
@@ -22,19 +22,19 @@
           "trackId": "0bYg9bo50gSsH3LtXe2SQn"
         },
         {
-          "chartPosition": 7,
+          "chartPosition": 6,
           "title": "Snowman",
           "artist": "Sia",
           "trackId": "7uoFMmxln0GPXQ0AcCBXRq"
         },
         {
-          "chartPosition": 14,
+          "chartPosition": 12,
           "title": "Jingle Bell Rock",
           "artist": "Bobby Helms",
           "trackId": "7vQbuQcyTflfCIOu3Uzzya"
         },
         {
-          "chartPosition": 15,
+          "chartPosition": 13,
           "title": "Santa Tell Me",
           "artist": "Ariana Grande",
           "trackId": "0lizgQ7Qw35od7CYaoMBZb"
@@ -43,15 +43,15 @@
       "top": [
         {
           "chartPosition": 1,
-          "title": "Last Christmas",
-          "artist": "Wham!",
-          "trackId": "2FRnf9qhLbvw8fu4IBXx78"
-        },
-        {
-          "chartPosition": 2,
           "title": "Seven (w/ Latto)",
           "artist": "Jung Kook",
           "trackId": "2HRgqmZQC0MC7GeNuDIXHN"
+        },
+        {
+          "chartPosition": 2,
+          "title": "Last Christmas",
+          "artist": "Wham!",
+          "trackId": "2FRnf9qhLbvw8fu4IBXx78"
         },
         {
           "chartPosition": 3,
@@ -74,7 +74,7 @@
       ]
     },
     "AR": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [],
       "top": [
         {
@@ -110,7 +110,7 @@
       ]
     },
     "AT": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
           "chartPosition": 1,
@@ -177,7 +177,7 @@
       ]
     },
     "AU": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
           "chartPosition": 1,
@@ -192,19 +192,19 @@
           "trackId": "2FRnf9qhLbvw8fu4IBXx78"
         },
         {
-          "chartPosition": 4,
+          "chartPosition": 3,
           "title": "Jingle Bell Rock",
           "artist": "Bobby Helms",
           "trackId": "7vQbuQcyTflfCIOu3Uzzya"
         },
         {
-          "chartPosition": 6,
+          "chartPosition": 4,
           "title": "Rockin' Around The Christmas Tree",
           "artist": "Brenda Lee",
           "trackId": "2EjXfH91m7f8HiJN1yQg97"
         },
         {
-          "chartPosition": 7,
+          "chartPosition": 5,
           "title": "Santa Tell Me",
           "artist": "Ariana Grande",
           "trackId": "0lizgQ7Qw35od7CYaoMBZb"
@@ -225,26 +225,26 @@
         },
         {
           "chartPosition": 3,
-          "title": "Stop The Wedding!",
-          "artist": "Ashe",
-          "trackId": "7MOO89Qv9AV7VZkt5mcqA8"
-        },
-        {
-          "chartPosition": 4,
           "title": "Jingle Bell Rock",
           "artist": "Bobby Helms",
           "trackId": "7vQbuQcyTflfCIOu3Uzzya"
         },
         {
+          "chartPosition": 4,
+          "title": "Rockin' Around The Christmas Tree",
+          "artist": "Brenda Lee",
+          "trackId": "2EjXfH91m7f8HiJN1yQg97"
+        },
+        {
           "chartPosition": 5,
-          "title": "Man I Need",
-          "artist": "Olivia Dean",
-          "trackId": "1qbmS6ep2hbBRaEZFpn7BX"
+          "title": "Santa Tell Me",
+          "artist": "Ariana Grande",
+          "trackId": "0lizgQ7Qw35od7CYaoMBZb"
         }
       ]
     },
     "BE": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
           "chartPosition": 1,
@@ -259,19 +259,19 @@
           "trackId": "2FRnf9qhLbvw8fu4IBXx78"
         },
         {
-          "chartPosition": 4,
+          "chartPosition": 3,
           "title": "Snowman",
           "artist": "Sia",
           "trackId": "7uoFMmxln0GPXQ0AcCBXRq"
         },
         {
-          "chartPosition": 5,
+          "chartPosition": 4,
           "title": "Rockin' Around The Christmas Tree",
           "artist": "Brenda Lee",
           "trackId": "2EjXfH91m7f8HiJN1yQg97"
         },
         {
-          "chartPosition": 7,
+          "chartPosition": 5,
           "title": "Underneath the Tree",
           "artist": "Kelly Clarkson",
           "trackId": "3nAp4IvdMPPWEH9uuXFFV5"
@@ -292,53 +292,53 @@
         },
         {
           "chartPosition": 3,
-          "title": "Babydoll",
-          "artist": "Jamie Miller",
-          "trackId": "1o9mAOmNm3wT2NdyGV1Ard"
-        },
-        {
-          "chartPosition": 4,
           "title": "Snowman",
           "artist": "Sia",
           "trackId": "7uoFMmxln0GPXQ0AcCBXRq"
         },
         {
-          "chartPosition": 5,
+          "chartPosition": 4,
           "title": "Rockin' Around The Christmas Tree",
           "artist": "Brenda Lee",
           "trackId": "2EjXfH91m7f8HiJN1yQg97"
+        },
+        {
+          "chartPosition": 5,
+          "title": "Underneath the Tree",
+          "artist": "Kelly Clarkson",
+          "trackId": "3nAp4IvdMPPWEH9uuXFFV5"
         }
       ]
     },
     "BG": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
-          "chartPosition": 39,
+          "chartPosition": 20,
           "title": "Last Christmas",
           "artist": "Wham!",
           "trackId": "2FRnf9qhLbvw8fu4IBXx78"
         },
         {
-          "chartPosition": 44,
+          "chartPosition": 25,
           "title": "All I Want for Christmas Is You",
           "artist": "Mariah Carey",
           "trackId": "0bYg9bo50gSsH3LtXe2SQn"
         },
         {
-          "chartPosition": 57,
-          "title": "Snowman",
-          "artist": "Sia",
-          "trackId": "7uoFMmxln0GPXQ0AcCBXRq"
-        },
-        {
-          "chartPosition": 69,
+          "chartPosition": 34,
           "title": "Jingle Bell Rock",
           "artist": "Bobby Helms",
           "trackId": "7vQbuQcyTflfCIOu3Uzzya"
         },
         {
-          "chartPosition": 91,
+          "chartPosition": 36,
+          "title": "Snowman",
+          "artist": "Sia",
+          "trackId": "7uoFMmxln0GPXQ0AcCBXRq"
+        },
+        {
+          "chartPosition": 47,
           "title": "Rockin' Around The Christmas Tree",
           "artist": "Brenda Lee",
           "trackId": "2EjXfH91m7f8HiJN1yQg97"
@@ -359,15 +359,15 @@
         },
         {
           "chartPosition": 3,
-          "title": "ЗВЪНЯ (w/ SISS)",
-          "artist": "KSIOR",
-          "trackId": "4dJ5DLJpct9VstxqVAkLcE"
-        },
-        {
-          "chartPosition": 4,
           "title": "Voayor (w/ Silver)",
           "artist": "Diona",
           "trackId": "3CMOPMTEuS7BKEPewguB5b"
+        },
+        {
+          "chartPosition": 4,
+          "title": "ЗВЪНЯ (w/ SISS)",
+          "artist": "KSIOR",
+          "trackId": "4dJ5DLJpct9VstxqVAkLcE"
         },
         {
           "chartPosition": 5,
@@ -378,7 +378,7 @@
       ]
     },
     "BO": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [],
       "top": [
         {
@@ -401,20 +401,20 @@
         },
         {
           "chartPosition": 4,
-          "title": "Cuando No Era Cantante RMX - Remix (w/ Anuel AA, Fuerza Regida, Yung Beef)",
-          "artist": "El Bogueto",
-          "trackId": "56V7nzrqr6Sq1uFym4odwa"
+          "title": "Casi (w/ Dat Polo)",
+          "artist": "Jota Narbaja",
+          "trackId": "6IrIOO2DRZ5edKJdHoUvux"
         },
         {
           "chartPosition": 5,
-          "title": "Olimpo (w/ Fuerza Regida)",
-          "artist": "Neton Vega",
-          "trackId": "0vGKL7wzfkhzGEJScbYt7N"
+          "title": "Cuando No Era Cantante RMX - Remix (w/ Anuel AA, Fuerza Regida, Yung Beef)",
+          "artist": "El Bogueto",
+          "trackId": "56V7nzrqr6Sq1uFym4odwa"
         }
       ]
     },
     "BR": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [],
       "top": [
         {
@@ -437,38 +437,44 @@
         },
         {
           "chartPosition": 4,
-          "title": "Resenha dos Amigos 4.0 (w/ Luan Pereira, Zé Vaqueiro, Felipe Amorim, J. Eskine, DLIMA7, Davi Motta, Iguzin, Ana Liz, Sofia Reis, Camila Miranda, Bernardo Gomes, Du Love)",
-          "artist": "DG e Batidão Stronda",
-          "trackId": "7xLy44zC4Ox0nCn4Orlwgu"
+          "title": "Postinho de Gasolina (w/ Grelo)",
+          "artist": "João Gustavo e Murilo",
+          "trackId": "4RuRAwMmuBxw4QsKeFVhxh"
         },
         {
           "chartPosition": 5,
-          "title": "Geme Baixo (w/ Menor MC, Honaiser, DJ Dael, DJ JOÃO PEREIRA, G.A, Galdino)",
-          "artist": "MC Jvila",
-          "trackId": "1YHEv0Afxh1TqrnuWtBENJ"
+          "title": "Resenha dos Amigos 4.0 (w/ Luan Pereira, Zé Vaqueiro, Felipe Amorim, J. Eskine, DLIMA7, Davi Motta, Iguzin, Ana Liz, Sofia Reis, Camila Miranda, Bernardo Gomes, Du Love)",
+          "artist": "DG e Batidão Stronda",
+          "trackId": "7xLy44zC4Ox0nCn4Orlwgu"
         }
       ]
     },
     "BY": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
-          "chartPosition": 22,
-          "title": "White Christmas (w/ Bing Crosby)",
-          "artist": "V",
-          "trackId": "7134tEHq45eL6am9oVazZU"
-        },
-        {
-          "chartPosition": 73,
+          "chartPosition": 49,
           "title": "Last Christmas",
           "artist": "Wham!",
           "trackId": "2FRnf9qhLbvw8fu4IBXx78"
         },
         {
-          "chartPosition": 167,
+          "chartPosition": 56,
+          "title": "White Christmas (w/ Bing Crosby)",
+          "artist": "V",
+          "trackId": "7134tEHq45eL6am9oVazZU"
+        },
+        {
+          "chartPosition": 112,
           "title": "All I Want for Christmas Is You",
           "artist": "Mariah Carey",
           "trackId": "0bYg9bo50gSsH3LtXe2SQn"
+        },
+        {
+          "chartPosition": 155,
+          "title": "Jingle Bell Rock",
+          "artist": "Bobby Helms",
+          "trackId": "7vQbuQcyTflfCIOu3Uzzya"
         }
       ],
       "top": [
@@ -486,15 +492,15 @@
         },
         {
           "chartPosition": 3,
-          "title": "Who",
-          "artist": "Jimin",
-          "trackId": "7tI8dRuH2Yc6RuoTjxo4dU"
-        },
-        {
-          "chartPosition": 4,
           "title": "так похуй",
           "artist": "madk1d",
           "trackId": "1dpHnn6eh4Pz55UproSdJv"
+        },
+        {
+          "chartPosition": 4,
+          "title": "Who",
+          "artist": "Jimin",
+          "trackId": "7tI8dRuH2Yc6RuoTjxo4dU"
         },
         {
           "chartPosition": 5,
@@ -505,19 +511,19 @@
       ]
     },
     "CA": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
           "chartPosition": 1,
-          "title": "Last Christmas",
-          "artist": "Wham!",
-          "trackId": "2FRnf9qhLbvw8fu4IBXx78"
-        },
-        {
-          "chartPosition": 2,
           "title": "All I Want for Christmas Is You",
           "artist": "Mariah Carey",
           "trackId": "0bYg9bo50gSsH3LtXe2SQn"
+        },
+        {
+          "chartPosition": 2,
+          "title": "Last Christmas",
+          "artist": "Wham!",
+          "trackId": "2FRnf9qhLbvw8fu4IBXx78"
         },
         {
           "chartPosition": 3,
@@ -541,15 +547,15 @@
       "top": [
         {
           "chartPosition": 1,
-          "title": "Last Christmas",
-          "artist": "Wham!",
-          "trackId": "2FRnf9qhLbvw8fu4IBXx78"
-        },
-        {
-          "chartPosition": 2,
           "title": "All I Want for Christmas Is You",
           "artist": "Mariah Carey",
           "trackId": "0bYg9bo50gSsH3LtXe2SQn"
+        },
+        {
+          "chartPosition": 2,
+          "title": "Last Christmas",
+          "artist": "Wham!",
+          "trackId": "2FRnf9qhLbvw8fu4IBXx78"
         },
         {
           "chartPosition": 3,
@@ -572,7 +578,7 @@
       ]
     },
     "CH": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
           "chartPosition": 1,
@@ -639,16 +645,16 @@
       ]
     },
     "CL": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
-          "chartPosition": 125,
+          "chartPosition": 74,
           "title": "All I Want for Christmas Is You",
           "artist": "Mariah Carey",
           "trackId": "0bYg9bo50gSsH3LtXe2SQn"
         },
         {
-          "chartPosition": 138,
+          "chartPosition": 90,
           "title": "Last Christmas",
           "artist": "Wham!",
           "trackId": "2FRnf9qhLbvw8fu4IBXx78"
@@ -688,14 +694,21 @@
       ]
     },
     "CO": {
-      "chartDate": "2026-12-18",
-      "songs": [],
+      "chartDate": "2026-12-19",
+      "songs": [
+        {
+          "chartPosition": 154,
+          "title": "Cantares de Navidad (w/ Los Hispanos)",
+          "artist": "Rodolfo Aicardi",
+          "trackId": "0Vx3Tpg4zOYS8yOMNDDXHx"
+        }
+      ],
       "top": [
         {
           "chartPosition": 1,
-          "title": "Romansexx del Ruido (w/ Alvaro Diaz)",
-          "artist": "Feid",
-          "trackId": "0dYOvGgHgR8ADJXEB6h0mV"
+          "title": "Tormentos",
+          "artist": "Rodolfo Aicardi",
+          "trackId": "5eo0PWDVYIo83HHTLWy5Ub"
         },
         {
           "chartPosition": 2,
@@ -705,44 +718,56 @@
         },
         {
           "chartPosition": 3,
-          "title": "LOS TUYOS SI (w/ Alvaro Diaz)",
-          "artist": "Feid",
-          "trackId": "3FOGV1d0K10jfUOoBgJUQw"
+          "title": "Peli De Terror (w/ THE FAVORITES)",
+          "artist": "Køddy G",
+          "trackId": "23XDZWXMOiRrm0qoKXCPbf"
         },
         {
           "chartPosition": 4,
-          "title": "Dualingo (w/ Alvaro Diaz)",
-          "artist": "Feid",
-          "trackId": "3GCA6V6wYrQYue9snyIAjR"
+          "title": "Modita Antigua (w/ SOG)",
+          "artist": "Ryan Castro",
+          "trackId": "1eyNaXZnDLAahd3HdR0XgP"
         },
         {
           "chartPosition": 5,
-          "title": "Tormentos",
-          "artist": "Rodolfo Aicardi",
-          "trackId": "5eo0PWDVYIo83HHTLWy5Ub"
+          "title": "Vuelve",
+          "artist": "Anuel AA",
+          "trackId": "4ahIZE1DJMjXcbw2DbXn3l"
         }
       ]
     },
     "CR": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
-          "chartPosition": 74,
-          "title": "Last Christmas",
-          "artist": "Wham!",
-          "trackId": "2FRnf9qhLbvw8fu4IBXx78"
-        },
-        {
-          "chartPosition": 85,
+          "chartPosition": 53,
           "title": "All I Want for Christmas Is You",
           "artist": "Mariah Carey",
           "trackId": "0bYg9bo50gSsH3LtXe2SQn"
         },
         {
-          "chartPosition": 97,
+          "chartPosition": 57,
+          "title": "Last Christmas",
+          "artist": "Wham!",
+          "trackId": "2FRnf9qhLbvw8fu4IBXx78"
+        },
+        {
+          "chartPosition": 62,
           "title": "Feliz Navidad",
           "artist": "José Feliciano",
           "trackId": "3qCeq0rWK67SoBDgFd2sId"
+        },
+        {
+          "chartPosition": 153,
+          "title": "Jingle Bell Rock",
+          "artist": "Bobby Helms",
+          "trackId": "7vQbuQcyTflfCIOu3Uzzya"
+        },
+        {
+          "chartPosition": 199,
+          "title": "Rockin' Around The Christmas Tree",
+          "artist": "Brenda Lee",
+          "trackId": "2EjXfH91m7f8HiJN1yQg97"
         }
       ],
       "top": [
@@ -760,26 +785,26 @@
         },
         {
           "chartPosition": 3,
-          "title": "Romansexx del Ruido (w/ Alvaro Diaz)",
-          "artist": "Feid",
-          "trackId": "0dYOvGgHgR8ADJXEB6h0mV"
-        },
-        {
-          "chartPosition": 4,
           "title": "LNMLDM",
           "artist": "Hades66",
           "trackId": "1de7emDdxWXW0muEv8Jkmq"
         },
         {
-          "chartPosition": 5,
+          "chartPosition": 4,
           "title": "Maleantes (w/ Daniel Castro, Haquil, PNATION)",
           "artist": "Yung Doggo",
           "trackId": "3neXVD417nB5tcmxvbTHVs"
+        },
+        {
+          "chartPosition": 5,
+          "title": "Peli De Terror (w/ THE FAVORITES)",
+          "artist": "Køddy G",
+          "trackId": "23XDZWXMOiRrm0qoKXCPbf"
         }
       ]
     },
     "CZ": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
           "chartPosition": 2,
@@ -788,25 +813,25 @@
           "trackId": "2FRnf9qhLbvw8fu4IBXx78"
         },
         {
-          "chartPosition": 4,
+          "chartPosition": 3,
           "title": "All I Want for Christmas Is You",
           "artist": "Mariah Carey",
           "trackId": "0bYg9bo50gSsH3LtXe2SQn"
         },
         {
-          "chartPosition": 5,
+          "chartPosition": 4,
           "title": "Vanoce Na Miru",
           "artist": "Ewa Farna",
           "trackId": "3j30Y6jVypcZxFiWATyZ4Y"
         },
         {
-          "chartPosition": 7,
+          "chartPosition": 5,
           "title": "Snowman",
           "artist": "Sia",
           "trackId": "7uoFMmxln0GPXQ0AcCBXRq"
         },
         {
-          "chartPosition": 10,
+          "chartPosition": 9,
           "title": "Rockin' Around The Christmas Tree",
           "artist": "Brenda Lee",
           "trackId": "2EjXfH91m7f8HiJN1yQg97"
@@ -827,26 +852,26 @@
         },
         {
           "chartPosition": 3,
-          "title": "KURVY V POZORU (w/ Eclipse)",
-          "artist": "P T K",
-          "trackId": "5sNrjyTnypj1YrPiDos8wr"
-        },
-        {
-          "chartPosition": 4,
           "title": "All I Want for Christmas Is You",
           "artist": "Mariah Carey",
           "trackId": "0bYg9bo50gSsH3LtXe2SQn"
         },
         {
-          "chartPosition": 5,
+          "chartPosition": 4,
           "title": "Vanoce Na Miru",
           "artist": "Ewa Farna",
           "trackId": "3j30Y6jVypcZxFiWATyZ4Y"
+        },
+        {
+          "chartPosition": 5,
+          "title": "Snowman",
+          "artist": "Sia",
+          "trackId": "7uoFMmxln0GPXQ0AcCBXRq"
         }
       ]
     },
     "DE": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
           "chartPosition": 1,
@@ -867,13 +892,13 @@
           "trackId": "2TE4xW3ImvpltVU0cPcKUn"
         },
         {
-          "chartPosition": 5,
+          "chartPosition": 4,
           "title": "Rockin' Around The Christmas Tree",
           "artist": "Brenda Lee",
           "trackId": "2EjXfH91m7f8HiJN1yQg97"
         },
         {
-          "chartPosition": 6,
+          "chartPosition": 5,
           "title": "Snowman",
           "artist": "Sia",
           "trackId": "7uoFMmxln0GPXQ0AcCBXRq"
@@ -900,20 +925,20 @@
         },
         {
           "chartPosition": 4,
-          "title": "365",
-          "artist": "Sampagne",
-          "trackId": "45AD9GnnvhA74swBx9CGDc"
-        },
-        {
-          "chartPosition": 5,
           "title": "Rockin' Around The Christmas Tree",
           "artist": "Brenda Lee",
           "trackId": "2EjXfH91m7f8HiJN1yQg97"
+        },
+        {
+          "chartPosition": 5,
+          "title": "Snowman",
+          "artist": "Sia",
+          "trackId": "7uoFMmxln0GPXQ0AcCBXRq"
         }
       ]
     },
     "DK": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
           "chartPosition": 1,
@@ -928,22 +953,22 @@
           "trackId": "0bYg9bo50gSsH3LtXe2SQn"
         },
         {
-          "chartPosition": 7,
+          "chartPosition": 6,
           "title": "Julehjertets Hemmelighed",
           "artist": "Malte Ebert",
           "trackId": "1t11cr48B1olNdfs2TlxHE"
+        },
+        {
+          "chartPosition": 7,
+          "title": "Santa Tell Me",
+          "artist": "Ariana Grande",
+          "trackId": "0lizgQ7Qw35od7CYaoMBZb"
         },
         {
           "chartPosition": 8,
           "title": "Merry Christmas Everyone",
           "artist": "Shakin' Stevens",
           "trackId": "2TE4xW3ImvpltVU0cPcKUn"
-        },
-        {
-          "chartPosition": 10,
-          "title": "Santa Tell Me",
-          "artist": "Ariana Grande",
-          "trackId": "0lizgQ7Qw35od7CYaoMBZb"
         }
       ],
       "top": [
@@ -961,29 +986,29 @@
         },
         {
           "chartPosition": 3,
-          "title": "Music All Over Her Body",
-          "artist": "Finn Askew",
-          "trackId": "6oR9Lb8TWwZ60ybem3SHF8"
-        },
-        {
-          "chartPosition": 4,
           "title": "Tinka (w/ Frida Brygmann)",
           "artist": "Burhan G",
           "trackId": "2f82yXiMKGkX2CtbkhgtvT"
         },
         {
-          "chartPosition": 5,
+          "chartPosition": 4,
           "title": "En Af Dig (I Nissernes Tjeneste)",
           "artist": "Pil",
           "trackId": "4A91leIP6nTrW6lymWjQIv"
+        },
+        {
+          "chartPosition": 5,
+          "title": "I En Stjerneregn Af Sne",
+          "artist": "Mads Langer",
+          "trackId": "2MHiE76HdeJznaQtrLwBug"
         }
       ]
     },
     "DO": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
-          "chartPosition": 187,
+          "chartPosition": 183,
           "title": "Esta Navidad",
           "artist": "Johnny Ventura y su Combo",
           "trackId": "6Gau5rKadNtM3eQPN4Nyku"
@@ -1010,69 +1035,81 @@
         },
         {
           "chartPosition": 4,
-          "title": "De Amanecía (w/ Kreizy k, Malcom Produce)",
-          "artist": "Yoan Retro",
-          "trackId": "0PIeGpoUBNNZ2zpH8i8ocb"
-        },
-        {
-          "chartPosition": 5,
           "title": "No gustan (w/ Alofoke Music)",
           "artist": "La Mas Doll",
           "trackId": "0faLTi20Y4JUIyFS1GyOs9"
+        },
+        {
+          "chartPosition": 5,
+          "title": "De Amanecía (w/ Kreizy k, Malcom Produce)",
+          "artist": "Yoan Retro",
+          "trackId": "0PIeGpoUBNNZ2zpH8i8ocb"
         }
       ]
     },
     "EC": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
-          "chartPosition": 78,
+          "chartPosition": 50,
           "title": "Last Christmas",
           "artist": "Wham!",
           "trackId": "2FRnf9qhLbvw8fu4IBXx78"
         },
         {
-          "chartPosition": 97,
+          "chartPosition": 54,
           "title": "All I Want for Christmas Is You",
           "artist": "Mariah Carey",
           "trackId": "0bYg9bo50gSsH3LtXe2SQn"
+        },
+        {
+          "chartPosition": 158,
+          "title": "Feliz Navidad",
+          "artist": "José Feliciano",
+          "trackId": "3qCeq0rWK67SoBDgFd2sId"
+        },
+        {
+          "chartPosition": 194,
+          "title": "Jingle Bell Rock",
+          "artist": "Bobby Helms",
+          "trackId": "7vQbuQcyTflfCIOu3Uzzya"
         }
       ],
       "top": [
         {
           "chartPosition": 1,
-          "title": "Romansexx del Ruido (w/ Alvaro Diaz)",
-          "artist": "Feid",
-          "trackId": "0dYOvGgHgR8ADJXEB6h0mV"
+          "title": "Suzuki (from GTAVI: The Album) (w/ Grand Theft Auto VI)",
+          "artist": "Fuerza Regida",
+          "trackId": "6VDw2mGBIa4csypjOhS6JT"
         },
         {
           "chartPosition": 2,
-          "title": "LOS TUYOS SI (w/ Alvaro Diaz)",
-          "artist": "Feid",
-          "trackId": "3FOGV1d0K10jfUOoBgJUQw"
-        },
-        {
-          "chartPosition": 3,
           "title": "Vuelve",
           "artist": "Anuel AA",
           "trackId": "4ahIZE1DJMjXcbw2DbXn3l"
         },
         {
+          "chartPosition": 3,
+          "title": "BbY WOW (w/ Judeline, rusowsky)",
+          "artist": "KAROL G",
+          "trackId": "3h5T5JypYU7huFiVYhv1dr"
+        },
+        {
           "chartPosition": 4,
-          "title": "Dualingo (w/ Alvaro Diaz)",
-          "artist": "Feid",
-          "trackId": "3GCA6V6wYrQYue9snyIAjR"
+          "title": "COQUETA (w/ Grupo Frontera)",
+          "artist": "Fuerza Regida",
+          "trackId": "1PREzVLuDT6PSE9sej4wnV"
         },
         {
           "chartPosition": 5,
-          "title": "Suzuki (from GTAVI: The Album) (w/ Grand Theft Auto VI)",
-          "artist": "Fuerza Regida",
-          "trackId": "6VDw2mGBIa4csypjOhS6JT"
+          "title": "Peli De Terror (w/ THE FAVORITES)",
+          "artist": "Køddy G",
+          "trackId": "23XDZWXMOiRrm0qoKXCPbf"
         }
       ]
     },
     "EE": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
           "chartPosition": 1,
@@ -1139,7 +1176,7 @@
       ]
     },
     "EG": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [],
       "top": [
         {
@@ -1150,59 +1187,59 @@
         },
         {
           "chartPosition": 2,
+          "title": "Wlad ElHalal",
+          "artist": "Tamer Ashour",
+          "trackId": "6du4t0ZuW4Jt4MIAITABWC"
+        },
+        {
+          "chartPosition": 3,
           "title": "بتأفلم وتحور",
           "artist": "حمو المرشدي",
           "trackId": "0VUbQwTUNShOmpcidJclhq"
         },
         {
-          "chartPosition": 3,
-          "title": "El Hazz",
-          "artist": "Wegz",
-          "trackId": "2rc9bqGbOob4s0wcPUWK6b"
-        },
-        {
           "chartPosition": 4,
-          "title": "EL BADLA WEL FOSTAN",
-          "artist": "abulhawa",
-          "trackId": "2xYITR2JakEl8VxnQQ0Th8"
-        },
-        {
-          "chartPosition": 5,
           "title": "ما تنسانيش",
           "artist": "Bahaa Sultan",
           "trackId": "2eKAuHwIJDboVJC8iZ8p4f"
+        },
+        {
+          "chartPosition": 5,
+          "title": "EL BADLA WEL FOSTAN",
+          "artist": "abulhawa",
+          "trackId": "2xYITR2JakEl8VxnQQ0Th8"
         }
       ]
     },
     "ES": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
-          "chartPosition": 30,
+          "chartPosition": 23,
           "title": "All I Want for Christmas Is You",
           "artist": "Mariah Carey",
           "trackId": "0bYg9bo50gSsH3LtXe2SQn"
         },
         {
-          "chartPosition": 43,
+          "chartPosition": 30,
           "title": "Last Christmas",
           "artist": "Wham!",
           "trackId": "2FRnf9qhLbvw8fu4IBXx78"
         },
         {
-          "chartPosition": 88,
+          "chartPosition": 65,
           "title": "Snowman",
           "artist": "Sia",
           "trackId": "7uoFMmxln0GPXQ0AcCBXRq"
         },
         {
-          "chartPosition": 99,
+          "chartPosition": 75,
           "title": "Underneath the Tree",
           "artist": "Kelly Clarkson",
           "trackId": "3nAp4IvdMPPWEH9uuXFFV5"
         },
         {
-          "chartPosition": 113,
+          "chartPosition": 79,
           "title": "Feliz Navidad",
           "artist": "José Feliciano",
           "trackId": "3qCeq0rWK67SoBDgFd2sId"
@@ -1223,32 +1260,38 @@
         },
         {
           "chartPosition": 3,
+          "title": "LA GRACIOSA (w/ Elvis Crespo)",
+          "artist": "Quevedo",
+          "trackId": "0TJYJrUDKQ1btt4g0Xwklw"
+        },
+        {
+          "chartPosition": 4,
           "title": "YES (w/ Quevedo)",
           "artist": "mvrk",
           "trackId": "1W64BKmImb9ANaVl10mhcD"
         },
         {
-          "chartPosition": 4,
-          "title": "Otro Hotel (w/ Quevedo)",
-          "artist": "mvrk",
-          "trackId": "6x5guVR2PVKqBtpeftrslI"
-        },
-        {
           "chartPosition": 5,
-          "title": "LA GRACIOSA (w/ Elvis Crespo)",
-          "artist": "Quevedo",
-          "trackId": "0TJYJrUDKQ1btt4g0Xwklw"
+          "title": "Jukiar (w/ Quevedo)",
+          "artist": "Clarent",
+          "trackId": "1nnh1lotoDxDMcIgiyB1zi"
         }
       ]
     },
     "FI": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
-          "chartPosition": 3,
+          "chartPosition": 1,
           "title": "Last Christmas",
           "artist": "Wham!",
           "trackId": "2FRnf9qhLbvw8fu4IBXx78"
+        },
+        {
+          "chartPosition": 3,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey",
+          "trackId": "0bYg9bo50gSsH3LtXe2SQn"
         },
         {
           "chartPosition": 4,
@@ -1258,18 +1301,12 @@
         },
         {
           "chartPosition": 6,
-          "title": "All I Want for Christmas Is You",
-          "artist": "Mariah Carey",
-          "trackId": "0bYg9bo50gSsH3LtXe2SQn"
-        },
-        {
-          "chartPosition": 7,
           "title": "Snowman",
           "artist": "Sia",
           "trackId": "7uoFMmxln0GPXQ0AcCBXRq"
         },
         {
-          "chartPosition": 13,
+          "chartPosition": 8,
           "title": "Tulkoon joulu",
           "artist": "Suvi Teräsniska",
           "trackId": "1K0ZirzQ9KtHAKOLB5efXs"
@@ -1278,9 +1315,9 @@
       "top": [
         {
           "chartPosition": 1,
-          "title": "Linnut muuttaa pois",
-          "artist": "pehmoaino",
-          "trackId": "1UWw5e8oW35KxBjz5TAaSY"
+          "title": "Last Christmas",
+          "artist": "Wham!",
+          "trackId": "2FRnf9qhLbvw8fu4IBXx78"
         },
         {
           "chartPosition": 2,
@@ -1290,9 +1327,9 @@
         },
         {
           "chartPosition": 3,
-          "title": "Last Christmas",
-          "artist": "Wham!",
-          "trackId": "2FRnf9qhLbvw8fu4IBXx78"
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey",
+          "trackId": "0bYg9bo50gSsH3LtXe2SQn"
         },
         {
           "chartPosition": 4,
@@ -1302,41 +1339,41 @@
         },
         {
           "chartPosition": 5,
-          "title": "Pimeä onni (Vain elämää kausi 17) (w/ pehmoaino)",
-          "artist": "Ares",
-          "trackId": "2iTY7nlPGSCR438V8XRNCP"
+          "title": "Linnut muuttaa pois",
+          "artist": "pehmoaino",
+          "trackId": "1UWw5e8oW35KxBjz5TAaSY"
         }
       ]
     },
     "FR": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
-          "chartPosition": 11,
+          "chartPosition": 9,
           "title": "All I Want for Christmas Is You",
           "artist": "Mariah Carey",
           "trackId": "0bYg9bo50gSsH3LtXe2SQn"
         },
         {
-          "chartPosition": 15,
+          "chartPosition": 12,
           "title": "Last Christmas",
           "artist": "Wham!",
           "trackId": "2FRnf9qhLbvw8fu4IBXx78"
         },
         {
-          "chartPosition": 33,
+          "chartPosition": 23,
           "title": "Snowman",
           "artist": "Sia",
           "trackId": "7uoFMmxln0GPXQ0AcCBXRq"
         },
         {
-          "chartPosition": 63,
+          "chartPosition": 34,
           "title": "Rockin' Around The Christmas Tree",
           "artist": "Brenda Lee",
           "trackId": "2EjXfH91m7f8HiJN1yQg97"
         },
         {
-          "chartPosition": 78,
+          "chartPosition": 42,
           "title": "It's the Most Wonderful Time of the Year",
           "artist": "Andy Williams",
           "trackId": "1IcR6RlgvDczfvoWJSSY2A"
@@ -1369,14 +1406,14 @@
         },
         {
           "chartPosition": 5,
-          "title": "Bodycount (w/ TK)",
-          "artist": "Le Crime",
-          "trackId": "4tJWZr9CkDDbiUPOShhvZY"
+          "title": "Fille à Papa (w/ La Rvfleuze)",
+          "artist": "Vacra",
+          "trackId": "2x7ItKbPQXhqXad1SwVnwS"
         }
       ]
     },
     "GB": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
           "chartPosition": 1,
@@ -1404,9 +1441,9 @@
         },
         {
           "chartPosition": 5,
-          "title": "Fairytale of New York (w/ Kirsty MacColl)",
-          "artist": "The Pogues",
-          "trackId": "3VTNVsTTu05dmTsVFrmGpK"
+          "title": "Underneath the Tree",
+          "artist": "Kelly Clarkson",
+          "trackId": "3nAp4IvdMPPWEH9uuXFFV5"
         }
       ],
       "top": [
@@ -1436,14 +1473,14 @@
         },
         {
           "chartPosition": 5,
-          "title": "Fairytale of New York (w/ Kirsty MacColl)",
-          "artist": "The Pogues",
-          "trackId": "3VTNVsTTu05dmTsVFrmGpK"
+          "title": "Underneath the Tree",
+          "artist": "Kelly Clarkson",
+          "trackId": "3nAp4IvdMPPWEH9uuXFFV5"
         }
       ]
     },
     "GLOBAL": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
           "chartPosition": 1,
@@ -1510,34 +1547,34 @@
       ]
     },
     "GR": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
-          "chartPosition": 62,
+          "chartPosition": 36,
           "title": "Last Christmas",
           "artist": "Wham!",
           "trackId": "2FRnf9qhLbvw8fu4IBXx78"
         },
         {
-          "chartPosition": 78,
+          "chartPosition": 44,
           "title": "All I Want for Christmas Is You",
           "artist": "Mariah Carey",
           "trackId": "0bYg9bo50gSsH3LtXe2SQn"
         },
         {
-          "chartPosition": 98,
+          "chartPosition": 65,
           "title": "Jingle Bell Rock",
           "artist": "Bobby Helms",
           "trackId": "7vQbuQcyTflfCIOu3Uzzya"
         },
         {
-          "chartPosition": 103,
+          "chartPosition": 71,
           "title": "Snowman",
           "artist": "Sia",
           "trackId": "7uoFMmxln0GPXQ0AcCBXRq"
         },
         {
-          "chartPosition": 108,
+          "chartPosition": 72,
           "title": "Rockin' Around The Christmas Tree",
           "artist": "Brenda Lee",
           "trackId": "2EjXfH91m7f8HiJN1yQg97"
@@ -1552,50 +1589,56 @@
         },
         {
           "chartPosition": 2,
-          "title": "FORTUNA (w/ MENJU, Oge)",
-          "artist": "RACK",
-          "trackId": "4peOZFAZWUqPYngUA3rk4S"
-        },
-        {
-          "chartPosition": 3,
           "title": "AI (w/ FLY LO, Beyond)",
           "artist": "TOQUEL",
           "trackId": "4E8v6LbqsNOIZ55KX4elAz"
         },
         {
-          "chartPosition": 4,
-          "title": "FINALE (w/ MENJU)",
-          "artist": "RACK",
-          "trackId": "2VmmISbeNDuqVYBk7eApTO"
-        },
-        {
-          "chartPosition": 5,
+          "chartPosition": 3,
           "title": "MASHALLAH (w/ FLY LO, Beyond)",
           "artist": "TOQUEL",
           "trackId": "6APmdxSkn82DfxYPVppLNO"
+        },
+        {
+          "chartPosition": 4,
+          "title": "FORTUNA (w/ MENJU, Oge)",
+          "artist": "RACK",
+          "trackId": "4peOZFAZWUqPYngUA3rk4S"
+        },
+        {
+          "chartPosition": 5,
+          "title": "ROULETA",
+          "artist": "Trannos",
+          "trackId": "5fEY2nFjY7JRAWJaDzAwFf"
         }
       ]
     },
     "GT": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
-          "chartPosition": 131,
+          "chartPosition": 100,
           "title": "Last Christmas",
           "artist": "Wham!",
           "trackId": "2FRnf9qhLbvw8fu4IBXx78"
         },
         {
-          "chartPosition": 145,
+          "chartPosition": 115,
           "title": "Navidad Sin Ti",
           "artist": "Los Bukis",
           "trackId": "0BgKO3jvcTWhJ8Y8egyAn1"
         },
         {
-          "chartPosition": 200,
+          "chartPosition": 148,
           "title": "All I Want for Christmas Is You",
           "artist": "Mariah Carey",
           "trackId": "0bYg9bo50gSsH3LtXe2SQn"
+        },
+        {
+          "chartPosition": 183,
+          "title": "Flamazo Navideño:",
+          "artist": "Los Flamers",
+          "trackId": "2q4Qi61qRZSMrgxm1UShXO"
         }
       ],
       "top": [
@@ -1625,58 +1668,58 @@
         },
         {
           "chartPosition": 5,
-          "title": "caperuza",
-          "artist": "Fuerza Regida",
-          "trackId": "6272S5nkbOvQDazRYq6muV"
+          "title": "BbY WOW (w/ Judeline, rusowsky)",
+          "artist": "KAROL G",
+          "trackId": "3h5T5JypYU7huFiVYhv1dr"
         }
       ]
     },
     "HK": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
-          "chartPosition": 18,
+          "chartPosition": 12,
           "title": "Last Christmas",
           "artist": "Wham!",
           "trackId": "2FRnf9qhLbvw8fu4IBXx78"
         },
         {
-          "chartPosition": 22,
-          "title": "Snowman",
-          "artist": "Sia",
-          "trackId": "7uoFMmxln0GPXQ0AcCBXRq"
-        },
-        {
-          "chartPosition": 23,
+          "chartPosition": 16,
           "title": "All I Want for Christmas Is You",
           "artist": "Mariah Carey",
           "trackId": "0bYg9bo50gSsH3LtXe2SQn"
         },
         {
-          "chartPosition": 36,
+          "chartPosition": 18,
+          "title": "Snowman",
+          "artist": "Sia",
+          "trackId": "7uoFMmxln0GPXQ0AcCBXRq"
+        },
+        {
+          "chartPosition": 25,
           "title": "Santa Tell Me",
           "artist": "Ariana Grande",
           "trackId": "0lizgQ7Qw35od7CYaoMBZb"
         },
         {
-          "chartPosition": 67,
-          "title": "Underneath the Tree",
-          "artist": "Kelly Clarkson",
-          "trackId": "3nAp4IvdMPPWEH9uuXFFV5"
+          "chartPosition": 36,
+          "title": "Jingle Bell Rock",
+          "artist": "Bobby Helms",
+          "trackId": "7vQbuQcyTflfCIOu3Uzzya"
         }
       ],
       "top": [
         {
           "chartPosition": 1,
-          "title": "goofy",
-          "artist": "Anson Lo 盧瀚霆",
-          "trackId": "1vKAiIADzfg8yTnZIV4wlV"
-        },
-        {
-          "chartPosition": 2,
           "title": "無人駕駛 (5:55pm on the bus) - Live",
           "artist": "Kiri T",
           "trackId": "1f0vdxCtyYGFTo7iIMJu2t"
+        },
+        {
+          "chartPosition": 2,
+          "title": "goofy",
+          "artist": "Anson Lo 盧瀚霆",
+          "trackId": "1vKAiIADzfg8yTnZIV4wlV"
         },
         {
           "chartPosition": 3,
@@ -1699,19 +1742,25 @@
       ]
     },
     "HN": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
-          "chartPosition": 109,
+          "chartPosition": 101,
           "title": "Last Christmas",
           "artist": "Wham!",
           "trackId": "2FRnf9qhLbvw8fu4IBXx78"
         },
         {
-          "chartPosition": 176,
+          "chartPosition": 165,
           "title": "All I Want for Christmas Is You",
           "artist": "Mariah Carey",
           "trackId": "0bYg9bo50gSsH3LtXe2SQn"
+        },
+        {
+          "chartPosition": 200,
+          "title": "Feliz Navidad",
+          "artist": "José Feliciano",
+          "trackId": "3qCeq0rWK67SoBDgFd2sId"
         }
       ],
       "top": [
@@ -1748,34 +1797,34 @@
       ]
     },
     "HU": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
-          "chartPosition": 4,
+          "chartPosition": 3,
           "title": "Last Christmas",
           "artist": "Wham!",
           "trackId": "2FRnf9qhLbvw8fu4IBXx78"
         },
         {
-          "chartPosition": 6,
+          "chartPosition": 4,
           "title": "All I Want for Christmas Is You",
           "artist": "Mariah Carey",
           "trackId": "0bYg9bo50gSsH3LtXe2SQn"
         },
         {
-          "chartPosition": 8,
+          "chartPosition": 5,
           "title": "Snowman",
           "artist": "Sia",
           "trackId": "7uoFMmxln0GPXQ0AcCBXRq"
         },
         {
-          "chartPosition": 12,
+          "chartPosition": 6,
           "title": "Jingle Bell Rock",
           "artist": "Bobby Helms",
           "trackId": "7vQbuQcyTflfCIOu3Uzzya"
         },
         {
-          "chartPosition": 15,
+          "chartPosition": 9,
           "title": "Rockin' Around The Christmas Tree",
           "artist": "Brenda Lee",
           "trackId": "2EjXfH91m7f8HiJN1yQg97"
@@ -1796,35 +1845,35 @@
         },
         {
           "chartPosition": 3,
-          "title": "CIA (w/ KKevin, DZSINDZSER)",
-          "artist": "Marics Peti",
-          "trackId": "070lQRJdLH8E8pamx2Xisa"
-        },
-        {
-          "chartPosition": 4,
           "title": "Last Christmas",
           "artist": "Wham!",
           "trackId": "2FRnf9qhLbvw8fu4IBXx78"
         },
         {
+          "chartPosition": 4,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey",
+          "trackId": "0bYg9bo50gSsH3LtXe2SQn"
+        },
+        {
           "chartPosition": 5,
-          "title": "SUV 2 (w/ Young Fly)",
-          "artist": "DESH",
-          "trackId": "7aucJQT8Lnx7WvSMyP0N75"
+          "title": "Snowman",
+          "artist": "Sia",
+          "trackId": "7uoFMmxln0GPXQ0AcCBXRq"
         }
       ]
     },
     "ID": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
-          "chartPosition": 30,
+          "chartPosition": 40,
           "title": "Merry Christmas, Please Don't Call",
           "artist": "Bleachers",
           "trackId": "0UOG0zUn7t8m8QcxfzR7AH"
         },
         {
-          "chartPosition": 82,
+          "chartPosition": 90,
           "title": "Merry Christmas, i miss you",
           "artist": "Alex Crichton",
           "trackId": "0XYALktGbnHJ1TdW0Oz5KN"
@@ -1833,15 +1882,15 @@
       "top": [
         {
           "chartPosition": 1,
-          "title": "Iqro'",
-          "artist": "Raim Laode",
-          "trackId": "2ImWVGyYTRMi64861WCCcq"
-        },
-        {
-          "chartPosition": 2,
           "title": "Dunia Yang Nanti",
           "artist": "Raim Laode",
           "trackId": "1sVQuuvFDKu6vklPVeiUXT"
+        },
+        {
+          "chartPosition": 2,
+          "title": "Iqro'",
+          "artist": "Raim Laode",
+          "trackId": "2ImWVGyYTRMi64861WCCcq"
         },
         {
           "chartPosition": 3,
@@ -1857,14 +1906,14 @@
         },
         {
           "chartPosition": 5,
-          "title": "Separuh Aku",
-          "artist": "Noah",
-          "trackId": "4sJmv194lQKWjytpaxH1Vj"
+          "title": "Terbelah Jadi Dua (w/ Ade Govinda)",
+          "artist": "Gloria Jessica",
+          "trackId": "2wAa43qM16H0PWAwiHTk5S"
         }
       ]
     },
     "IE": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
           "chartPosition": 1,
@@ -1880,21 +1929,21 @@
         },
         {
           "chartPosition": 3,
-          "title": "Fairytale of New York (w/ Kirsty MacColl)",
-          "artist": "The Pogues",
-          "trackId": "3VTNVsTTu05dmTsVFrmGpK"
-        },
-        {
-          "chartPosition": 4,
           "title": "Rockin' Around The Christmas Tree",
           "artist": "Brenda Lee",
           "trackId": "2EjXfH91m7f8HiJN1yQg97"
         },
         {
-          "chartPosition": 5,
+          "chartPosition": 4,
           "title": "Jingle Bell Rock",
           "artist": "Bobby Helms",
           "trackId": "7vQbuQcyTflfCIOu3Uzzya"
+        },
+        {
+          "chartPosition": 5,
+          "title": "Fairytale of New York (w/ Kirsty MacColl)",
+          "artist": "The Pogues",
+          "trackId": "3VTNVsTTu05dmTsVFrmGpK"
         }
       ],
       "top": [
@@ -1912,26 +1961,26 @@
         },
         {
           "chartPosition": 3,
-          "title": "Fairytale of New York (w/ Kirsty MacColl)",
-          "artist": "The Pogues",
-          "trackId": "3VTNVsTTu05dmTsVFrmGpK"
-        },
-        {
-          "chartPosition": 4,
           "title": "Rockin' Around The Christmas Tree",
           "artist": "Brenda Lee",
           "trackId": "2EjXfH91m7f8HiJN1yQg97"
         },
         {
-          "chartPosition": 5,
+          "chartPosition": 4,
           "title": "Jingle Bell Rock",
           "artist": "Bobby Helms",
           "trackId": "7vQbuQcyTflfCIOu3Uzzya"
+        },
+        {
+          "chartPosition": 5,
+          "title": "Fairytale of New York (w/ Kirsty MacColl)",
+          "artist": "The Pogues",
+          "trackId": "3VTNVsTTu05dmTsVFrmGpK"
         }
       ]
     },
     "IL": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [],
       "top": [
         {
@@ -1942,9 +1991,9 @@
         },
         {
           "chartPosition": 2,
-          "title": "גולגול מנקות",
-          "artist": "young buta",
-          "trackId": "08TzEYPXq76AsuS0d4wdxv"
+          "title": "מטריקס",
+          "artist": "Mor",
+          "trackId": "0e5hr0cMGBhHkWXEoU2I26"
         },
         {
           "chartPosition": 3,
@@ -1954,20 +2003,20 @@
         },
         {
           "chartPosition": 4,
-          "title": "מטריקס",
-          "artist": "Mor",
-          "trackId": "0e5hr0cMGBhHkWXEoU2I26"
+          "title": "גולגול מנקות",
+          "artist": "young buta",
+          "trackId": "08TzEYPXq76AsuS0d4wdxv"
         },
         {
           "chartPosition": 5,
-          "title": "אבי הטחול",
-          "artist": "רואי אדם",
-          "trackId": "0rVTBbyS7Etl0lI3bpwo0h"
+          "title": "קומראן",
+          "artist": "Ofek Adanek",
+          "trackId": "3xODXJxwLBfne8LoD4PNtk"
         }
       ]
     },
     "IN": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [],
       "top": [
         {
@@ -1984,9 +2033,9 @@
         },
         {
           "chartPosition": 3,
-          "title": "Arz Kiya Hai | Coke Studio Bharat",
-          "artist": "Anuv Jain",
-          "trackId": "1bMkimTb47umgNP6xCi4A1"
+          "title": "Dilruba Dilnasheen (w/ Siddhant Kaushal)",
+          "artist": "Rito Riba",
+          "trackId": "3ZhV3K4tmdYofyLKPS5KqF"
         },
         {
           "chartPosition": 4,
@@ -1996,14 +2045,14 @@
         },
         {
           "chartPosition": 5,
-          "title": "Dilruba Dilnasheen (w/ Siddhant Kaushal)",
-          "artist": "Rito Riba",
-          "trackId": "3ZhV3K4tmdYofyLKPS5KqF"
+          "title": "Veezha Veera (From \"O.M: Operation Mole\") (w/ Tippu, Arun Srinivasan)",
+          "artist": "Sai Abhyankkar",
+          "trackId": "0cTtcAijZMezfKNEAM2Wr6"
         }
       ]
     },
     "IS": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
           "chartPosition": 1,
@@ -2025,15 +2074,15 @@
         },
         {
           "chartPosition": 5,
-          "title": "Öðruvísi jól",
-          "artist": "Króli",
-          "trackId": "6hXfLSJ9Zflfw2DMeQRnIE"
-        },
-        {
-          "chartPosition": 7,
           "title": "Snjókorn falla",
           "artist": "Laddi",
           "trackId": "0YNjSwEcA9mZjyVqHppnMX"
+        },
+        {
+          "chartPosition": 6,
+          "title": "Það snjóar (w/ Memfismafían)",
+          "artist": "Sigurður Guðmundsson",
+          "trackId": "6ysi2LwFuBCgdfQgUDxU63"
         }
       ],
       "top": [
@@ -2063,41 +2112,41 @@
         },
         {
           "chartPosition": 5,
-          "title": "Öðruvísi jól",
-          "artist": "Króli",
-          "trackId": "6hXfLSJ9Zflfw2DMeQRnIE"
+          "title": "Snjókorn falla",
+          "artist": "Laddi",
+          "trackId": "0YNjSwEcA9mZjyVqHppnMX"
         }
       ]
     },
     "IT": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
-          "chartPosition": 5,
+          "chartPosition": 3,
           "title": "All I Want for Christmas Is You",
           "artist": "Mariah Carey",
           "trackId": "0bYg9bo50gSsH3LtXe2SQn"
         },
         {
-          "chartPosition": 7,
+          "chartPosition": 4,
           "title": "Last Christmas",
           "artist": "Wham!",
           "trackId": "2FRnf9qhLbvw8fu4IBXx78"
         },
         {
-          "chartPosition": 13,
+          "chartPosition": 8,
           "title": "Snowman",
           "artist": "Sia",
           "trackId": "7uoFMmxln0GPXQ0AcCBXRq"
         },
         {
-          "chartPosition": 14,
+          "chartPosition": 9,
           "title": "Jingle Bell Rock",
           "artist": "Bobby Helms",
           "trackId": "7vQbuQcyTflfCIOu3Uzzya"
         },
         {
-          "chartPosition": 18,
+          "chartPosition": 13,
           "title": "Rockin' Around The Christmas Tree",
           "artist": "Brenda Lee",
           "trackId": "2EjXfH91m7f8HiJN1yQg97"
@@ -2118,53 +2167,53 @@
         },
         {
           "chartPosition": 3,
-          "title": "800 cv",
-          "artist": "Sfera Ebbasta",
-          "trackId": "5enru95abMUdvoZGqaWqjL"
-        },
-        {
-          "chartPosition": 4,
-          "title": "Lontano",
-          "artist": "Sfera Ebbasta",
-          "trackId": "6g1kj7TaeCmdKauViBylxV"
-        },
-        {
-          "chartPosition": 5,
           "title": "All I Want for Christmas Is You",
           "artist": "Mariah Carey",
           "trackId": "0bYg9bo50gSsH3LtXe2SQn"
+        },
+        {
+          "chartPosition": 4,
+          "title": "Last Christmas",
+          "artist": "Wham!",
+          "trackId": "2FRnf9qhLbvw8fu4IBXx78"
+        },
+        {
+          "chartPosition": 5,
+          "title": "800 cv",
+          "artist": "Sfera Ebbasta",
+          "trackId": "5enru95abMUdvoZGqaWqjL"
         }
       ]
     },
     "JP": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
-          "chartPosition": 5,
+          "chartPosition": 4,
           "title": "クリスマスソング",
           "artist": "back number",
           "trackId": "5P8ZvBQoCrujjNcLAxO3Su"
         },
         {
-          "chartPosition": 22,
+          "chartPosition": 16,
           "title": "All I Want for Christmas Is You",
           "artist": "Mariah Carey",
           "trackId": "0bYg9bo50gSsH3LtXe2SQn"
         },
         {
-          "chartPosition": 44,
+          "chartPosition": 48,
           "title": "Dance on Christmas",
           "artist": "BE:FIRST",
           "trackId": "70kkcyjSpxTaS9pnOE5Jlk"
         },
         {
-          "chartPosition": 52,
+          "chartPosition": 49,
           "title": "Santa Tell Me",
           "artist": "Ariana Grande",
           "trackId": "0lizgQ7Qw35od7CYaoMBZb"
         },
         {
-          "chartPosition": 55,
+          "chartPosition": 52,
           "title": "Last Christmas",
           "artist": "Wham!",
           "trackId": "2FRnf9qhLbvw8fu4IBXx78"
@@ -2191,47 +2240,47 @@
         },
         {
           "chartPosition": 4,
-          "title": "ブルーアンバー",
-          "artist": "back number",
-          "trackId": "35MeePbBnryubkVG0v8GbI"
-        },
-        {
-          "chartPosition": 5,
           "title": "クリスマスソング",
           "artist": "back number",
           "trackId": "5P8ZvBQoCrujjNcLAxO3Su"
+        },
+        {
+          "chartPosition": 5,
+          "title": "ブルーアンバー",
+          "artist": "back number",
+          "trackId": "35MeePbBnryubkVG0v8GbI"
         }
       ]
     },
     "KR": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
-          "chartPosition": 18,
+          "chartPosition": 11,
           "title": "All I Want for Christmas Is You",
           "artist": "Mariah Carey",
           "trackId": "0bYg9bo50gSsH3LtXe2SQn"
         },
         {
-          "chartPosition": 25,
+          "chartPosition": 20,
           "title": "Snowman",
           "artist": "Sia",
           "trackId": "7uoFMmxln0GPXQ0AcCBXRq"
         },
         {
-          "chartPosition": 33,
+          "chartPosition": 22,
           "title": "Santa Tell Me",
           "artist": "Ariana Grande",
           "trackId": "0lizgQ7Qw35od7CYaoMBZb"
         },
         {
-          "chartPosition": 46,
+          "chartPosition": 33,
           "title": "Last Christmas",
           "artist": "Wham!",
           "trackId": "2FRnf9qhLbvw8fu4IBXx78"
         },
         {
-          "chartPosition": 54,
+          "chartPosition": 52,
           "title": "The Snowman",
           "artist": "Jung Seung Hwan",
           "trackId": "6HgeeiHqVpxxFCB0bjBRT6"
@@ -2252,9 +2301,9 @@
         },
         {
           "chartPosition": 3,
-          "title": "Love is Blind (Feat. Jung Kook of BTS) (w/ Jung Kook)",
-          "artist": "CODE KUNST",
-          "trackId": "6DBSLZM0XwIeRtlb5RaFw7"
+          "title": "NEON (w/ A2O LITE)",
+          "artist": "A2O",
+          "trackId": "5PvLNQRNRj61y3CU4SFIY4"
         },
         {
           "chartPosition": 4,
@@ -2264,20 +2313,26 @@
         },
         {
           "chartPosition": 5,
-          "title": "NEON (w/ A2O LITE)",
-          "artist": "A2O",
-          "trackId": "5PvLNQRNRj61y3CU4SFIY4"
+          "title": "Love is Blind (Feat. Jung Kook of BTS) (w/ Jung Kook)",
+          "artist": "CODE KUNST",
+          "trackId": "6DBSLZM0XwIeRtlb5RaFw7"
         }
       ]
     },
     "KZ": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
-          "chartPosition": 99,
+          "chartPosition": 54,
           "title": "Last Christmas",
           "artist": "Wham!",
           "trackId": "2FRnf9qhLbvw8fu4IBXx78"
+        },
+        {
+          "chartPosition": 165,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey",
+          "trackId": "0bYg9bo50gSsH3LtXe2SQn"
         }
       ],
       "top": [
@@ -2301,20 +2356,20 @@
         },
         {
           "chartPosition": 4,
-          "title": "ДИНАСТИЯ (w/ madk1d)",
-          "artist": "VILLIAN",
-          "trackId": "6MtUSSf9h4s2lKkkkXdu5J"
+          "title": "Sagynysh (w/ Bakr)",
+          "artist": "Sadraddin",
+          "trackId": "6dtj59wR2KAl2RUXS9R4Sa"
         },
         {
           "chartPosition": 5,
-          "title": "Кездесіп қалайық",
-          "artist": "Abzal Uteshov",
-          "trackId": "2Hel8B5KRCCL3HE2y8MzJz"
+          "title": "ДИНАСТИЯ (w/ madk1d)",
+          "artist": "VILLIAN",
+          "trackId": "6MtUSSf9h4s2lKkkkXdu5J"
         }
       ]
     },
     "LT": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
           "chartPosition": 1,
@@ -2323,25 +2378,25 @@
           "trackId": "2FRnf9qhLbvw8fu4IBXx78"
         },
         {
-          "chartPosition": 4,
+          "chartPosition": 2,
           "title": "All I Want for Christmas Is You",
           "artist": "Mariah Carey",
           "trackId": "0bYg9bo50gSsH3LtXe2SQn"
         },
         {
-          "chartPosition": 6,
+          "chartPosition": 4,
           "title": "Snowman",
           "artist": "Sia",
           "trackId": "7uoFMmxln0GPXQ0AcCBXRq"
         },
         {
-          "chartPosition": 8,
+          "chartPosition": 5,
           "title": "Jingle Bell Rock",
           "artist": "Bobby Helms",
           "trackId": "7vQbuQcyTflfCIOu3Uzzya"
         },
         {
-          "chartPosition": 9,
+          "chartPosition": 7,
           "title": "Rockin' Around The Christmas Tree",
           "artist": "Brenda Lee",
           "trackId": "2EjXfH91m7f8HiJN1yQg97"
@@ -2356,32 +2411,32 @@
         },
         {
           "chartPosition": 2,
-          "title": "Sakartvelas - Special Version (w/ QV)",
-          "artist": "Different Dimension",
-          "trackId": "4Z8TQKcc37pwMYFVxldDv0"
-        },
-        {
-          "chartPosition": 3,
-          "title": "Kas Kaltas (w/ Igoris Kofas)",
-          "artist": "Jessica Shy",
-          "trackId": "5yQkJakm60muq0pyAvwQ4J"
-        },
-        {
-          "chartPosition": 4,
           "title": "All I Want for Christmas Is You",
           "artist": "Mariah Carey",
           "trackId": "0bYg9bo50gSsH3LtXe2SQn"
         },
         {
+          "chartPosition": 3,
+          "title": "Sakartvelas - Special Version (w/ QV)",
+          "artist": "Different Dimension",
+          "trackId": "4Z8TQKcc37pwMYFVxldDv0"
+        },
+        {
+          "chartPosition": 4,
+          "title": "Snowman",
+          "artist": "Sia",
+          "trackId": "7uoFMmxln0GPXQ0AcCBXRq"
+        },
+        {
           "chartPosition": 5,
-          "title": "Не виновен (w/ A-THIS 52)",
-          "artist": "Icegergert",
-          "trackId": "2WeDu0QB8FlNel61v1VnoG"
+          "title": "Jingle Bell Rock",
+          "artist": "Bobby Helms",
+          "trackId": "7vQbuQcyTflfCIOu3Uzzya"
         }
       ]
     },
     "LU": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
           "chartPosition": 2,
@@ -2396,12 +2451,6 @@
           "trackId": "0bYg9bo50gSsH3LtXe2SQn"
         },
         {
-          "chartPosition": 6,
-          "title": "Jingle Bell Rock",
-          "artist": "Bobby Helms",
-          "trackId": "7vQbuQcyTflfCIOu3Uzzya"
-        },
-        {
           "chartPosition": 7,
           "title": "Snowman",
           "artist": "Sia",
@@ -2409,6 +2458,12 @@
         },
         {
           "chartPosition": 8,
+          "title": "Jingle Bell Rock",
+          "artist": "Bobby Helms",
+          "trackId": "7vQbuQcyTflfCIOu3Uzzya"
+        },
+        {
+          "chartPosition": 9,
           "title": "Rockin' Around The Christmas Tree",
           "artist": "Brenda Lee",
           "trackId": "2EjXfH91m7f8HiJN1yQg97"
@@ -2435,20 +2490,20 @@
         },
         {
           "chartPosition": 4,
-          "title": "Love is Blind (Feat. Jung Kook of BTS) (w/ Jung Kook)",
-          "artist": "CODE KUNST",
-          "trackId": "6DBSLZM0XwIeRtlb5RaFw7"
-        },
-        {
-          "chartPosition": 5,
           "title": "3D (w/ Jack Harlow)",
           "artist": "Jung Kook",
           "trackId": "01qFKNWq73UfEslI0GvumE"
+        },
+        {
+          "chartPosition": 5,
+          "title": "Love is Blind (Feat. Jung Kook of BTS) (w/ Jung Kook)",
+          "artist": "CODE KUNST",
+          "trackId": "6DBSLZM0XwIeRtlb5RaFw7"
         }
       ]
     },
     "LV": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
           "chartPosition": 1,
@@ -2457,25 +2512,25 @@
           "trackId": "2FRnf9qhLbvw8fu4IBXx78"
         },
         {
-          "chartPosition": 3,
+          "chartPosition": 2,
           "title": "All I Want for Christmas Is You",
           "artist": "Mariah Carey",
           "trackId": "0bYg9bo50gSsH3LtXe2SQn"
         },
         {
-          "chartPosition": 4,
+          "chartPosition": 3,
           "title": "Jingle Bell Rock",
           "artist": "Bobby Helms",
           "trackId": "7vQbuQcyTflfCIOu3Uzzya"
         },
         {
-          "chartPosition": 5,
+          "chartPosition": 4,
           "title": "Snowman",
           "artist": "Sia",
           "trackId": "7uoFMmxln0GPXQ0AcCBXRq"
         },
         {
-          "chartPosition": 6,
+          "chartPosition": 5,
           "title": "Rockin' Around The Christmas Tree",
           "artist": "Brenda Lee",
           "trackId": "2EjXfH91m7f8HiJN1yQg97"
@@ -2490,32 +2545,32 @@
         },
         {
           "chartPosition": 2,
-          "title": "Не виновен (w/ A-THIS 52)",
-          "artist": "Icegergert",
-          "trackId": "2WeDu0QB8FlNel61v1VnoG"
-        },
-        {
-          "chartPosition": 3,
           "title": "All I Want for Christmas Is You",
           "artist": "Mariah Carey",
           "trackId": "0bYg9bo50gSsH3LtXe2SQn"
         },
         {
-          "chartPosition": 4,
+          "chartPosition": 3,
           "title": "Jingle Bell Rock",
           "artist": "Bobby Helms",
           "trackId": "7vQbuQcyTflfCIOu3Uzzya"
         },
         {
-          "chartPosition": 5,
+          "chartPosition": 4,
           "title": "Snowman",
           "artist": "Sia",
           "trackId": "7uoFMmxln0GPXQ0AcCBXRq"
+        },
+        {
+          "chartPosition": 5,
+          "title": "Rockin' Around The Christmas Tree",
+          "artist": "Brenda Lee",
+          "trackId": "2EjXfH91m7f8HiJN1yQg97"
         }
       ]
     },
     "MA": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [],
       "top": [
         {
@@ -2526,21 +2581,21 @@
         },
         {
           "chartPosition": 2,
-          "title": "PILLAVE",
-          "artist": "Shaw",
-          "trackId": "6oAXsyL0b1vm5G43jcfNa6"
-        },
-        {
-          "chartPosition": 3,
           "title": "KILOWAT",
           "artist": "Stormy",
           "trackId": "5m5HDOt6RIKVsBGAm2uyN0"
         },
         {
+          "chartPosition": 3,
+          "title": "PILLAVE",
+          "artist": "Shaw",
+          "trackId": "6oAXsyL0b1vm5G43jcfNa6"
+        },
+        {
           "chartPosition": 4,
-          "title": "BALBOA (w/ Shaw, Balti)",
-          "artist": "Ramoon",
-          "trackId": "6g2jU67glYfRMmuaXafiPI"
+          "title": "GHALAT (w/ ElGrandeToto)",
+          "artist": "Najm",
+          "trackId": "7JKvIKNiyaBlG1pLTuVZPd"
         },
         {
           "chartPosition": 5,
@@ -2551,10 +2606,10 @@
       ]
     },
     "MX": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
-          "chartPosition": 121,
+          "chartPosition": 124,
           "title": "All I Want for Christmas Is You",
           "artist": "Mariah Carey",
           "trackId": "0bYg9bo50gSsH3LtXe2SQn"
@@ -2581,126 +2636,126 @@
         },
         {
           "chartPosition": 3,
-          "title": "DMX - Olivia La Flaka 2 (w/ Tito Double P, Victor Mendivil, Ovi)",
-          "artist": "Natanael Cano",
-          "trackId": "5c33mICcgyyVw6XlSYrmTT"
-        },
-        {
-          "chartPosition": 4,
           "title": "Suzuki (from GTAVI: The Album) (w/ Grand Theft Auto VI)",
           "artist": "Fuerza Regida",
           "trackId": "6VDw2mGBIa4csypjOhS6JT"
         },
         {
-          "chartPosition": 5,
+          "chartPosition": 4,
           "title": "La Noche Perfecta (w/ Neton Vega)",
           "artist": "Fuerza Regida",
           "trackId": "2PaVEv17Rf8KIHQwb98zqF"
+        },
+        {
+          "chartPosition": 5,
+          "title": "Es de Tejas",
+          "artist": "Fuerza Regida",
+          "trackId": "0jPa3Wk3aChakJSsAJtq8n"
         }
       ]
     },
     "MY": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
-          "chartPosition": 102,
+          "chartPosition": 100,
           "title": "Snowman",
           "artist": "Sia",
           "trackId": "7uoFMmxln0GPXQ0AcCBXRq"
         },
         {
-          "chartPosition": 118,
+          "chartPosition": 104,
           "title": "Last Christmas",
           "artist": "Wham!",
           "trackId": "2FRnf9qhLbvw8fu4IBXx78"
         },
         {
-          "chartPosition": 154,
-          "title": "Merry Christmas, Please Don't Call",
-          "artist": "Bleachers",
-          "trackId": "0UOG0zUn7t8m8QcxfzR7AH"
-        },
-        {
-          "chartPosition": 164,
+          "chartPosition": 130,
           "title": "All I Want for Christmas Is You",
           "artist": "Mariah Carey",
           "trackId": "0bYg9bo50gSsH3LtXe2SQn"
+        },
+        {
+          "chartPosition": 177,
+          "title": "Merry Christmas, Please Don't Call",
+          "artist": "Bleachers",
+          "trackId": "0UOG0zUn7t8m8QcxfzR7AH"
         }
       ],
       "top": [
         {
           "chartPosition": 1,
-          "title": "Great Expectation",
-          "artist": "SIENNA SPIRO",
-          "trackId": "7ujApz6iFP3PmKIDGcaGbe"
-        },
-        {
-          "chartPosition": 2,
           "title": "Sampai Mati",
           "artist": "Hazama",
           "trackId": "0w2kjlWmp8JUMtylt0kNMh"
         },
         {
+          "chartPosition": 2,
+          "title": "Great Expectation",
+          "artist": "SIENNA SPIRO",
+          "trackId": "7ujApz6iFP3PmKIDGcaGbe"
+        },
+        {
           "chartPosition": 3,
-          "title": "Iqro'",
-          "artist": "Raim Laode",
-          "trackId": "2ImWVGyYTRMi64861WCCcq"
+          "title": "The End Of The World",
+          "artist": "SIENNA SPIRO",
+          "trackId": "5TD9DWILo3k2FG7GmxyXML"
         },
         {
           "chartPosition": 4,
-          "title": "Sesi Potret (w/ Ari Lesmana)",
-          "artist": "eńau",
-          "trackId": "4xoY4lZNoTjEuHsSmhgF1G"
-        },
-        {
-          "chartPosition": 5,
           "title": "Teh Hijau",
           "artist": "Tulus",
           "trackId": "4R9G7azXaZe93KTX65P9fU"
+        },
+        {
+          "chartPosition": 5,
+          "title": "Sesi Potret (w/ Ari Lesmana)",
+          "artist": "eńau",
+          "trackId": "4xoY4lZNoTjEuHsSmhgF1G"
         }
       ]
     },
     "NG": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [],
       "top": [
         {
           "chartPosition": 1,
-          "title": "Korin (w/ Burna Boy)",
-          "artist": "Seyi Vibez",
-          "trackId": "3DeUqiIXw3wKmSdBnkHcBT"
-        },
-        {
-          "chartPosition": 2,
           "title": "Me Gan Gan",
           "artist": "EF Moon",
           "trackId": "11FIkIgmpU9IViyh7li1gZ"
         },
         {
+          "chartPosition": 2,
+          "title": "Korin (w/ Burna Boy)",
+          "artist": "Seyi Vibez",
+          "trackId": "3DeUqiIXw3wKmSdBnkHcBT"
+        },
+        {
           "chartPosition": 3,
+          "title": "If You Like",
+          "artist": "BNXN",
+          "trackId": "6d4YQtaZ7M4WwoYiTC2U06"
+        },
+        {
+          "chartPosition": 4,
           "title": "Aza mi (w/ Burna Boy)",
           "artist": "Seyi Vibez",
           "trackId": "457qCjhjhaagvcyMaxjxkQ"
         },
         {
-          "chartPosition": 4,
-          "title": "Akpan Akpari (w/ Burna Boy)",
-          "artist": "Seyi Vibez",
-          "trackId": "2HOclBmLlQdNuYVkYxxWRJ"
-        },
-        {
           "chartPosition": 5,
-          "title": "Carpe Diem (w/ Rick Ross)",
+          "title": "BACK 2 U",
           "artist": "Seyi Vibez",
-          "trackId": "5ia0cR3ACxoi2nV9CLjH5d"
+          "trackId": "29lRRXMfpgZCVKib8gFLEU"
         }
       ]
     },
     "NI": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
-          "chartPosition": 181,
+          "chartPosition": 149,
           "title": "Navidad Sin Ti",
           "artist": "Los Bukis",
           "trackId": "0BgKO3jvcTWhJ8Y8egyAn1"
@@ -2740,7 +2795,7 @@
       ]
     },
     "NL": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
           "chartPosition": 1,
@@ -2762,15 +2817,15 @@
         },
         {
           "chartPosition": 4,
-          "title": "Santa Tell Me",
-          "artist": "Ariana Grande",
-          "trackId": "0lizgQ7Qw35od7CYaoMBZb"
-        },
-        {
-          "chartPosition": 5,
           "title": "Rockin' Around The Christmas Tree",
           "artist": "Brenda Lee",
           "trackId": "2EjXfH91m7f8HiJN1yQg97"
+        },
+        {
+          "chartPosition": 5,
+          "title": "Santa Tell Me",
+          "artist": "Ariana Grande",
+          "trackId": "0lizgQ7Qw35od7CYaoMBZb"
         }
       ],
       "top": [
@@ -2794,20 +2849,20 @@
         },
         {
           "chartPosition": 4,
-          "title": "Santa Tell Me",
-          "artist": "Ariana Grande",
-          "trackId": "0lizgQ7Qw35od7CYaoMBZb"
-        },
-        {
-          "chartPosition": 5,
           "title": "Rockin' Around The Christmas Tree",
           "artist": "Brenda Lee",
           "trackId": "2EjXfH91m7f8HiJN1yQg97"
+        },
+        {
+          "chartPosition": 5,
+          "title": "Santa Tell Me",
+          "artist": "Ariana Grande",
+          "trackId": "0lizgQ7Qw35od7CYaoMBZb"
         }
       ]
     },
     "NO": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
           "chartPosition": 1,
@@ -2828,7 +2883,7 @@
           "trackId": "0bYg9bo50gSsH3LtXe2SQn"
         },
         {
-          "chartPosition": 5,
+          "chartPosition": 4,
           "title": "It's Beginning to Look a Lot like Christmas",
           "artist": "Michael Bublé",
           "trackId": "1rv46mRwDqMEhOBZ7vODg3"
@@ -2861,20 +2916,20 @@
         },
         {
           "chartPosition": 4,
-          "title": "Siste Dans - fra Snøsøsteren",
-          "artist": "Delara",
-          "trackId": "6YSq1MHTG61D0p489GqcLA"
-        },
-        {
-          "chartPosition": 5,
           "title": "It's Beginning to Look a Lot like Christmas",
           "artist": "Michael Bublé",
           "trackId": "1rv46mRwDqMEhOBZ7vODg3"
+        },
+        {
+          "chartPosition": 5,
+          "title": "Siste Dans - fra Snøsøsteren",
+          "artist": "Delara",
+          "trackId": "6YSq1MHTG61D0p489GqcLA"
         }
       ]
     },
     "NZ": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
           "chartPosition": 1,
@@ -2889,19 +2944,19 @@
           "trackId": "0bYg9bo50gSsH3LtXe2SQn"
         },
         {
-          "chartPosition": 5,
+          "chartPosition": 3,
           "title": "Jingle Bell Rock",
           "artist": "Bobby Helms",
           "trackId": "7vQbuQcyTflfCIOu3Uzzya"
         },
         {
-          "chartPosition": 6,
+          "chartPosition": 4,
           "title": "Rockin' Around The Christmas Tree",
           "artist": "Brenda Lee",
           "trackId": "2EjXfH91m7f8HiJN1yQg97"
         },
         {
-          "chartPosition": 8,
+          "chartPosition": 5,
           "title": "Santa Tell Me",
           "artist": "Ariana Grande",
           "trackId": "0lizgQ7Qw35od7CYaoMBZb"
@@ -2922,53 +2977,53 @@
         },
         {
           "chartPosition": 3,
-          "title": "Man I Need",
-          "artist": "Olivia Dean",
-          "trackId": "1qbmS6ep2hbBRaEZFpn7BX"
-        },
-        {
-          "chartPosition": 4,
-          "title": "Babydoll",
-          "artist": "Jamie Miller",
-          "trackId": "1o9mAOmNm3wT2NdyGV1Ard"
-        },
-        {
-          "chartPosition": 5,
           "title": "Jingle Bell Rock",
           "artist": "Bobby Helms",
           "trackId": "7vQbuQcyTflfCIOu3Uzzya"
+        },
+        {
+          "chartPosition": 4,
+          "title": "Rockin' Around The Christmas Tree",
+          "artist": "Brenda Lee",
+          "trackId": "2EjXfH91m7f8HiJN1yQg97"
+        },
+        {
+          "chartPosition": 5,
+          "title": "Santa Tell Me",
+          "artist": "Ariana Grande",
+          "trackId": "0lizgQ7Qw35od7CYaoMBZb"
         }
       ]
     },
     "PA": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
-          "chartPosition": 59,
+          "chartPosition": 47,
           "title": "All I Want for Christmas Is You",
           "artist": "Mariah Carey",
           "trackId": "0bYg9bo50gSsH3LtXe2SQn"
         },
         {
-          "chartPosition": 68,
+          "chartPosition": 55,
           "title": "Last Christmas",
           "artist": "Wham!",
           "trackId": "2FRnf9qhLbvw8fu4IBXx78"
         },
         {
-          "chartPosition": 98,
+          "chartPosition": 59,
           "title": "Aires De Navidad (w/ Willie Colón, Yomo Toro)",
           "artist": "Héctor Lavoe",
           "trackId": "0LdlVrH3R9PCfaVNNVANgl"
         },
         {
-          "chartPosition": 131,
+          "chartPosition": 93,
           "title": "Feliz Navidad",
           "artist": "José Feliciano",
           "trackId": "3qCeq0rWK67SoBDgFd2sId"
         },
         {
-          "chartPosition": 173,
+          "chartPosition": 120,
           "title": "Jingle Bell Rock",
           "artist": "Bobby Helms",
           "trackId": "7vQbuQcyTflfCIOu3Uzzya"
@@ -3001,17 +3056,17 @@
         },
         {
           "chartPosition": 5,
-          "title": "Neblina (w/ Ovy On The Drums)",
-          "artist": "Anuel AA",
-          "trackId": "3DaqQ9fD4CAWrGCN3pWiso"
+          "title": "KOKO",
+          "artist": "Omar Courtz",
+          "trackId": "1tz7RZirwiuaJw2p0jbdHb"
         }
       ]
     },
     "PE": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
-          "chartPosition": 192,
+          "chartPosition": 172,
           "title": "Last Christmas",
           "artist": "Wham!",
           "trackId": "2FRnf9qhLbvw8fu4IBXx78"
@@ -3032,53 +3087,53 @@
         },
         {
           "chartPosition": 3,
-          "title": "COQUETA (w/ Grupo Frontera)",
-          "artist": "Fuerza Regida",
-          "trackId": "1PREzVLuDT6PSE9sej4wnV"
-        },
-        {
-          "chartPosition": 4,
           "title": "Dichavate (w/ Rey Tony, Helabusador, JipMusic Global, Dj Honda)",
           "artist": "Ya Ice Dilan",
           "trackId": "6Ab2trdJulkRRhaJ9zVGQa"
         },
         {
+          "chartPosition": 4,
+          "title": "COQUETA (w/ Grupo Frontera)",
+          "artist": "Fuerza Regida",
+          "trackId": "1PREzVLuDT6PSE9sej4wnV"
+        },
+        {
           "chartPosition": 5,
-          "title": "Romansexx del Ruido (w/ Alvaro Diaz)",
-          "artist": "Feid",
-          "trackId": "0dYOvGgHgR8ADJXEB6h0mV"
+          "title": "Me Rehúso",
+          "artist": "Danny Ocean",
+          "trackId": "6ifUES3keWjwXgae8pXI3o"
         }
       ]
     },
     "PH": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
-          "chartPosition": 59,
+          "chartPosition": 63,
           "title": "Merry Christmas, Please Don't Call",
           "artist": "Bleachers",
           "trackId": "0UOG0zUn7t8m8QcxfzR7AH"
         },
         {
-          "chartPosition": 114,
+          "chartPosition": 105,
           "title": "All I Want for Christmas Is You",
           "artist": "Mariah Carey",
           "trackId": "0bYg9bo50gSsH3LtXe2SQn"
         },
         {
-          "chartPosition": 127,
-          "title": "Merry Christmas, i miss you",
-          "artist": "Alex Crichton",
-          "trackId": "0XYALktGbnHJ1TdW0Oz5KN"
-        },
-        {
-          "chartPosition": 129,
+          "chartPosition": 111,
           "title": "Last Christmas",
           "artist": "Wham!",
           "trackId": "2FRnf9qhLbvw8fu4IBXx78"
         },
         {
           "chartPosition": 149,
+          "title": "Merry Christmas, i miss you",
+          "artist": "Alex Crichton",
+          "trackId": "0XYALktGbnHJ1TdW0Oz5KN"
+        },
+        {
+          "chartPosition": 151,
           "title": "Santa Tell Me",
           "artist": "Ariana Grande",
           "trackId": "0lizgQ7Qw35od7CYaoMBZb"
@@ -3105,20 +3160,20 @@
         },
         {
           "chartPosition": 4,
-          "title": "Mahal Magmahal",
-          "artist": "Esremborak",
-          "trackId": "2bUvJywMOR7c56E9xdioMm"
-        },
-        {
-          "chartPosition": 5,
           "title": "Baby 123 (w/ MADAM SAUCE)",
           "artist": "RAPROJECT SIX",
           "trackId": "3chBLXLQgj1KB2h1KgQxmF"
+        },
+        {
+          "chartPosition": 5,
+          "title": "Mahal Magmahal",
+          "artist": "Esremborak",
+          "trackId": "2bUvJywMOR7c56E9xdioMm"
         }
       ]
     },
     "PK": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [],
       "top": [
         {
@@ -3154,7 +3209,7 @@
       ]
     },
     "PL": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
           "chartPosition": 1,
@@ -3169,22 +3224,22 @@
           "trackId": "0bYg9bo50gSsH3LtXe2SQn"
         },
         {
-          "chartPosition": 5,
+          "chartPosition": 3,
           "title": "Snowman",
           "artist": "Sia",
           "trackId": "7uoFMmxln0GPXQ0AcCBXRq"
         },
         {
-          "chartPosition": 6,
-          "title": "Rockin' Around The Christmas Tree",
-          "artist": "Brenda Lee",
-          "trackId": "2EjXfH91m7f8HiJN1yQg97"
-        },
-        {
-          "chartPosition": 7,
+          "chartPosition": 4,
           "title": "Jingle Bell Rock",
           "artist": "Bobby Helms",
           "trackId": "7vQbuQcyTflfCIOu3Uzzya"
+        },
+        {
+          "chartPosition": 5,
+          "title": "Rockin' Around The Christmas Tree",
+          "artist": "Brenda Lee",
+          "trackId": "2EjXfH91m7f8HiJN1yQg97"
         }
       ],
       "top": [
@@ -3202,56 +3257,56 @@
         },
         {
           "chartPosition": 3,
-          "title": "NIENAWIDZĘ WARSZAWY (w/ lohleq)",
-          "artist": "Otsochodzi",
-          "trackId": "0dx4T3AnNFqEw2f64UK60y"
-        },
-        {
-          "chartPosition": 4,
-          "title": "Mami (w/ Malik Montana, WIKTOR, CrackHouse)",
-          "artist": "730 Huncho",
-          "trackId": "1xG1EfiLnu8cMfEVVpMWpY"
-        },
-        {
-          "chartPosition": 5,
           "title": "Snowman",
           "artist": "Sia",
           "trackId": "7uoFMmxln0GPXQ0AcCBXRq"
+        },
+        {
+          "chartPosition": 4,
+          "title": "Jingle Bell Rock",
+          "artist": "Bobby Helms",
+          "trackId": "7vQbuQcyTflfCIOu3Uzzya"
+        },
+        {
+          "chartPosition": 5,
+          "title": "Rockin' Around The Christmas Tree",
+          "artist": "Brenda Lee",
+          "trackId": "2EjXfH91m7f8HiJN1yQg97"
         }
       ]
     },
     "PT": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
-          "chartPosition": 12,
+          "chartPosition": 7,
           "title": "All I Want for Christmas Is You",
           "artist": "Mariah Carey",
           "trackId": "0bYg9bo50gSsH3LtXe2SQn"
         },
         {
-          "chartPosition": 15,
+          "chartPosition": 9,
           "title": "Last Christmas",
           "artist": "Wham!",
           "trackId": "2FRnf9qhLbvw8fu4IBXx78"
         },
         {
-          "chartPosition": 40,
+          "chartPosition": 24,
           "title": "Snowman",
           "artist": "Sia",
           "trackId": "7uoFMmxln0GPXQ0AcCBXRq"
         },
         {
-          "chartPosition": 44,
-          "title": "Underneath the Tree",
-          "artist": "Kelly Clarkson",
-          "trackId": "3nAp4IvdMPPWEH9uuXFFV5"
-        },
-        {
-          "chartPosition": 45,
+          "chartPosition": 25,
           "title": "Jingle Bell Rock",
           "artist": "Bobby Helms",
           "trackId": "7vQbuQcyTflfCIOu3Uzzya"
+        },
+        {
+          "chartPosition": 28,
+          "title": "Underneath the Tree",
+          "artist": "Kelly Clarkson",
+          "trackId": "3nAp4IvdMPPWEH9uuXFFV5"
         }
       ],
       "top": [
@@ -3269,15 +3324,15 @@
         },
         {
           "chartPosition": 3,
-          "title": "Sagitário",
-          "artist": "Plutonio",
-          "trackId": "6rG8S8xF6kmHS5zS0ColJC"
-        },
-        {
-          "chartPosition": 4,
           "title": "BATE COXA (w/ Mc Iguinho Ct, Gordinho Bolado, MC Marsha)",
           "artist": "PEDRO SAMPAIO",
           "trackId": "3gnZz7pYaSiZIrsQGvNh8P"
+        },
+        {
+          "chartPosition": 4,
+          "title": "Sagitário",
+          "artist": "Plutonio",
+          "trackId": "6rG8S8xF6kmHS5zS0ColJC"
         },
         {
           "chartPosition": 5,
@@ -3288,7 +3343,7 @@
       ]
     },
     "PY": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [],
       "top": [
         {
@@ -3324,34 +3379,34 @@
       ]
     },
     "RO": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
-          "chartPosition": 5,
+          "chartPosition": 3,
           "title": "Last Christmas",
           "artist": "Wham!",
           "trackId": "2FRnf9qhLbvw8fu4IBXx78"
         },
         {
-          "chartPosition": 9,
+          "chartPosition": 5,
           "title": "All I Want for Christmas Is You",
           "artist": "Mariah Carey",
           "trackId": "0bYg9bo50gSsH3LtXe2SQn"
         },
         {
-          "chartPosition": 10,
+          "chartPosition": 7,
           "title": "Snowman",
           "artist": "Sia",
           "trackId": "7uoFMmxln0GPXQ0AcCBXRq"
         },
         {
-          "chartPosition": 16,
+          "chartPosition": 9,
           "title": "Jingle Bell Rock",
           "artist": "Bobby Helms",
           "trackId": "7vQbuQcyTflfCIOu3Uzzya"
         },
         {
-          "chartPosition": 22,
+          "chartPosition": 12,
           "title": "Rockin' Around The Christmas Tree",
           "artist": "Brenda Lee",
           "trackId": "2EjXfH91m7f8HiJN1yQg97"
@@ -3372,35 +3427,35 @@
         },
         {
           "chartPosition": 3,
+          "title": "Last Christmas",
+          "artist": "Wham!",
+          "trackId": "2FRnf9qhLbvw8fu4IBXx78"
+        },
+        {
+          "chartPosition": 4,
           "title": "Și ce dacă sunt țigan",
           "artist": "Ursaru",
           "trackId": "3vEGGFXGPjqW2p40wOX3Xj"
         },
         {
-          "chartPosition": 4,
-          "title": "Shotta's.",
-          "artist": "Season 25",
-          "trackId": "1ApUYfDejOBvrTnar2Wyf3"
-        },
-        {
           "chartPosition": 5,
-          "title": "Last Christmas",
-          "artist": "Wham!",
-          "trackId": "2FRnf9qhLbvw8fu4IBXx78"
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey",
+          "trackId": "0bYg9bo50gSsH3LtXe2SQn"
         }
       ]
     },
     "SA": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
-          "chartPosition": 73,
+          "chartPosition": 71,
           "title": "Last Christmas",
           "artist": "Wham!",
           "trackId": "2FRnf9qhLbvw8fu4IBXx78"
         },
         {
-          "chartPosition": 160,
+          "chartPosition": 187,
           "title": "Snowman",
           "artist": "Sia",
           "trackId": "7uoFMmxln0GPXQ0AcCBXRq"
@@ -3409,38 +3464,38 @@
       "top": [
         {
           "chartPosition": 1,
+          "title": "Seven (w/ Latto)",
+          "artist": "Jung Kook",
+          "trackId": "2HRgqmZQC0MC7GeNuDIXHN"
+        },
+        {
+          "chartPosition": 2,
           "title": "شلون بية",
           "artist": "Aws Al Saber",
           "trackId": "4QlbWOnT3ZoR2mTsyg362u"
         },
         {
-          "chartPosition": 2,
+          "chartPosition": 3,
           "title": "عفتني",
           "artist": "Sabah Mahmod",
           "trackId": "5WFEeDclrtcviUwnbpHiiF"
         },
         {
-          "chartPosition": 3,
+          "chartPosition": 4,
           "title": "لك اماني (w/ DEE PRODUCTION)",
           "artist": "BDR",
           "trackId": "7MgVVRghmvswcmFVoan6Ym"
         },
         {
-          "chartPosition": 4,
-          "title": "كابوس (w/ حمدين)",
-          "artist": "نسرين ايمن",
-          "trackId": "6xzC4Zbr9TpUJ1OxUxA9oK"
-        },
-        {
           "chartPosition": 5,
-          "title": "BL3ANAA بالعـنه (w/ Rocket, VIBEY)",
-          "artist": "SASY",
-          "trackId": "0Fsj5r2PVbPLd1y0kLqhVG"
+          "title": "Kelma",
+          "artist": "Ramy Sabry",
+          "trackId": "7pJ1Dgg2PS2LChBgGFJv7Z"
         }
       ]
     },
     "SE": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
           "chartPosition": 1,
@@ -3467,10 +3522,10 @@
           "trackId": "3qCeq0rWK67SoBDgFd2sId"
         },
         {
-          "chartPosition": 6,
-          "title": "Fairytale of New York (w/ Kirsty MacColl)",
-          "artist": "The Pogues",
-          "trackId": "3VTNVsTTu05dmTsVFrmGpK"
+          "chartPosition": 7,
+          "title": "Mer jul",
+          "artist": "Adolphson & Falk",
+          "trackId": "6UbwfQeAEzhnolDwXiPowY"
         }
       ],
       "top": [
@@ -3507,34 +3562,34 @@
       ]
     },
     "SG": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
-          "chartPosition": 16,
+          "chartPosition": 8,
           "title": "Last Christmas",
           "artist": "Wham!",
           "trackId": "2FRnf9qhLbvw8fu4IBXx78"
         },
         {
-          "chartPosition": 21,
+          "chartPosition": 10,
           "title": "All I Want for Christmas Is You",
           "artist": "Mariah Carey",
           "trackId": "0bYg9bo50gSsH3LtXe2SQn"
         },
         {
-          "chartPosition": 26,
+          "chartPosition": 17,
           "title": "Snowman",
           "artist": "Sia",
           "trackId": "7uoFMmxln0GPXQ0AcCBXRq"
         },
         {
-          "chartPosition": 31,
+          "chartPosition": 23,
           "title": "Santa Tell Me",
           "artist": "Ariana Grande",
           "trackId": "0lizgQ7Qw35od7CYaoMBZb"
         },
         {
-          "chartPosition": 50,
+          "chartPosition": 29,
           "title": "Jingle Bell Rock",
           "artist": "Bobby Helms",
           "trackId": "7vQbuQcyTflfCIOu3Uzzya"
@@ -3549,35 +3604,35 @@
         },
         {
           "chartPosition": 2,
-          "title": "Love Options",
-          "artist": "BESTie",
-          "trackId": "63gCdrDtZlt1PMIGrzYEqt"
-        },
-        {
-          "chartPosition": 3,
           "title": "The End Of The World",
           "artist": "SIENNA SPIRO",
           "trackId": "5TD9DWILo3k2FG7GmxyXML"
         },
         {
-          "chartPosition": 4,
+          "chartPosition": 3,
           "title": "Hooligan",
           "artist": "BTS",
           "trackId": "20dAJsyno9ZoBLJtqgQnUI"
         },
         {
-          "chartPosition": 5,
+          "chartPosition": 4,
           "title": "Body to Body",
           "artist": "BTS",
           "trackId": "2rKkfc4VZ74FQDc1FF1Zo6"
+        },
+        {
+          "chartPosition": 5,
+          "title": "Love Options",
+          "artist": "BESTie",
+          "trackId": "63gCdrDtZlt1PMIGrzYEqt"
         }
       ]
     },
     "SK": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
-          "chartPosition": 2,
+          "chartPosition": 1,
           "title": "Last Christmas",
           "artist": "Wham!",
           "trackId": "2FRnf9qhLbvw8fu4IBXx78"
@@ -3601,7 +3656,7 @@
           "trackId": "7vQbuQcyTflfCIOu3Uzzya"
         },
         {
-          "chartPosition": 8,
+          "chartPosition": 6,
           "title": "Rockin' Around The Christmas Tree",
           "artist": "Brenda Lee",
           "trackId": "2EjXfH91m7f8HiJN1yQg97"
@@ -3610,15 +3665,15 @@
       "top": [
         {
           "chartPosition": 1,
-          "title": "SuperStar (w/ Dollar Prync)",
-          "artist": "Calin",
-          "trackId": "2R0pXrhBigrg6ZNb3Bv4MH"
-        },
-        {
-          "chartPosition": 2,
           "title": "Last Christmas",
           "artist": "Wham!",
           "trackId": "2FRnf9qhLbvw8fu4IBXx78"
+        },
+        {
+          "chartPosition": 2,
+          "title": "SuperStar (w/ Dollar Prync)",
+          "artist": "Calin",
+          "trackId": "2R0pXrhBigrg6ZNb3Bv4MH"
         },
         {
           "chartPosition": 3,
@@ -3641,16 +3696,16 @@
       ]
     },
     "SV": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
-          "chartPosition": 155,
+          "chartPosition": 111,
           "title": "Arbolito de Navidad (w/ Carlos Piña)",
           "artist": "La Sonora Dinamita",
           "trackId": "5Cps4dnddBRxg8VSn6UA9t"
         },
         {
-          "chartPosition": 199,
+          "chartPosition": 189,
           "title": "Last Christmas",
           "artist": "Wham!",
           "trackId": "2FRnf9qhLbvw8fu4IBXx78"
@@ -3671,9 +3726,9 @@
         },
         {
           "chartPosition": 3,
-          "title": "Romansexx del Ruido (w/ Alvaro Diaz)",
-          "artist": "Feid",
-          "trackId": "0dYOvGgHgR8ADJXEB6h0mV"
+          "title": "Cuando No Era Cantante RMX - Remix (w/ Anuel AA, Fuerza Regida, Yung Beef)",
+          "artist": "El Bogueto",
+          "trackId": "56V7nzrqr6Sq1uFym4odwa"
         },
         {
           "chartPosition": 4,
@@ -3683,17 +3738,17 @@
         },
         {
           "chartPosition": 5,
-          "title": "Cuando No Era Cantante RMX - Remix (w/ Anuel AA, Fuerza Regida, Yung Beef)",
-          "artist": "El Bogueto",
-          "trackId": "56V7nzrqr6Sq1uFym4odwa"
+          "title": "BbY WOW (w/ Judeline, rusowsky)",
+          "artist": "KAROL G",
+          "trackId": "3h5T5JypYU7huFiVYhv1dr"
         }
       ]
     },
     "TH": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
-          "chartPosition": 146,
+          "chartPosition": 160,
           "title": "Christmas Came Early",
           "artist": "LISA",
           "trackId": "391cyQGBom3dN2oCqE5r62"
@@ -3708,15 +3763,15 @@
         },
         {
           "chartPosition": 2,
-          "title": "เมื่อไหร่จะมี (มีใจให้กัน)",
-          "artist": "BLVCKHEART",
-          "trackId": "7L3sb4eqF8zfQU8nAekHPm"
-        },
-        {
-          "chartPosition": 3,
           "title": "เขียว เหลือง แดง (Get high) (w/ THE TOYS)",
           "artist": "PUN",
           "trackId": "687OL6QdsLt1H8oU108dO5"
+        },
+        {
+          "chartPosition": 3,
+          "title": "ขึ้นใจ (3am call) (w/ BLVCKHEART)",
+          "artist": "Mirrr",
+          "trackId": "36OWvhv70Cu3LGC92N79qs"
         },
         {
           "chartPosition": 4,
@@ -3733,7 +3788,7 @@
       ]
     },
     "TR": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [],
       "top": [
         {
@@ -3744,44 +3799,56 @@
         },
         {
           "chartPosition": 2,
-          "title": "Medcezir (w/ Aleina)",
-          "artist": "BEGE",
-          "trackId": "7KPN3Z7QBRHuWPukEr9EsA"
-        },
-        {
-          "chartPosition": 3,
           "title": "Kralın Kızı",
           "artist": "Ahiyan",
           "trackId": "4nCjL15kmLv68gO5Cvvgnz"
         },
         {
-          "chartPosition": 4,
-          "title": "Kimin Umrunda ?",
-          "artist": "Motive",
-          "trackId": "6lJwC00zxqw7JmNRCzURei"
+          "chartPosition": 3,
+          "title": "Medcezir (w/ Aleina)",
+          "artist": "BEGE",
+          "trackId": "7KPN3Z7QBRHuWPukEr9EsA"
         },
         {
-          "chartPosition": 5,
+          "chartPosition": 4,
           "title": "AYRILIYORUZ",
           "artist": "Zeki Arkun",
           "trackId": "1QFkEeBqQXP1naUsu85bYI"
+        },
+        {
+          "chartPosition": 5,
+          "title": "Kırgınım",
+          "artist": "BLOK3",
+          "trackId": "2CTeRSttI3Jwx7gj4egqKe"
         }
       ]
     },
     "TW": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
-          "chartPosition": 141,
+          "chartPosition": 60,
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey",
+          "trackId": "0bYg9bo50gSsH3LtXe2SQn"
+        },
+        {
+          "chartPosition": 64,
           "title": "Last Christmas",
           "artist": "Wham!",
           "trackId": "2FRnf9qhLbvw8fu4IBXx78"
         },
         {
-          "chartPosition": 143,
-          "title": "All I Want for Christmas Is You",
-          "artist": "Mariah Carey",
-          "trackId": "0bYg9bo50gSsH3LtXe2SQn"
+          "chartPosition": 154,
+          "title": "Snowman",
+          "artist": "Sia",
+          "trackId": "7uoFMmxln0GPXQ0AcCBXRq"
+        },
+        {
+          "chartPosition": 160,
+          "title": "Santa Tell Me",
+          "artist": "Ariana Grande",
+          "trackId": "0lizgQ7Qw35od7CYaoMBZb"
         }
       ],
       "top": [
@@ -3811,44 +3878,44 @@
         },
         {
           "chartPosition": 5,
-          "title": "체포하겠어",
-          "artist": "ILLIT",
-          "trackId": "30T1Q5lsYzCEKzifUWwFWM"
+          "title": "左轉燈 (1000 Times+1) (w/ mac ova seas)",
+          "artist": "Patrick Brasca",
+          "trackId": "4UwZyC0wEV6XDEAr9kaQhi"
         }
       ]
     },
     "UA": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
-          "chartPosition": 8,
+          "chartPosition": 4,
           "title": "Last Christmas",
           "artist": "Wham!",
           "trackId": "2FRnf9qhLbvw8fu4IBXx78"
         },
         {
-          "chartPosition": 23,
+          "chartPosition": 15,
           "title": "All I Want for Christmas Is You",
           "artist": "Mariah Carey",
           "trackId": "0bYg9bo50gSsH3LtXe2SQn"
         },
         {
-          "chartPosition": 49,
+          "chartPosition": 24,
           "title": "Jingle Bell Rock",
           "artist": "Bobby Helms",
           "trackId": "7vQbuQcyTflfCIOu3Uzzya"
         },
         {
-          "chartPosition": 63,
-          "title": "Snowman",
-          "artist": "Sia",
-          "trackId": "7uoFMmxln0GPXQ0AcCBXRq"
-        },
-        {
-          "chartPosition": 64,
+          "chartPosition": 38,
           "title": "Rockin' Around The Christmas Tree",
           "artist": "Brenda Lee",
           "trackId": "2EjXfH91m7f8HiJN1yQg97"
+        },
+        {
+          "chartPosition": 39,
+          "title": "Snowman",
+          "artist": "Sia",
+          "trackId": "7uoFMmxln0GPXQ0AcCBXRq"
         }
       ],
       "top": [
@@ -3872,9 +3939,9 @@
         },
         {
           "chartPosition": 4,
-          "title": "Не виновен (w/ A-THIS 52)",
-          "artist": "Icegergert",
-          "trackId": "2WeDu0QB8FlNel61v1VnoG"
+          "title": "Last Christmas",
+          "artist": "Wham!",
+          "trackId": "2FRnf9qhLbvw8fu4IBXx78"
         },
         {
           "chartPosition": 5,
@@ -3885,7 +3952,7 @@
       ]
     },
     "US": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [
         {
           "chartPosition": 1,
@@ -3901,15 +3968,15 @@
         },
         {
           "chartPosition": 3,
-          "title": "Last Christmas",
-          "artist": "Wham!",
-          "trackId": "2FRnf9qhLbvw8fu4IBXx78"
-        },
-        {
-          "chartPosition": 4,
           "title": "All I Want for Christmas Is You",
           "artist": "Mariah Carey",
           "trackId": "0bYg9bo50gSsH3LtXe2SQn"
+        },
+        {
+          "chartPosition": 4,
+          "title": "Last Christmas",
+          "artist": "Wham!",
+          "trackId": "2FRnf9qhLbvw8fu4IBXx78"
         },
         {
           "chartPosition": 5,
@@ -3933,15 +4000,15 @@
         },
         {
           "chartPosition": 3,
-          "title": "Last Christmas",
-          "artist": "Wham!",
-          "trackId": "2FRnf9qhLbvw8fu4IBXx78"
-        },
-        {
-          "chartPosition": 4,
           "title": "All I Want for Christmas Is You",
           "artist": "Mariah Carey",
           "trackId": "0bYg9bo50gSsH3LtXe2SQn"
+        },
+        {
+          "chartPosition": 4,
+          "title": "Last Christmas",
+          "artist": "Wham!",
+          "trackId": "2FRnf9qhLbvw8fu4IBXx78"
         },
         {
           "chartPosition": 5,
@@ -3952,7 +4019,7 @@
       ]
     },
     "UY": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [],
       "top": [
         {
@@ -3981,14 +4048,14 @@
         },
         {
           "chartPosition": 5,
-          "title": "Los Diablos (w/ Cosculluela, Chris Jedi)",
-          "artist": "Anuel AA",
-          "trackId": "5uEAwz0xd8qsvVmWs5O5nQ"
+          "title": "Dime Tú",
+          "artist": "La Penúltima",
+          "trackId": "2tE00CWlJrVIRQKJLpFZGf"
         }
       ]
     },
     "VE": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [],
       "top": [
         {
@@ -4024,7 +4091,7 @@
       ]
     },
     "VN": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [],
       "top": [
         {
@@ -4035,21 +4102,21 @@
         },
         {
           "chartPosition": 2,
-          "title": "Love is Blind (Feat. Jung Kook of BTS) (w/ Jung Kook)",
-          "artist": "CODE KUNST",
-          "trackId": "6DBSLZM0XwIeRtlb5RaFw7"
-        },
-        {
-          "chartPosition": 3,
           "title": "để dành cho em (w/ DONAL)",
           "artist": "Dangrangto",
           "trackId": "2HEd2fkMbbIclpv8pYvWW0"
         },
         {
-          "chartPosition": 4,
+          "chartPosition": 3,
           "title": "Tìm Em (w/ Bảo Anh)",
           "artist": "Hngle",
           "trackId": "6ELX356o21U28T73ZxruUj"
+        },
+        {
+          "chartPosition": 4,
+          "title": "Love is Blind (Feat. Jung Kook of BTS) (w/ Jung Kook)",
+          "artist": "CODE KUNST",
+          "trackId": "6DBSLZM0XwIeRtlb5RaFw7"
         },
         {
           "chartPosition": 5,
@@ -4060,7 +4127,7 @@
       ]
     },
     "ZA": {
-      "chartDate": "2026-12-18",
+      "chartDate": "2026-12-19",
       "songs": [],
       "top": [
         {
@@ -4077,21 +4144,21 @@
         },
         {
           "chartPosition": 3,
-          "title": "Ama hem hem (w/ Sjava, Shaunmusiq)",
-          "artist": "Thatohatsi",
-          "trackId": "1ydfIuriiat9o4ItjhaFs5"
-        },
-        {
-          "chartPosition": 4,
           "title": "Remember (w/ Mellow & Sleazy)",
           "artist": "Tman Xpress",
           "trackId": "2gQeDLTAReVA7cZU5rU9hb"
         },
         {
-          "chartPosition": 5,
+          "chartPosition": 4,
           "title": "Sorry Batswadi Baka (w/ Xduppy, Focalistic, Optimist Music ZA, Sia_TheBee, BeeKayrsa28, Kay Tech, Zela Force, Terra fontain, Tyler ICU)",
           "artist": "DJ Maphorisa",
           "trackId": "177p3g9OvZAJrvrVShnHaT"
+        },
+        {
+          "chartPosition": 5,
+          "title": "Ama hem hem (w/ Sjava, Shaunmusiq)",
+          "artist": "Thatohatsi",
+          "trackId": "1ydfIuriiat9o4ItjhaFs5"
         }
       ]
     }
